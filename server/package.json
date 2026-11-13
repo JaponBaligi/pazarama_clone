@@ -1,0 +1,23 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file=../.env src/index.js",
+    "start": "node --env-file=../.env src/index.js",
+    "seed": "node --env-file=../.env src/db/seed.js",
+    "ingest": "node --env-file=../.env scripts/ingest-checkpoints.js",
+    "expand-catalog": "node --env-file=../.env scripts/expand-catalog.js",
+    "test": "node --env-file=../.env --test src/tests/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.3",
+    "uuid": "^11.1.0"
+  }
+}

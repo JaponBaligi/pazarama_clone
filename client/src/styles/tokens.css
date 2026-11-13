@@ -1,0 +1,33 @@
+:root {
+  /* Measured from live pazarama.com (CDP 2026-11-12) */
+  --pz-blue: #0136f4;
+  --pz-magenta: #f219af;
+  --pz-pink: #ff008b;
+  --pz-navy: #1d1e32;
+  --pz-purple: #1d1e32;
+  --pz-purple-deep: #151625;
+  --pz-bg: #ffffff;
+  --pz-surface: #ffffff;
+  --pz-search-bg: #f3f4f6;
+  --pz-text: #1a1a1a;
+  --pz-text-muted: #555665;
+  --pz-border: #e8e8ed;
+  --pz-price: #1d1e32;
+  --pz-danger: #d32f2f;
+  --pz-success: #2e7d32;
+  --pz-header-h: 72px;
+  --pz-sticky-top: 0px;
+  --pz-radius: 6px;
+  --pz-gap: 16px;
+  --pz-grid-gap: 16px;
+  --pz-card-w: 214px;
+  --pz-container: 1280px;
+  --pz-hero-w: 806px;
+  --pz-hero-h: 435px;
+  --pz-side-w: 406px;
+  --pz-shortcut: 87px;
+  --pz-shortcut-h: 114px;
+  --pz-ad-h: 72px;
+  --pz-font: 'Open Sans', 'Segoe UI', sans-serif;
+  --pz-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
