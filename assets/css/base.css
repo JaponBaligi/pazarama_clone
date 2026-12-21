@@ -1,0 +1,70 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#__nuxt {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--pz-font);
+  color: var(--pz-text);
+  background: #f6f7fb;
+  line-height: 1.45;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.container {
+  width: min(100%, var(--pz-container));
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+
+.page-title {
+  margin: 0 0 16px;
+  font-size: 1.5rem;
+}
+
+.muted {
+  color: var(--pz-text-muted);
+}
+
+.card {
+  background: var(--pz-surface);
+  border: 1px solid var(--pz-border);
+  border-radius: var(--pz-radius);
+  box-shadow: var(--pz-shadow);
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-inline: 24px;
+  }
+}
+
+@media (min-width: 1100px) {
+  .container {
+    padding-inline: 28px;
+  }
+}
