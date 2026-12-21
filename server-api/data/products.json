@@ -1,0 +1,4922 @@
+[
+  {
+    "id": "p001",
+    "sku": "SKU-P001",
+    "slug": "kablosuz-kulaklik-p001",
+    "name": "NovaTech Kablosuz Kulaklık",
+    "description": "Kablosuz Kulaklık, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "nova",
+    "categoryId": "elektronik",
+    "sellerId": "clone-market",
+    "priceKurus": 5163,
+    "compareAtKurus": 7663,
+    "rating": 3.7,
+    "reviewCount": 11,
+    "isDeal": true,
+    "isNew": true,
+    "imageUrl": "/images/products/elektronik.svg",
+    "images": [
+      "/images/products/elektronik.svg",
+      "/images/products/elektronik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p001-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 13
+      },
+      {
+        "id": "p001-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 13
+      }
+    ]
+  },
+  {
+    "id": "p002",
+    "sku": "SKU-P002",
+    "slug": "akilli-saat-p002",
+    "name": "NovaTech Akıllı Saat",
+    "description": "Akıllı Saat, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "nova",
+    "categoryId": "elektronik",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 5336,
+    "compareAtKurus": null,
+    "rating": 3.8,
+    "reviewCount": 14,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/elektronik.svg",
+    "images": [
+      "/images/products/elektronik.svg",
+      "/images/products/elektronik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p002-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 14
+      },
+      {
+        "id": "p002-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 14
+      }
+    ]
+  },
+  {
+    "id": "p003",
+    "sku": "SKU-P003",
+    "slug": "bluetooth-hoparlor-p003",
+    "name": "NovaTech Bluetooth Hoparlör",
+    "description": "Bluetooth Hoparlör, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "nova",
+    "categoryId": "elektronik",
+    "sellerId": "ege-magaza",
+    "priceKurus": 5509,
+    "compareAtKurus": null,
+    "rating": 3.9,
+    "reviewCount": 17,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/elektronik.svg",
+    "images": [
+      "/images/products/elektronik.svg",
+      "/images/products/elektronik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p003-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 15
+      },
+      {
+        "id": "p003-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 15
+      }
+    ]
+  },
+  {
+    "id": "p004",
+    "sku": "SKU-P004",
+    "slug": "tablet-10-inc-p004",
+    "name": "NovaTech Tablet 10 inç",
+    "description": "Tablet 10 inç, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "nova",
+    "categoryId": "elektronik",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 5682,
+    "compareAtKurus": 9382,
+    "rating": 4,
+    "reviewCount": 20,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/elektronik.svg",
+    "images": [
+      "/images/products/elektronik.svg",
+      "/images/products/elektronik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p004-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 16
+      },
+      {
+        "id": "p004-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 16
+      }
+    ]
+  },
+  {
+    "id": "p005",
+    "sku": "SKU-P005",
+    "slug": "sarj-adaptoru-p005",
+    "name": "NovaTech Şarj Adaptörü",
+    "description": "Şarj Adaptörü, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "nova",
+    "categoryId": "elektronik",
+    "sellerId": "clone-market",
+    "priceKurus": 5855,
+    "compareAtKurus": null,
+    "rating": 4.1,
+    "reviewCount": 23,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/elektronik.svg",
+    "images": [
+      "/images/products/elektronik.svg",
+      "/images/products/elektronik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p005-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 17
+      },
+      {
+        "id": "p005-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 17
+      }
+    ]
+  },
+  {
+    "id": "p006",
+    "sku": "SKU-P006",
+    "slug": "powerbank-20-000-mah-p006",
+    "name": "NovaTech Powerbank 20.000 mAh",
+    "description": "Powerbank 20.000 mAh, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "nova",
+    "categoryId": "elektronik",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 6028,
+    "compareAtKurus": null,
+    "rating": 4.2,
+    "reviewCount": 26,
+    "isDeal": false,
+    "isNew": true,
+    "imageUrl": "/images/products/elektronik.svg",
+    "images": [
+      "/images/products/elektronik.svg",
+      "/images/products/elektronik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p006-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 18
+      },
+      {
+        "id": "p006-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 18
+      }
+    ]
+  },
+  {
+    "id": "p007",
+    "sku": "SKU-P007",
+    "slug": "mekanik-klavye-p007",
+    "name": "NovaTech Mekanik Klavye",
+    "description": "Mekanik Klavye, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "nova",
+    "categoryId": "elektronik",
+    "sellerId": "ege-magaza",
+    "priceKurus": 6201,
+    "compareAtKurus": 11101,
+    "rating": 4.3,
+    "reviewCount": 29,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/elektronik.svg",
+    "images": [
+      "/images/products/elektronik.svg",
+      "/images/products/elektronik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p007-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 19
+      },
+      {
+        "id": "p007-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 19
+      }
+    ]
+  },
+  {
+    "id": "p008",
+    "sku": "SKU-P008",
+    "slug": "oyuncu-mouse-p008",
+    "name": "NovaTech Oyuncu Mouse",
+    "description": "Oyuncu Mouse, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "nova",
+    "categoryId": "elektronik",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 6374,
+    "compareAtKurus": null,
+    "rating": 4.4,
+    "reviewCount": 32,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/elektronik.svg",
+    "images": [
+      "/images/products/elektronik.svg",
+      "/images/products/elektronik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p008-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 20
+      },
+      {
+        "id": "p008-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 20
+      }
+    ]
+  },
+  {
+    "id": "p009",
+    "sku": "SKU-P009",
+    "slug": "webcam-full-hd-p009",
+    "name": "NovaTech Webcam Full HD",
+    "description": "Webcam Full HD, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "nova",
+    "categoryId": "elektronik",
+    "sellerId": "clone-market",
+    "priceKurus": 6547,
+    "compareAtKurus": null,
+    "rating": 4.5,
+    "reviewCount": 35,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/elektronik.svg",
+    "images": [
+      "/images/products/elektronik.svg",
+      "/images/products/elektronik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p009-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 21
+      },
+      {
+        "id": "p009-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 21
+      }
+    ]
+  },
+  {
+    "id": "p010",
+    "sku": "SKU-P010",
+    "slug": "usb-c-hub-p010",
+    "name": "NovaTech USB-C Hub",
+    "description": "USB-C Hub, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "nova",
+    "categoryId": "elektronik",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 6720,
+    "compareAtKurus": 12820,
+    "rating": 4.6,
+    "reviewCount": 38,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/elektronik.svg",
+    "images": [
+      "/images/products/elektronik.svg",
+      "/images/products/elektronik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p010-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 4
+      },
+      {
+        "id": "p010-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p011",
+    "sku": "SKU-P011",
+    "slug": "basic-tisort-p011",
+    "name": "LinaModa Basic Tişört",
+    "description": "Basic Tişört, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "lina",
+    "categoryId": "moda",
+    "sellerId": "clone-market",
+    "priceKurus": 6893,
+    "compareAtKurus": 9393,
+    "rating": 4.7,
+    "reviewCount": 41,
+    "isDeal": true,
+    "isNew": true,
+    "imageUrl": "/images/products/moda.svg",
+    "images": [
+      "/images/products/moda.svg",
+      "/images/products/moda-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p011-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 16
+      },
+      {
+        "id": "p011-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 16
+      },
+      {
+        "id": "p011-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 16
+      },
+      {
+        "id": "p011-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 16
+      },
+      {
+        "id": "p011-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 16
+      },
+      {
+        "id": "p011-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 16
+      }
+    ]
+  },
+  {
+    "id": "p012",
+    "sku": "SKU-P012",
+    "slug": "oversize-sweatshirt-p012",
+    "name": "LinaModa Oversize Sweatshirt",
+    "description": "Oversize Sweatshirt, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "lina",
+    "categoryId": "moda",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 7066,
+    "compareAtKurus": null,
+    "rating": 4.8,
+    "reviewCount": 44,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/moda.svg",
+    "images": [
+      "/images/products/moda.svg",
+      "/images/products/moda-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p012-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 17
+      },
+      {
+        "id": "p012-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 17
+      },
+      {
+        "id": "p012-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 17
+      },
+      {
+        "id": "p012-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 17
+      },
+      {
+        "id": "p012-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 17
+      },
+      {
+        "id": "p012-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 17
+      }
+    ]
+  },
+  {
+    "id": "p013",
+    "sku": "SKU-P013",
+    "slug": "slim-jean-p013",
+    "name": "LinaModa Slim Jean",
+    "description": "Slim Jean, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "lina",
+    "categoryId": "moda",
+    "sellerId": "ege-magaza",
+    "priceKurus": 7239,
+    "compareAtKurus": null,
+    "rating": 4.9,
+    "reviewCount": 47,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/moda.svg",
+    "images": [
+      "/images/products/moda.svg",
+      "/images/products/moda-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p013-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 18
+      },
+      {
+        "id": "p013-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 18
+      },
+      {
+        "id": "p013-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 18
+      },
+      {
+        "id": "p013-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 18
+      },
+      {
+        "id": "p013-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 18
+      },
+      {
+        "id": "p013-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 18
+      }
+    ]
+  },
+  {
+    "id": "p014",
+    "sku": "SKU-P014",
+    "slug": "keten-gomlek-p014",
+    "name": "LinaModa Keten Gömlek",
+    "description": "Keten Gömlek, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "lina",
+    "categoryId": "moda",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 7412,
+    "compareAtKurus": 11112,
+    "rating": 3.6,
+    "reviewCount": 50,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/moda.svg",
+    "images": [
+      "/images/products/moda.svg",
+      "/images/products/moda-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p014-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 19
+      },
+      {
+        "id": "p014-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 19
+      },
+      {
+        "id": "p014-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 19
+      },
+      {
+        "id": "p014-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 19
+      },
+      {
+        "id": "p014-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 19
+      },
+      {
+        "id": "p014-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 19
+      }
+    ]
+  },
+  {
+    "id": "p015",
+    "sku": "SKU-P015",
+    "slug": "trenckot-p015",
+    "name": "LinaModa Trençkot",
+    "description": "Trençkot, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "lina",
+    "categoryId": "moda",
+    "sellerId": "clone-market",
+    "priceKurus": 7585,
+    "compareAtKurus": null,
+    "rating": 3.7,
+    "reviewCount": 53,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/moda.svg",
+    "images": [
+      "/images/products/moda.svg",
+      "/images/products/moda-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p015-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 20
+      },
+      {
+        "id": "p015-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 20
+      },
+      {
+        "id": "p015-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 20
+      },
+      {
+        "id": "p015-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 20
+      },
+      {
+        "id": "p015-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 20
+      },
+      {
+        "id": "p015-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 20
+      }
+    ]
+  },
+  {
+    "id": "p016",
+    "sku": "SKU-P016",
+    "slug": "esofman-takimi-p016",
+    "name": "LinaModa Eşofman Takımı",
+    "description": "Eşofman Takımı, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "lina",
+    "categoryId": "moda",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 7758,
+    "compareAtKurus": null,
+    "rating": 3.8,
+    "reviewCount": 56,
+    "isDeal": false,
+    "isNew": true,
+    "imageUrl": "/images/products/moda.svg",
+    "images": [
+      "/images/products/moda.svg",
+      "/images/products/moda-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p016-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 21
+      },
+      {
+        "id": "p016-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 21
+      },
+      {
+        "id": "p016-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 21
+      },
+      {
+        "id": "p016-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 21
+      },
+      {
+        "id": "p016-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 21
+      },
+      {
+        "id": "p016-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 21
+      }
+    ]
+  },
+  {
+    "id": "p017",
+    "sku": "SKU-P017",
+    "slug": "triko-kazak-p017",
+    "name": "LinaModa Triko Kazak",
+    "description": "Triko Kazak, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "lina",
+    "categoryId": "moda",
+    "sellerId": "ege-magaza",
+    "priceKurus": 7931,
+    "compareAtKurus": 12831,
+    "rating": 3.9,
+    "reviewCount": 59,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/moda.svg",
+    "images": [
+      "/images/products/moda.svg",
+      "/images/products/moda-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p017-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "id": "p017-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "id": "p017-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "id": "p017-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "id": "p017-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "id": "p017-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p018",
+    "sku": "SKU-P018",
+    "slug": "kargo-pantolon-p018",
+    "name": "LinaModa Kargo Pantolon",
+    "description": "Kargo Pantolon, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "lina",
+    "categoryId": "moda",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 8104,
+    "compareAtKurus": null,
+    "rating": 4,
+    "reviewCount": 62,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/moda.svg",
+    "images": [
+      "/images/products/moda.svg",
+      "/images/products/moda-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p018-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "id": "p018-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "id": "p018-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "id": "p018-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "id": "p018-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "id": "p018-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p019",
+    "sku": "SKU-P019",
+    "slug": "polo-yaka-tisort-p019",
+    "name": "LinaModa Polo Yaka Tişört",
+    "description": "Polo Yaka Tişört, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "lina",
+    "categoryId": "moda",
+    "sellerId": "clone-market",
+    "priceKurus": 8277,
+    "compareAtKurus": null,
+    "rating": 4.1,
+    "reviewCount": 65,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/moda.svg",
+    "images": [
+      "/images/products/moda.svg",
+      "/images/products/moda-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p019-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "id": "p019-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "id": "p019-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "id": "p019-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "id": "p019-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "id": "p019-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 6
+      }
+    ]
+  },
+  {
+    "id": "p020",
+    "sku": "SKU-P020",
+    "slug": "sisme-yelek-p020",
+    "name": "LinaModa Şişme Yelek",
+    "description": "Şişme Yelek, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "lina",
+    "categoryId": "moda",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 8450,
+    "compareAtKurus": 14550,
+    "rating": 4.2,
+    "reviewCount": 68,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/moda.svg",
+    "images": [
+      "/images/products/moda.svg",
+      "/images/products/moda-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p020-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "id": "p020-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "id": "p020-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "id": "p020-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "id": "p020-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "id": "p020-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 7
+      }
+    ]
+  },
+  {
+    "id": "p021",
+    "sku": "SKU-P021",
+    "slug": "nevresim-takimi-p021",
+    "name": "Evora Nevresim Takımı",
+    "description": "Nevresim Takımı, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "evora",
+    "categoryId": "ev-yasam",
+    "sellerId": "clone-market",
+    "priceKurus": 8623,
+    "compareAtKurus": 11123,
+    "rating": 4.3,
+    "reviewCount": 71,
+    "isDeal": true,
+    "isNew": true,
+    "imageUrl": "/images/products/ev-yasam.svg",
+    "images": [
+      "/images/products/ev-yasam.svg",
+      "/images/products/ev-yasam-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p021-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 15
+      },
+      {
+        "id": "p021-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 15
+      }
+    ]
+  },
+  {
+    "id": "p022",
+    "sku": "SKU-P022",
+    "slug": "tava-28-cm-p022",
+    "name": "Evora Tava 28 cm",
+    "description": "Tava 28 cm, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "evora",
+    "categoryId": "ev-yasam",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 8796,
+    "compareAtKurus": null,
+    "rating": 4.4,
+    "reviewCount": 74,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/ev-yasam.svg",
+    "images": [
+      "/images/products/ev-yasam.svg",
+      "/images/products/ev-yasam-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p022-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 16
+      },
+      {
+        "id": "p022-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 16
+      }
+    ]
+  },
+  {
+    "id": "p023",
+    "sku": "SKU-P023",
+    "slug": "saklama-kabi-seti-p023",
+    "name": "Evora Saklama Kabı Seti",
+    "description": "Saklama Kabı Seti, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "evora",
+    "categoryId": "ev-yasam",
+    "sellerId": "ege-magaza",
+    "priceKurus": 8969,
+    "compareAtKurus": null,
+    "rating": 4.5,
+    "reviewCount": 77,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/ev-yasam.svg",
+    "images": [
+      "/images/products/ev-yasam.svg",
+      "/images/products/ev-yasam-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p023-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 17
+      },
+      {
+        "id": "p023-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 17
+      }
+    ]
+  },
+  {
+    "id": "p024",
+    "sku": "SKU-P024",
+    "slug": "masa-lambasi-p024",
+    "name": "Evora Masa Lambası",
+    "description": "Masa Lambası, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "evora",
+    "categoryId": "ev-yasam",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 9142,
+    "compareAtKurus": 12842,
+    "rating": 4.6,
+    "reviewCount": 80,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/ev-yasam.svg",
+    "images": [
+      "/images/products/ev-yasam.svg",
+      "/images/products/ev-yasam-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p024-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 18
+      },
+      {
+        "id": "p024-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 18
+      }
+    ]
+  },
+  {
+    "id": "p025",
+    "sku": "SKU-P025",
+    "slug": "havlu-seti-p025",
+    "name": "Evora Havlu Seti",
+    "description": "Havlu Seti, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "evora",
+    "categoryId": "ev-yasam",
+    "sellerId": "clone-market",
+    "priceKurus": 9315,
+    "compareAtKurus": null,
+    "rating": 4.7,
+    "reviewCount": 83,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/ev-yasam.svg",
+    "images": [
+      "/images/products/ev-yasam.svg",
+      "/images/products/ev-yasam-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p025-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 19
+      },
+      {
+        "id": "p025-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 19
+      }
+    ]
+  },
+  {
+    "id": "p026",
+    "sku": "SKU-P026",
+    "slug": "elektrikli-supurge-p026",
+    "name": "Evora Elektrikli Süpürge",
+    "description": "Elektrikli Süpürge, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "evora",
+    "categoryId": "ev-yasam",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 9488,
+    "compareAtKurus": null,
+    "rating": 4.8,
+    "reviewCount": 86,
+    "isDeal": false,
+    "isNew": true,
+    "imageUrl": "/images/products/ev-yasam.svg",
+    "images": [
+      "/images/products/ev-yasam.svg",
+      "/images/products/ev-yasam-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p026-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 20
+      },
+      {
+        "id": "p026-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 20
+      }
+    ]
+  },
+  {
+    "id": "p027",
+    "sku": "SKU-P027",
+    "slug": "utu-p027",
+    "name": "Evora Ütü",
+    "description": "Ütü, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "evora",
+    "categoryId": "ev-yasam",
+    "sellerId": "ege-magaza",
+    "priceKurus": 9661,
+    "compareAtKurus": 14561,
+    "rating": 4.9,
+    "reviewCount": 89,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/ev-yasam.svg",
+    "images": [
+      "/images/products/ev-yasam.svg",
+      "/images/products/ev-yasam-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p027-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 21
+      },
+      {
+        "id": "p027-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 21
+      }
+    ]
+  },
+  {
+    "id": "p028",
+    "sku": "SKU-P028",
+    "slug": "kahve-makinesi-p028",
+    "name": "Evora Kahve Makinesi",
+    "description": "Kahve Makinesi, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "evora",
+    "categoryId": "ev-yasam",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 9834,
+    "compareAtKurus": null,
+    "rating": 3.6,
+    "reviewCount": 92,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/ev-yasam.svg",
+    "images": [
+      "/images/products/ev-yasam.svg",
+      "/images/products/ev-yasam-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p028-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 4
+      },
+      {
+        "id": "p028-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p029",
+    "sku": "SKU-P029",
+    "slug": "caydanlik-p029",
+    "name": "Evora Çaydanlık",
+    "description": "Çaydanlık, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "evora",
+    "categoryId": "ev-yasam",
+    "sellerId": "clone-market",
+    "priceKurus": 10007,
+    "compareAtKurus": null,
+    "rating": 3.7,
+    "reviewCount": 95,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/ev-yasam.svg",
+    "images": [
+      "/images/products/ev-yasam.svg",
+      "/images/products/ev-yasam-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p029-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 5
+      },
+      {
+        "id": "p029-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p030",
+    "sku": "SKU-P030",
+    "slug": "yastik-p030",
+    "name": "Evora Yastık",
+    "description": "Yastık, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "evora",
+    "categoryId": "ev-yasam",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 10180,
+    "compareAtKurus": 16280,
+    "rating": 3.8,
+    "reviewCount": 98,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/ev-yasam.svg",
+    "images": [
+      "/images/products/ev-yasam.svg",
+      "/images/products/ev-yasam-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p030-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 6
+      },
+      {
+        "id": "p030-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 6
+      }
+    ]
+  },
+  {
+    "id": "p031",
+    "sku": "SKU-P031",
+    "slug": "filtre-kahve-1-kg-p031",
+    "name": "Marketia Filtre Kahve 1 kg",
+    "description": "Filtre Kahve 1 kg, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "marketia",
+    "categoryId": "supermarket",
+    "sellerId": "clone-market",
+    "priceKurus": 10353,
+    "compareAtKurus": 12853,
+    "rating": 3.9,
+    "reviewCount": 101,
+    "isDeal": true,
+    "isNew": true,
+    "imageUrl": "/images/products/supermarket.svg",
+    "images": [
+      "/images/products/supermarket.svg",
+      "/images/products/supermarket-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p031-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 7
+      },
+      {
+        "id": "p031-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 7
+      }
+    ]
+  },
+  {
+    "id": "p032",
+    "sku": "SKU-P032",
+    "slug": "zeytinyagi-1-l-p032",
+    "name": "Marketia Zeytinyağı 1 L",
+    "description": "Zeytinyağı 1 L, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "marketia",
+    "categoryId": "supermarket",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 10526,
+    "compareAtKurus": null,
+    "rating": 4,
+    "reviewCount": 104,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/supermarket.svg",
+    "images": [
+      "/images/products/supermarket.svg",
+      "/images/products/supermarket-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p032-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 8
+      },
+      {
+        "id": "p032-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 8
+      }
+    ]
+  },
+  {
+    "id": "p033",
+    "sku": "SKU-P033",
+    "slug": "makarna-500-g-p033",
+    "name": "Marketia Makarna 500 g",
+    "description": "Makarna 500 g, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "marketia",
+    "categoryId": "supermarket",
+    "sellerId": "ege-magaza",
+    "priceKurus": 10699,
+    "compareAtKurus": null,
+    "rating": 4.1,
+    "reviewCount": 107,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/supermarket.svg",
+    "images": [
+      "/images/products/supermarket.svg",
+      "/images/products/supermarket-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p033-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 9
+      },
+      {
+        "id": "p033-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 9
+      }
+    ]
+  },
+  {
+    "id": "p034",
+    "sku": "SKU-P034",
+    "slug": "sut-1-l-p034",
+    "name": "Marketia Süt 1 L",
+    "description": "Süt 1 L, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "marketia",
+    "categoryId": "supermarket",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 10872,
+    "compareAtKurus": 14572,
+    "rating": 4.2,
+    "reviewCount": 110,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/supermarket.svg",
+    "images": [
+      "/images/products/supermarket.svg",
+      "/images/products/supermarket-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p034-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 10
+      },
+      {
+        "id": "p034-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 10
+      }
+    ]
+  },
+  {
+    "id": "p035",
+    "sku": "SKU-P035",
+    "slug": "yulaf-ezmesi-p035",
+    "name": "Marketia Yulaf Ezmesi",
+    "description": "Yulaf Ezmesi, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "marketia",
+    "categoryId": "supermarket",
+    "sellerId": "clone-market",
+    "priceKurus": 11045,
+    "compareAtKurus": null,
+    "rating": 4.3,
+    "reviewCount": 113,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/supermarket.svg",
+    "images": [
+      "/images/products/supermarket.svg",
+      "/images/products/supermarket-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p035-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 11
+      },
+      {
+        "id": "p035-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 11
+      }
+    ]
+  },
+  {
+    "id": "p036",
+    "sku": "SKU-P036",
+    "slug": "bulasik-deterjani-p036",
+    "name": "Marketia Bulaşık Deterjanı",
+    "description": "Bulaşık Deterjanı, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "marketia",
+    "categoryId": "supermarket",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 11218,
+    "compareAtKurus": null,
+    "rating": 4.4,
+    "reviewCount": 116,
+    "isDeal": false,
+    "isNew": true,
+    "imageUrl": "/images/products/supermarket.svg",
+    "images": [
+      "/images/products/supermarket.svg",
+      "/images/products/supermarket-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p036-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 12
+      },
+      {
+        "id": "p036-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p037",
+    "sku": "SKU-P037",
+    "slug": "kagit-havlu-p037",
+    "name": "Marketia Kağıt Havlu",
+    "description": "Kağıt Havlu, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "marketia",
+    "categoryId": "supermarket",
+    "sellerId": "ege-magaza",
+    "priceKurus": 11391,
+    "compareAtKurus": 16291,
+    "rating": 4.5,
+    "reviewCount": 119,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/supermarket.svg",
+    "images": [
+      "/images/products/supermarket.svg",
+      "/images/products/supermarket-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p037-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 13
+      },
+      {
+        "id": "p037-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 13
+      }
+    ]
+  },
+  {
+    "id": "p038",
+    "sku": "SKU-P038",
+    "slug": "siyah-cay-1-kg-p038",
+    "name": "Marketia Siyah Çay 1 kg",
+    "description": "Siyah Çay 1 kg, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "marketia",
+    "categoryId": "supermarket",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 11564,
+    "compareAtKurus": null,
+    "rating": 4.6,
+    "reviewCount": 122,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/supermarket.svg",
+    "images": [
+      "/images/products/supermarket.svg",
+      "/images/products/supermarket-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p038-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 14
+      },
+      {
+        "id": "p038-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 14
+      }
+    ]
+  },
+  {
+    "id": "p039",
+    "sku": "SKU-P039",
+    "slug": "bal-850-g-p039",
+    "name": "Marketia Bal 850 g",
+    "description": "Bal 850 g, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "marketia",
+    "categoryId": "supermarket",
+    "sellerId": "clone-market",
+    "priceKurus": 11737,
+    "compareAtKurus": null,
+    "rating": 4.7,
+    "reviewCount": 125,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/supermarket.svg",
+    "images": [
+      "/images/products/supermarket.svg",
+      "/images/products/supermarket-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p039-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 15
+      },
+      {
+        "id": "p039-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 15
+      }
+    ]
+  },
+  {
+    "id": "p040",
+    "sku": "SKU-P040",
+    "slug": "pirinc-2-kg-p040",
+    "name": "Marketia Pirinç 2 kg",
+    "description": "Pirinç 2 kg, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "marketia",
+    "categoryId": "supermarket",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 11910,
+    "compareAtKurus": 18010,
+    "rating": 4.8,
+    "reviewCount": 128,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/supermarket.svg",
+    "images": [
+      "/images/products/supermarket.svg",
+      "/images/products/supermarket-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p040-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 16
+      },
+      {
+        "id": "p040-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 16
+      }
+    ]
+  },
+  {
+    "id": "p041",
+    "sku": "SKU-P041",
+    "slug": "nemlendirici-krem-p041",
+    "name": "Purelia Nemlendirici Krem",
+    "description": "Nemlendirici Krem, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "purelia",
+    "categoryId": "kozmetik",
+    "sellerId": "clone-market",
+    "priceKurus": 12083,
+    "compareAtKurus": 14583,
+    "rating": 4.9,
+    "reviewCount": 131,
+    "isDeal": true,
+    "isNew": true,
+    "imageUrl": "/images/products/kozmetik.svg",
+    "images": [
+      "/images/products/kozmetik.svg",
+      "/images/products/kozmetik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p041-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 17
+      },
+      {
+        "id": "p041-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 17
+      }
+    ]
+  },
+  {
+    "id": "p042",
+    "sku": "SKU-P042",
+    "slug": "gunes-kremi-spf50-p042",
+    "name": "Purelia Güneş Kremi SPF50",
+    "description": "Güneş Kremi SPF50, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "purelia",
+    "categoryId": "kozmetik",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 12256,
+    "compareAtKurus": null,
+    "rating": 3.6,
+    "reviewCount": 134,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/kozmetik.svg",
+    "images": [
+      "/images/products/kozmetik.svg",
+      "/images/products/kozmetik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p042-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 18
+      },
+      {
+        "id": "p042-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 18
+      }
+    ]
+  },
+  {
+    "id": "p043",
+    "sku": "SKU-P043",
+    "slug": "sampuan-400-ml-p043",
+    "name": "Purelia Şampuan 400 ml",
+    "description": "Şampuan 400 ml, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "purelia",
+    "categoryId": "kozmetik",
+    "sellerId": "ege-magaza",
+    "priceKurus": 12429,
+    "compareAtKurus": null,
+    "rating": 3.7,
+    "reviewCount": 137,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/kozmetik.svg",
+    "images": [
+      "/images/products/kozmetik.svg",
+      "/images/products/kozmetik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p043-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 19
+      },
+      {
+        "id": "p043-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 19
+      }
+    ]
+  },
+  {
+    "id": "p044",
+    "sku": "SKU-P044",
+    "slug": "dudak-balmi-p044",
+    "name": "Purelia Dudak Balmı",
+    "description": "Dudak Balmı, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "purelia",
+    "categoryId": "kozmetik",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 12602,
+    "compareAtKurus": 16302,
+    "rating": 3.8,
+    "reviewCount": 140,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/kozmetik.svg",
+    "images": [
+      "/images/products/kozmetik.svg",
+      "/images/products/kozmetik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p044-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 20
+      },
+      {
+        "id": "p044-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 20
+      }
+    ]
+  },
+  {
+    "id": "p045",
+    "sku": "SKU-P045",
+    "slug": "yuz-temizleme-jeli-p045",
+    "name": "Purelia Yüz Temizleme Jeli",
+    "description": "Yüz Temizleme Jeli, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "purelia",
+    "categoryId": "kozmetik",
+    "sellerId": "clone-market",
+    "priceKurus": 12775,
+    "compareAtKurus": null,
+    "rating": 3.9,
+    "reviewCount": 143,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/kozmetik.svg",
+    "images": [
+      "/images/products/kozmetik.svg",
+      "/images/products/kozmetik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p045-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 21
+      },
+      {
+        "id": "p045-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 21
+      }
+    ]
+  },
+  {
+    "id": "p046",
+    "sku": "SKU-P046",
+    "slug": "el-kremi-p046",
+    "name": "Purelia El Kremi",
+    "description": "El Kremi, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "purelia",
+    "categoryId": "kozmetik",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 12948,
+    "compareAtKurus": null,
+    "rating": 4,
+    "reviewCount": 146,
+    "isDeal": false,
+    "isNew": true,
+    "imageUrl": "/images/products/kozmetik.svg",
+    "images": [
+      "/images/products/kozmetik.svg",
+      "/images/products/kozmetik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p046-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 4
+      },
+      {
+        "id": "p046-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p047",
+    "sku": "SKU-P047",
+    "slug": "deodorant-p047",
+    "name": "Purelia Deodorant",
+    "description": "Deodorant, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "purelia",
+    "categoryId": "kozmetik",
+    "sellerId": "ege-magaza",
+    "priceKurus": 13121,
+    "compareAtKurus": 18021,
+    "rating": 4.1,
+    "reviewCount": 149,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/kozmetik.svg",
+    "images": [
+      "/images/products/kozmetik.svg",
+      "/images/products/kozmetik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p047-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 5
+      },
+      {
+        "id": "p047-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p048",
+    "sku": "SKU-P048",
+    "slug": "sac-kremi-p048",
+    "name": "Purelia Saç Kremi",
+    "description": "Saç Kremi, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "purelia",
+    "categoryId": "kozmetik",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 13294,
+    "compareAtKurus": null,
+    "rating": 4.2,
+    "reviewCount": 152,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/kozmetik.svg",
+    "images": [
+      "/images/products/kozmetik.svg",
+      "/images/products/kozmetik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p048-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 6
+      },
+      {
+        "id": "p048-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 6
+      }
+    ]
+  },
+  {
+    "id": "p049",
+    "sku": "SKU-P049",
+    "slug": "parfum-50-ml-p049",
+    "name": "Purelia Parfüm 50 ml",
+    "description": "Parfüm 50 ml, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "purelia",
+    "categoryId": "kozmetik",
+    "sellerId": "clone-market",
+    "priceKurus": 13467,
+    "compareAtKurus": null,
+    "rating": 4.3,
+    "reviewCount": 155,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/kozmetik.svg",
+    "images": [
+      "/images/products/kozmetik.svg",
+      "/images/products/kozmetik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p049-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 7
+      },
+      {
+        "id": "p049-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 7
+      }
+    ]
+  },
+  {
+    "id": "p050",
+    "sku": "SKU-P050",
+    "slug": "maskara-p050",
+    "name": "Purelia Maskara",
+    "description": "Maskara, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "purelia",
+    "categoryId": "kozmetik",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 13640,
+    "compareAtKurus": 19740,
+    "rating": 4.4,
+    "reviewCount": 158,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/kozmetik.svg",
+    "images": [
+      "/images/products/kozmetik.svg",
+      "/images/products/kozmetik-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p050-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 8
+      },
+      {
+        "id": "p050-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 8
+      }
+    ]
+  },
+  {
+    "id": "p051",
+    "sku": "SKU-P051",
+    "slug": "kosu-ayakkabisi-p051",
+    "name": "Aktive Koşu Ayakkabısı",
+    "description": "Koşu Ayakkabısı, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "aktive",
+    "categoryId": "spor",
+    "sellerId": "clone-market",
+    "priceKurus": 13813,
+    "compareAtKurus": 16313,
+    "rating": 4.5,
+    "reviewCount": 161,
+    "isDeal": true,
+    "isNew": true,
+    "imageUrl": "/images/products/spor.svg",
+    "images": [
+      "/images/products/spor.svg",
+      "/images/products/spor-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p051-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 20
+      },
+      {
+        "id": "p051-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 20
+      },
+      {
+        "id": "p051-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 20
+      },
+      {
+        "id": "p051-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 20
+      },
+      {
+        "id": "p051-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 20
+      },
+      {
+        "id": "p051-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 20
+      }
+    ]
+  },
+  {
+    "id": "p052",
+    "sku": "SKU-P052",
+    "slug": "yoga-mati-p052",
+    "name": "Aktive Yoga Matı",
+    "description": "Yoga Matı, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "aktive",
+    "categoryId": "spor",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 13986,
+    "compareAtKurus": null,
+    "rating": 4.6,
+    "reviewCount": 164,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/spor.svg",
+    "images": [
+      "/images/products/spor.svg",
+      "/images/products/spor-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p052-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 21
+      },
+      {
+        "id": "p052-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 21
+      },
+      {
+        "id": "p052-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 21
+      },
+      {
+        "id": "p052-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 21
+      },
+      {
+        "id": "p052-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 21
+      },
+      {
+        "id": "p052-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 21
+      }
+    ]
+  },
+  {
+    "id": "p053",
+    "sku": "SKU-P053",
+    "slug": "dambil-seti-p053",
+    "name": "Aktive Dambıl Seti",
+    "description": "Dambıl Seti, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "aktive",
+    "categoryId": "spor",
+    "sellerId": "ege-magaza",
+    "priceKurus": 14159,
+    "compareAtKurus": null,
+    "rating": 4.7,
+    "reviewCount": 167,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/spor.svg",
+    "images": [
+      "/images/products/spor.svg",
+      "/images/products/spor-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p053-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "id": "p053-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "id": "p053-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "id": "p053-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "id": "p053-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "id": "p053-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p054",
+    "sku": "SKU-P054",
+    "slug": "spor-cantasi-p054",
+    "name": "Aktive Spor Çantası",
+    "description": "Spor Çantası, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "aktive",
+    "categoryId": "spor",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 14332,
+    "compareAtKurus": 18032,
+    "rating": 4.8,
+    "reviewCount": 170,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/spor.svg",
+    "images": [
+      "/images/products/spor.svg",
+      "/images/products/spor-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p054-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "id": "p054-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "id": "p054-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "id": "p054-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "id": "p054-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "id": "p054-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p055",
+    "sku": "SKU-P055",
+    "slug": "atlama-ipi-p055",
+    "name": "Aktive Atlama İpi",
+    "description": "Atlama İpi, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "aktive",
+    "categoryId": "spor",
+    "sellerId": "clone-market",
+    "priceKurus": 14505,
+    "compareAtKurus": null,
+    "rating": 4.9,
+    "reviewCount": 173,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/spor.svg",
+    "images": [
+      "/images/products/spor.svg",
+      "/images/products/spor-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p055-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "id": "p055-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "id": "p055-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "id": "p055-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "id": "p055-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "id": "p055-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 6
+      }
+    ]
+  },
+  {
+    "id": "p056",
+    "sku": "SKU-P056",
+    "slug": "fitness-eldiveni-p056",
+    "name": "Aktive Fitness Eldiveni",
+    "description": "Fitness Eldiveni, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "aktive",
+    "categoryId": "spor",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 14678,
+    "compareAtKurus": null,
+    "rating": 3.6,
+    "reviewCount": 176,
+    "isDeal": false,
+    "isNew": true,
+    "imageUrl": "/images/products/spor.svg",
+    "images": [
+      "/images/products/spor.svg",
+      "/images/products/spor-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p056-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "id": "p056-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "id": "p056-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "id": "p056-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "id": "p056-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "id": "p056-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 7
+      }
+    ]
+  },
+  {
+    "id": "p057",
+    "sku": "SKU-P057",
+    "slug": "termos-750-ml-p057",
+    "name": "Aktive Termos 750 ml",
+    "description": "Termos 750 ml, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "aktive",
+    "categoryId": "spor",
+    "sellerId": "ege-magaza",
+    "priceKurus": 14851,
+    "compareAtKurus": 19751,
+    "rating": 3.7,
+    "reviewCount": 179,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/spor.svg",
+    "images": [
+      "/images/products/spor.svg",
+      "/images/products/spor-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p057-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "id": "p057-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "id": "p057-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "id": "p057-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "id": "p057-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "id": "p057-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 8
+      }
+    ]
+  },
+  {
+    "id": "p058",
+    "sku": "SKU-P058",
+    "slug": "antrenman-tisortu-p058",
+    "name": "Aktive Antrenman Tişörtü",
+    "description": "Antrenman Tişörtü, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "aktive",
+    "categoryId": "spor",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 15024,
+    "compareAtKurus": null,
+    "rating": 3.8,
+    "reviewCount": 182,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/spor.svg",
+    "images": [
+      "/images/products/spor.svg",
+      "/images/products/spor-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p058-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "id": "p058-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "id": "p058-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "id": "p058-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "id": "p058-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "id": "p058-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 9
+      }
+    ]
+  },
+  {
+    "id": "p059",
+    "sku": "SKU-P059",
+    "slug": "direnc-bandi-p059",
+    "name": "Aktive Direnç Bandı",
+    "description": "Direnç Bandı, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "aktive",
+    "categoryId": "spor",
+    "sellerId": "clone-market",
+    "priceKurus": 15197,
+    "compareAtKurus": null,
+    "rating": 3.9,
+    "reviewCount": 185,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/spor.svg",
+    "images": [
+      "/images/products/spor.svg",
+      "/images/products/spor-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p059-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "id": "p059-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "id": "p059-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "id": "p059-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "id": "p059-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "id": "p059-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 10
+      }
+    ]
+  },
+  {
+    "id": "p060",
+    "sku": "SKU-P060",
+    "slug": "bisiklet-kaski-p060",
+    "name": "Aktive Bisiklet Kaskı",
+    "description": "Bisiklet Kaskı, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "aktive",
+    "categoryId": "spor",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 15370,
+    "compareAtKurus": 21470,
+    "rating": 4,
+    "reviewCount": 188,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/spor.svg",
+    "images": [
+      "/images/products/spor.svg",
+      "/images/products/spor-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p060-siyah-s",
+        "color": "Siyah",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "id": "p060-siyah-m",
+        "color": "Siyah",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "id": "p060-siyah-l",
+        "color": "Siyah",
+        "size": "L",
+        "stock": 11
+      },
+      {
+        "id": "p060-beyaz-s",
+        "color": "Beyaz",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "id": "p060-beyaz-m",
+        "color": "Beyaz",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "id": "p060-beyaz-l",
+        "color": "Beyaz",
+        "size": "L",
+        "stock": 11
+      }
+    ]
+  },
+  {
+    "id": "p061",
+    "sku": "SKU-P061",
+    "slug": "bebek-body-p061",
+    "name": "MiniSoft Bebek Body",
+    "description": "Bebek Body, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "minisoft",
+    "categoryId": "anne-bebek",
+    "sellerId": "clone-market",
+    "priceKurus": 15543,
+    "compareAtKurus": 18043,
+    "rating": 4.1,
+    "reviewCount": 191,
+    "isDeal": true,
+    "isNew": true,
+    "imageUrl": "/images/products/anne-bebek.svg",
+    "images": [
+      "/images/products/anne-bebek.svg",
+      "/images/products/anne-bebek-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p061-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 19
+      },
+      {
+        "id": "p061-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 19
+      }
+    ]
+  },
+  {
+    "id": "p062",
+    "sku": "SKU-P062",
+    "slug": "islak-mendil-p062",
+    "name": "MiniSoft Islak Mendil",
+    "description": "Islak Mendil, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "minisoft",
+    "categoryId": "anne-bebek",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 15716,
+    "compareAtKurus": null,
+    "rating": 4.2,
+    "reviewCount": 194,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/anne-bebek.svg",
+    "images": [
+      "/images/products/anne-bebek.svg",
+      "/images/products/anne-bebek-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p062-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 20
+      },
+      {
+        "id": "p062-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 20
+      }
+    ]
+  },
+  {
+    "id": "p063",
+    "sku": "SKU-P063",
+    "slug": "biberon-seti-p063",
+    "name": "MiniSoft Biberon Seti",
+    "description": "Biberon Seti, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "minisoft",
+    "categoryId": "anne-bebek",
+    "sellerId": "ege-magaza",
+    "priceKurus": 15889,
+    "compareAtKurus": null,
+    "rating": 4.3,
+    "reviewCount": 197,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/anne-bebek.svg",
+    "images": [
+      "/images/products/anne-bebek.svg",
+      "/images/products/anne-bebek-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p063-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 21
+      },
+      {
+        "id": "p063-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 21
+      }
+    ]
+  },
+  {
+    "id": "p064",
+    "sku": "SKU-P064",
+    "slug": "bebek-bezi-p064",
+    "name": "MiniSoft Bebek Bezi",
+    "description": "Bebek Bezi, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "minisoft",
+    "categoryId": "anne-bebek",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 16062,
+    "compareAtKurus": 19762,
+    "rating": 4.4,
+    "reviewCount": 200,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/anne-bebek.svg",
+    "images": [
+      "/images/products/anne-bebek.svg",
+      "/images/products/anne-bebek-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p064-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 4
+      },
+      {
+        "id": "p064-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p065",
+    "sku": "SKU-P065",
+    "slug": "mama-onlugu-p065",
+    "name": "MiniSoft Mama Önlüğü",
+    "description": "Mama Önlüğü, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "minisoft",
+    "categoryId": "anne-bebek",
+    "sellerId": "clone-market",
+    "priceKurus": 16235,
+    "compareAtKurus": null,
+    "rating": 4.5,
+    "reviewCount": 203,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/anne-bebek.svg",
+    "images": [
+      "/images/products/anne-bebek.svg",
+      "/images/products/anne-bebek-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p065-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 5
+      },
+      {
+        "id": "p065-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p066",
+    "sku": "SKU-P066",
+    "slug": "uyku-tulumu-p066",
+    "name": "MiniSoft Uyku Tulumu",
+    "description": "Uyku Tulumu, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "minisoft",
+    "categoryId": "anne-bebek",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 16408,
+    "compareAtKurus": null,
+    "rating": 4.6,
+    "reviewCount": 206,
+    "isDeal": false,
+    "isNew": true,
+    "imageUrl": "/images/products/anne-bebek.svg",
+    "images": [
+      "/images/products/anne-bebek.svg",
+      "/images/products/anne-bebek-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p066-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 6
+      },
+      {
+        "id": "p066-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 6
+      }
+    ]
+  },
+  {
+    "id": "p067",
+    "sku": "SKU-P067",
+    "slug": "emzik-seti-p067",
+    "name": "MiniSoft Emzik Seti",
+    "description": "Emzik Seti, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "minisoft",
+    "categoryId": "anne-bebek",
+    "sellerId": "ege-magaza",
+    "priceKurus": 16581,
+    "compareAtKurus": 21481,
+    "rating": 4.7,
+    "reviewCount": 209,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/anne-bebek.svg",
+    "images": [
+      "/images/products/anne-bebek.svg",
+      "/images/products/anne-bebek-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p067-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 7
+      },
+      {
+        "id": "p067-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 7
+      }
+    ]
+  },
+  {
+    "id": "p068",
+    "sku": "SKU-P068",
+    "slug": "bebek-sampuani-p068",
+    "name": "MiniSoft Bebek Şampuanı",
+    "description": "Bebek Şampuanı, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "minisoft",
+    "categoryId": "anne-bebek",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 16754,
+    "compareAtKurus": null,
+    "rating": 4.8,
+    "reviewCount": 212,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/anne-bebek.svg",
+    "images": [
+      "/images/products/anne-bebek.svg",
+      "/images/products/anne-bebek-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p068-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 8
+      },
+      {
+        "id": "p068-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 8
+      }
+    ]
+  },
+  {
+    "id": "p069",
+    "sku": "SKU-P069",
+    "slug": "puset-ortusu-p069",
+    "name": "MiniSoft Puset Örtüsü",
+    "description": "Puset Örtüsü, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "minisoft",
+    "categoryId": "anne-bebek",
+    "sellerId": "clone-market",
+    "priceKurus": 16927,
+    "compareAtKurus": null,
+    "rating": 4.9,
+    "reviewCount": 215,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/anne-bebek.svg",
+    "images": [
+      "/images/products/anne-bebek.svg",
+      "/images/products/anne-bebek-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p069-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 9
+      },
+      {
+        "id": "p069-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 9
+      }
+    ]
+  },
+  {
+    "id": "p070",
+    "sku": "SKU-P070",
+    "slug": "dis-kasiyici-p070",
+    "name": "MiniSoft Diş Kaşıyıcı",
+    "description": "Diş Kaşıyıcı, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "minisoft",
+    "categoryId": "anne-bebek",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 17100,
+    "compareAtKurus": 23200,
+    "rating": 3.6,
+    "reviewCount": 218,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/anne-bebek.svg",
+    "images": [
+      "/images/products/anne-bebek.svg",
+      "/images/products/anne-bebek-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p070-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 10
+      },
+      {
+        "id": "p070-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 10
+      }
+    ]
+  },
+  {
+    "id": "p071",
+    "sku": "SKU-P071",
+    "slug": "cizgili-defter-p071",
+    "name": "Folio Çizgili Defter",
+    "description": "Çizgili Defter, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "folio",
+    "categoryId": "kitap",
+    "sellerId": "clone-market",
+    "priceKurus": 17273,
+    "compareAtKurus": 19773,
+    "rating": 3.7,
+    "reviewCount": 221,
+    "isDeal": true,
+    "isNew": true,
+    "imageUrl": "/images/products/kitap.svg",
+    "images": [
+      "/images/products/kitap.svg",
+      "/images/products/kitap-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p071-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 11
+      },
+      {
+        "id": "p071-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 11
+      }
+    ]
+  },
+  {
+    "id": "p072",
+    "sku": "SKU-P072",
+    "slug": "roman-seti-p072",
+    "name": "Folio Roman Seti",
+    "description": "Roman Seti, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "folio",
+    "categoryId": "kitap",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 17446,
+    "compareAtKurus": null,
+    "rating": 3.8,
+    "reviewCount": 224,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/kitap.svg",
+    "images": [
+      "/images/products/kitap.svg",
+      "/images/products/kitap-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p072-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 12
+      },
+      {
+        "id": "p072-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p073",
+    "sku": "SKU-P073",
+    "slug": "boya-kalemi-24-lu-p073",
+    "name": "Folio Boya Kalemi 24’lü",
+    "description": "Boya Kalemi 24’lü, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "folio",
+    "categoryId": "kitap",
+    "sellerId": "ege-magaza",
+    "priceKurus": 17619,
+    "compareAtKurus": null,
+    "rating": 3.9,
+    "reviewCount": 227,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/kitap.svg",
+    "images": [
+      "/images/products/kitap.svg",
+      "/images/products/kitap-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p073-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 13
+      },
+      {
+        "id": "p073-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 13
+      }
+    ]
+  },
+  {
+    "id": "p074",
+    "sku": "SKU-P074",
+    "slug": "ajanda-2026-p074",
+    "name": "Folio Ajanda 2026",
+    "description": "Ajanda 2026, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "folio",
+    "categoryId": "kitap",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 17792,
+    "compareAtKurus": 21492,
+    "rating": 4,
+    "reviewCount": 230,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/kitap.svg",
+    "images": [
+      "/images/products/kitap.svg",
+      "/images/products/kitap-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p074-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 14
+      },
+      {
+        "id": "p074-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 14
+      }
+    ]
+  },
+  {
+    "id": "p075",
+    "sku": "SKU-P075",
+    "slug": "sirt-cantasi-p075",
+    "name": "Folio Sırt Çantası",
+    "description": "Sırt Çantası, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "folio",
+    "categoryId": "kitap",
+    "sellerId": "clone-market",
+    "priceKurus": 17965,
+    "compareAtKurus": null,
+    "rating": 4.1,
+    "reviewCount": 233,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/kitap.svg",
+    "images": [
+      "/images/products/kitap.svg",
+      "/images/products/kitap-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p075-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 15
+      },
+      {
+        "id": "p075-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 15
+      }
+    ]
+  },
+  {
+    "id": "p076",
+    "sku": "SKU-P076",
+    "slug": "dolma-kalem-p076",
+    "name": "Folio Dolma Kalem",
+    "description": "Dolma Kalem, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "folio",
+    "categoryId": "kitap",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 18138,
+    "compareAtKurus": null,
+    "rating": 4.2,
+    "reviewCount": 236,
+    "isDeal": false,
+    "isNew": true,
+    "imageUrl": "/images/products/kitap.svg",
+    "images": [
+      "/images/products/kitap.svg",
+      "/images/products/kitap-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p076-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 16
+      },
+      {
+        "id": "p076-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 16
+      }
+    ]
+  },
+  {
+    "id": "p077",
+    "sku": "SKU-P077",
+    "slug": "cocuk-masali-p077",
+    "name": "Folio Çocuk Masalı",
+    "description": "Çocuk Masalı, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "folio",
+    "categoryId": "kitap",
+    "sellerId": "ege-magaza",
+    "priceKurus": 18311,
+    "compareAtKurus": 23211,
+    "rating": 4.3,
+    "reviewCount": 239,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/kitap.svg",
+    "images": [
+      "/images/products/kitap.svg",
+      "/images/products/kitap-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p077-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 17
+      },
+      {
+        "id": "p077-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 17
+      }
+    ]
+  },
+  {
+    "id": "p078",
+    "sku": "SKU-P078",
+    "slug": "sozluk-p078",
+    "name": "Folio Sözlük",
+    "description": "Sözlük, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "folio",
+    "categoryId": "kitap",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 18484,
+    "compareAtKurus": null,
+    "rating": 4.4,
+    "reviewCount": 242,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/kitap.svg",
+    "images": [
+      "/images/products/kitap.svg",
+      "/images/products/kitap-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p078-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 18
+      },
+      {
+        "id": "p078-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 18
+      }
+    ]
+  },
+  {
+    "id": "p079",
+    "sku": "SKU-P079",
+    "slug": "yapiskan-not-p079",
+    "name": "Folio Yapışkan Not",
+    "description": "Yapışkan Not, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "folio",
+    "categoryId": "kitap",
+    "sellerId": "clone-market",
+    "priceKurus": 18657,
+    "compareAtKurus": null,
+    "rating": 4.5,
+    "reviewCount": 245,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/kitap.svg",
+    "images": [
+      "/images/products/kitap.svg",
+      "/images/products/kitap-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p079-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 19
+      },
+      {
+        "id": "p079-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 19
+      }
+    ]
+  },
+  {
+    "id": "p080",
+    "sku": "SKU-P080",
+    "slug": "cetvel-seti-p080",
+    "name": "Folio Cetvel Seti",
+    "description": "Cetvel Seti, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "folio",
+    "categoryId": "kitap",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 18830,
+    "compareAtKurus": 24930,
+    "rating": 4.6,
+    "reviewCount": 8,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/kitap.svg",
+    "images": [
+      "/images/products/kitap.svg",
+      "/images/products/kitap-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p080-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 20
+      },
+      {
+        "id": "p080-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 20
+      }
+    ]
+  },
+  {
+    "id": "p081",
+    "sku": "SKU-P081",
+    "slug": "gunluk-sneaker-p081",
+    "name": "Adım Günlük Sneaker",
+    "description": "Günlük Sneaker, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "adim",
+    "categoryId": "ayakkabi",
+    "sellerId": "clone-market",
+    "priceKurus": 19003,
+    "compareAtKurus": 21503,
+    "rating": 4.7,
+    "reviewCount": 11,
+    "isDeal": true,
+    "isNew": true,
+    "imageUrl": "/images/products/ayakkabi.svg",
+    "images": [
+      "/images/products/ayakkabi.svg",
+      "/images/products/ayakkabi-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p081-siyah-38",
+        "color": "Siyah",
+        "size": "38",
+        "stock": 15
+      },
+      {
+        "id": "p081-siyah-40",
+        "color": "Siyah",
+        "size": "40",
+        "stock": 15
+      },
+      {
+        "id": "p081-siyah-42",
+        "color": "Siyah",
+        "size": "42",
+        "stock": 15
+      },
+      {
+        "id": "p081-beyaz-38",
+        "color": "Beyaz",
+        "size": "38",
+        "stock": 15
+      },
+      {
+        "id": "p081-beyaz-40",
+        "color": "Beyaz",
+        "size": "40",
+        "stock": 15
+      },
+      {
+        "id": "p081-beyaz-42",
+        "color": "Beyaz",
+        "size": "42",
+        "stock": 15
+      }
+    ]
+  },
+  {
+    "id": "p082",
+    "sku": "SKU-P082",
+    "slug": "klasik-loafer-p082",
+    "name": "Adım Klasik Loafer",
+    "description": "Klasik Loafer, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "adim",
+    "categoryId": "ayakkabi",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 19176,
+    "compareAtKurus": null,
+    "rating": 4.8,
+    "reviewCount": 14,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/ayakkabi.svg",
+    "images": [
+      "/images/products/ayakkabi.svg",
+      "/images/products/ayakkabi-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p082-siyah-38",
+        "color": "Siyah",
+        "size": "38",
+        "stock": 16
+      },
+      {
+        "id": "p082-siyah-40",
+        "color": "Siyah",
+        "size": "40",
+        "stock": 16
+      },
+      {
+        "id": "p082-siyah-42",
+        "color": "Siyah",
+        "size": "42",
+        "stock": 16
+      },
+      {
+        "id": "p082-beyaz-38",
+        "color": "Beyaz",
+        "size": "38",
+        "stock": 16
+      },
+      {
+        "id": "p082-beyaz-40",
+        "color": "Beyaz",
+        "size": "40",
+        "stock": 16
+      },
+      {
+        "id": "p082-beyaz-42",
+        "color": "Beyaz",
+        "size": "42",
+        "stock": 16
+      }
+    ]
+  },
+  {
+    "id": "p083",
+    "sku": "SKU-P083",
+    "slug": "bot-p083",
+    "name": "Adım Bot",
+    "description": "Bot, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "adim",
+    "categoryId": "ayakkabi",
+    "sellerId": "ege-magaza",
+    "priceKurus": 19349,
+    "compareAtKurus": null,
+    "rating": 4.9,
+    "reviewCount": 17,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/ayakkabi.svg",
+    "images": [
+      "/images/products/ayakkabi.svg",
+      "/images/products/ayakkabi-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p083-siyah-38",
+        "color": "Siyah",
+        "size": "38",
+        "stock": 17
+      },
+      {
+        "id": "p083-siyah-40",
+        "color": "Siyah",
+        "size": "40",
+        "stock": 17
+      },
+      {
+        "id": "p083-siyah-42",
+        "color": "Siyah",
+        "size": "42",
+        "stock": 17
+      },
+      {
+        "id": "p083-beyaz-38",
+        "color": "Beyaz",
+        "size": "38",
+        "stock": 17
+      },
+      {
+        "id": "p083-beyaz-40",
+        "color": "Beyaz",
+        "size": "40",
+        "stock": 17
+      },
+      {
+        "id": "p083-beyaz-42",
+        "color": "Beyaz",
+        "size": "42",
+        "stock": 17
+      }
+    ]
+  },
+  {
+    "id": "p084",
+    "sku": "SKU-P084",
+    "slug": "sandalet-p084",
+    "name": "Adım Sandalet",
+    "description": "Sandalet, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "adim",
+    "categoryId": "ayakkabi",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 19522,
+    "compareAtKurus": 23222,
+    "rating": 3.6,
+    "reviewCount": 20,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/ayakkabi.svg",
+    "images": [
+      "/images/products/ayakkabi.svg",
+      "/images/products/ayakkabi-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p084-siyah-38",
+        "color": "Siyah",
+        "size": "38",
+        "stock": 18
+      },
+      {
+        "id": "p084-siyah-40",
+        "color": "Siyah",
+        "size": "40",
+        "stock": 18
+      },
+      {
+        "id": "p084-siyah-42",
+        "color": "Siyah",
+        "size": "42",
+        "stock": 18
+      },
+      {
+        "id": "p084-beyaz-38",
+        "color": "Beyaz",
+        "size": "38",
+        "stock": 18
+      },
+      {
+        "id": "p084-beyaz-40",
+        "color": "Beyaz",
+        "size": "40",
+        "stock": 18
+      },
+      {
+        "id": "p084-beyaz-42",
+        "color": "Beyaz",
+        "size": "42",
+        "stock": 18
+      }
+    ]
+  },
+  {
+    "id": "p085",
+    "sku": "SKU-P085",
+    "slug": "omuz-cantasi-p085",
+    "name": "Adım Omuz Çantası",
+    "description": "Omuz Çantası, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "adim",
+    "categoryId": "ayakkabi",
+    "sellerId": "clone-market",
+    "priceKurus": 19695,
+    "compareAtKurus": null,
+    "rating": 3.7,
+    "reviewCount": 23,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/ayakkabi.svg",
+    "images": [
+      "/images/products/ayakkabi.svg",
+      "/images/products/ayakkabi-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p085-siyah-38",
+        "color": "Siyah",
+        "size": "38",
+        "stock": 19
+      },
+      {
+        "id": "p085-siyah-40",
+        "color": "Siyah",
+        "size": "40",
+        "stock": 19
+      },
+      {
+        "id": "p085-siyah-42",
+        "color": "Siyah",
+        "size": "42",
+        "stock": 19
+      },
+      {
+        "id": "p085-beyaz-38",
+        "color": "Beyaz",
+        "size": "38",
+        "stock": 19
+      },
+      {
+        "id": "p085-beyaz-40",
+        "color": "Beyaz",
+        "size": "40",
+        "stock": 19
+      },
+      {
+        "id": "p085-beyaz-42",
+        "color": "Beyaz",
+        "size": "42",
+        "stock": 19
+      }
+    ]
+  },
+  {
+    "id": "p086",
+    "sku": "SKU-P086",
+    "slug": "sirt-cantasi-deri-p086",
+    "name": "Adım Sırt Çantası Deri",
+    "description": "Sırt Çantası Deri, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "adim",
+    "categoryId": "ayakkabi",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 19868,
+    "compareAtKurus": null,
+    "rating": 3.8,
+    "reviewCount": 26,
+    "isDeal": false,
+    "isNew": true,
+    "imageUrl": "/images/products/ayakkabi.svg",
+    "images": [
+      "/images/products/ayakkabi.svg",
+      "/images/products/ayakkabi-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p086-siyah-38",
+        "color": "Siyah",
+        "size": "38",
+        "stock": 20
+      },
+      {
+        "id": "p086-siyah-40",
+        "color": "Siyah",
+        "size": "40",
+        "stock": 20
+      },
+      {
+        "id": "p086-siyah-42",
+        "color": "Siyah",
+        "size": "42",
+        "stock": 20
+      },
+      {
+        "id": "p086-beyaz-38",
+        "color": "Beyaz",
+        "size": "38",
+        "stock": 20
+      },
+      {
+        "id": "p086-beyaz-40",
+        "color": "Beyaz",
+        "size": "40",
+        "stock": 20
+      },
+      {
+        "id": "p086-beyaz-42",
+        "color": "Beyaz",
+        "size": "42",
+        "stock": 20
+      }
+    ]
+  },
+  {
+    "id": "p087",
+    "sku": "SKU-P087",
+    "slug": "cuzdan-p087",
+    "name": "Adım Cüzdan",
+    "description": "Cüzdan, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "adim",
+    "categoryId": "ayakkabi",
+    "sellerId": "ege-magaza",
+    "priceKurus": 20041,
+    "compareAtKurus": 24941,
+    "rating": 3.9,
+    "reviewCount": 29,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/ayakkabi.svg",
+    "images": [
+      "/images/products/ayakkabi.svg",
+      "/images/products/ayakkabi-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p087-siyah-38",
+        "color": "Siyah",
+        "size": "38",
+        "stock": 21
+      },
+      {
+        "id": "p087-siyah-40",
+        "color": "Siyah",
+        "size": "40",
+        "stock": 21
+      },
+      {
+        "id": "p087-siyah-42",
+        "color": "Siyah",
+        "size": "42",
+        "stock": 21
+      },
+      {
+        "id": "p087-beyaz-38",
+        "color": "Beyaz",
+        "size": "38",
+        "stock": 21
+      },
+      {
+        "id": "p087-beyaz-40",
+        "color": "Beyaz",
+        "size": "40",
+        "stock": 21
+      },
+      {
+        "id": "p087-beyaz-42",
+        "color": "Beyaz",
+        "size": "42",
+        "stock": 21
+      }
+    ]
+  },
+  {
+    "id": "p088",
+    "sku": "SKU-P088",
+    "slug": "kemer-p088",
+    "name": "Adım Kemer",
+    "description": "Kemer, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "adim",
+    "categoryId": "ayakkabi",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 20214,
+    "compareAtKurus": null,
+    "rating": 4,
+    "reviewCount": 32,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/ayakkabi.svg",
+    "images": [
+      "/images/products/ayakkabi.svg",
+      "/images/products/ayakkabi-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p088-siyah-38",
+        "color": "Siyah",
+        "size": "38",
+        "stock": 4
+      },
+      {
+        "id": "p088-siyah-40",
+        "color": "Siyah",
+        "size": "40",
+        "stock": 4
+      },
+      {
+        "id": "p088-siyah-42",
+        "color": "Siyah",
+        "size": "42",
+        "stock": 4
+      },
+      {
+        "id": "p088-beyaz-38",
+        "color": "Beyaz",
+        "size": "38",
+        "stock": 4
+      },
+      {
+        "id": "p088-beyaz-40",
+        "color": "Beyaz",
+        "size": "40",
+        "stock": 4
+      },
+      {
+        "id": "p088-beyaz-42",
+        "color": "Beyaz",
+        "size": "42",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p089",
+    "sku": "SKU-P089",
+    "slug": "topuklu-ayakkabi-p089",
+    "name": "Adım Topuklu Ayakkabı",
+    "description": "Topuklu Ayakkabı, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "adim",
+    "categoryId": "ayakkabi",
+    "sellerId": "clone-market",
+    "priceKurus": 20387,
+    "compareAtKurus": null,
+    "rating": 4.1,
+    "reviewCount": 35,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/ayakkabi.svg",
+    "images": [
+      "/images/products/ayakkabi.svg",
+      "/images/products/ayakkabi-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p089-siyah-38",
+        "color": "Siyah",
+        "size": "38",
+        "stock": 5
+      },
+      {
+        "id": "p089-siyah-40",
+        "color": "Siyah",
+        "size": "40",
+        "stock": 5
+      },
+      {
+        "id": "p089-siyah-42",
+        "color": "Siyah",
+        "size": "42",
+        "stock": 5
+      },
+      {
+        "id": "p089-beyaz-38",
+        "color": "Beyaz",
+        "size": "38",
+        "stock": 5
+      },
+      {
+        "id": "p089-beyaz-40",
+        "color": "Beyaz",
+        "size": "40",
+        "stock": 5
+      },
+      {
+        "id": "p089-beyaz-42",
+        "color": "Beyaz",
+        "size": "42",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p090",
+    "sku": "SKU-P090",
+    "slug": "ev-terligi-p090",
+    "name": "Adım Ev Terliği",
+    "description": "Ev Terliği, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "adim",
+    "categoryId": "ayakkabi",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 20560,
+    "compareAtKurus": 26660,
+    "rating": 4.2,
+    "reviewCount": 38,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/ayakkabi.svg",
+    "images": [
+      "/images/products/ayakkabi.svg",
+      "/images/products/ayakkabi-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p090-siyah-38",
+        "color": "Siyah",
+        "size": "38",
+        "stock": 6
+      },
+      {
+        "id": "p090-siyah-40",
+        "color": "Siyah",
+        "size": "40",
+        "stock": 6
+      },
+      {
+        "id": "p090-siyah-42",
+        "color": "Siyah",
+        "size": "42",
+        "stock": 6
+      },
+      {
+        "id": "p090-beyaz-38",
+        "color": "Beyaz",
+        "size": "38",
+        "stock": 6
+      },
+      {
+        "id": "p090-beyaz-40",
+        "color": "Beyaz",
+        "size": "40",
+        "stock": 6
+      },
+      {
+        "id": "p090-beyaz-42",
+        "color": "Beyaz",
+        "size": "42",
+        "stock": 6
+      }
+    ]
+  },
+  {
+    "id": "p091",
+    "sku": "SKU-P091",
+    "slug": "kedi-mamasi-2-kg-p091",
+    "name": "Pati Kedi Maması 2 kg",
+    "description": "Kedi Maması 2 kg, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "pati",
+    "categoryId": "petshop",
+    "sellerId": "clone-market",
+    "priceKurus": 20733,
+    "compareAtKurus": 23233,
+    "rating": 4.3,
+    "reviewCount": 41,
+    "isDeal": true,
+    "isNew": true,
+    "imageUrl": "/images/products/petshop.svg",
+    "images": [
+      "/images/products/petshop.svg",
+      "/images/products/petshop-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p091-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 13
+      },
+      {
+        "id": "p091-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 13
+      }
+    ]
+  },
+  {
+    "id": "p092",
+    "sku": "SKU-P092",
+    "slug": "kopek-mamasi-3-kg-p092",
+    "name": "Pati Köpek Maması 3 kg",
+    "description": "Köpek Maması 3 kg, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "pati",
+    "categoryId": "petshop",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 20906,
+    "compareAtKurus": null,
+    "rating": 4.4,
+    "reviewCount": 44,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/petshop.svg",
+    "images": [
+      "/images/products/petshop.svg",
+      "/images/products/petshop-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p092-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 14
+      },
+      {
+        "id": "p092-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 14
+      }
+    ]
+  },
+  {
+    "id": "p093",
+    "sku": "SKU-P093",
+    "slug": "kedi-kumu-p093",
+    "name": "Pati Kedi Kumu",
+    "description": "Kedi Kumu, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "pati",
+    "categoryId": "petshop",
+    "sellerId": "ege-magaza",
+    "priceKurus": 21079,
+    "compareAtKurus": null,
+    "rating": 4.5,
+    "reviewCount": 47,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/petshop.svg",
+    "images": [
+      "/images/products/petshop.svg",
+      "/images/products/petshop-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p093-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 15
+      },
+      {
+        "id": "p093-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 15
+      }
+    ]
+  },
+  {
+    "id": "p094",
+    "sku": "SKU-P094",
+    "slug": "tasma-p094",
+    "name": "Pati Tasma",
+    "description": "Tasma, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "pati",
+    "categoryId": "petshop",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 21252,
+    "compareAtKurus": 24952,
+    "rating": 4.6,
+    "reviewCount": 50,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/petshop.svg",
+    "images": [
+      "/images/products/petshop.svg",
+      "/images/products/petshop-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p094-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 16
+      },
+      {
+        "id": "p094-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 16
+      }
+    ]
+  },
+  {
+    "id": "p095",
+    "sku": "SKU-P095",
+    "slug": "oyuncak-top-p095",
+    "name": "Pati Oyuncak Top",
+    "description": "Oyuncak Top, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "pati",
+    "categoryId": "petshop",
+    "sellerId": "clone-market",
+    "priceKurus": 21425,
+    "compareAtKurus": null,
+    "rating": 4.7,
+    "reviewCount": 53,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/petshop.svg",
+    "images": [
+      "/images/products/petshop.svg",
+      "/images/products/petshop-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p095-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 17
+      },
+      {
+        "id": "p095-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 17
+      }
+    ]
+  },
+  {
+    "id": "p096",
+    "sku": "SKU-P096",
+    "slug": "mama-kabi-p096",
+    "name": "Pati Mama Kabı",
+    "description": "Mama Kabı, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "pati",
+    "categoryId": "petshop",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 21598,
+    "compareAtKurus": null,
+    "rating": 4.8,
+    "reviewCount": 56,
+    "isDeal": false,
+    "isNew": true,
+    "imageUrl": "/images/products/petshop.svg",
+    "images": [
+      "/images/products/petshop.svg",
+      "/images/products/petshop-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p096-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 18
+      },
+      {
+        "id": "p096-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 18
+      }
+    ]
+  },
+  {
+    "id": "p097",
+    "sku": "SKU-P097",
+    "slug": "tirmalama-tahtasi-p097",
+    "name": "Pati Tırmalama Tahtası",
+    "description": "Tırmalama Tahtası, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "pati",
+    "categoryId": "petshop",
+    "sellerId": "ege-magaza",
+    "priceKurus": 21771,
+    "compareAtKurus": 26671,
+    "rating": 4.9,
+    "reviewCount": 59,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/petshop.svg",
+    "images": [
+      "/images/products/petshop.svg",
+      "/images/products/petshop-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p097-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 19
+      },
+      {
+        "id": "p097-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 19
+      }
+    ]
+  },
+  {
+    "id": "p098",
+    "sku": "SKU-P098",
+    "slug": "sampuan-pet-p098",
+    "name": "Pati Şampuan Pet",
+    "description": "Şampuan Pet, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "pati",
+    "categoryId": "petshop",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 21944,
+    "compareAtKurus": null,
+    "rating": 3.6,
+    "reviewCount": 62,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/petshop.svg",
+    "images": [
+      "/images/products/petshop.svg",
+      "/images/products/petshop-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p098-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 20
+      },
+      {
+        "id": "p098-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 20
+      }
+    ]
+  },
+  {
+    "id": "p099",
+    "sku": "SKU-P099",
+    "slug": "odul-mamasi-p099",
+    "name": "Pati Ödül Maması",
+    "description": "Ödül Maması, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "pati",
+    "categoryId": "petshop",
+    "sellerId": "clone-market",
+    "priceKurus": 22117,
+    "compareAtKurus": null,
+    "rating": 3.7,
+    "reviewCount": 65,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/petshop.svg",
+    "images": [
+      "/images/products/petshop.svg",
+      "/images/products/petshop-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p099-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 21
+      },
+      {
+        "id": "p099-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 21
+      }
+    ]
+  },
+  {
+    "id": "p100",
+    "sku": "SKU-P100",
+    "slug": "tasima-cantasi-p100",
+    "name": "Pati Taşıma Çantası",
+    "description": "Taşıma Çantası, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "pati",
+    "categoryId": "petshop",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 22290,
+    "compareAtKurus": 28390,
+    "rating": 3.8,
+    "reviewCount": 68,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/petshop.svg",
+    "images": [
+      "/images/products/petshop.svg",
+      "/images/products/petshop-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p100-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 4
+      },
+      {
+        "id": "p100-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p101",
+    "sku": "SKU-P101",
+    "slug": "telefon-tutucu-p101",
+    "name": "Rota Telefon Tutucu",
+    "description": "Telefon Tutucu, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "rota",
+    "categoryId": "otomotiv",
+    "sellerId": "clone-market",
+    "priceKurus": 22463,
+    "compareAtKurus": 24963,
+    "rating": 3.9,
+    "reviewCount": 71,
+    "isDeal": true,
+    "isNew": true,
+    "imageUrl": "/images/products/otomotiv.svg",
+    "images": [
+      "/images/products/otomotiv.svg",
+      "/images/products/otomotiv-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p101-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 5
+      },
+      {
+        "id": "p101-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p102",
+    "sku": "SKU-P102",
+    "slug": "arac-sarji-p102",
+    "name": "Rota Araç Şarjı",
+    "description": "Araç Şarjı, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "rota",
+    "categoryId": "otomotiv",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 22636,
+    "compareAtKurus": null,
+    "rating": 4,
+    "reviewCount": 74,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/otomotiv.svg",
+    "images": [
+      "/images/products/otomotiv.svg",
+      "/images/products/otomotiv-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p102-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 6
+      },
+      {
+        "id": "p102-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 6
+      }
+    ]
+  },
+  {
+    "id": "p103",
+    "sku": "SKU-P103",
+    "slug": "cam-suyu-p103",
+    "name": "Rota Cam Suyu",
+    "description": "Cam Suyu, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "rota",
+    "categoryId": "otomotiv",
+    "sellerId": "ege-magaza",
+    "priceKurus": 22809,
+    "compareAtKurus": null,
+    "rating": 4.1,
+    "reviewCount": 77,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/otomotiv.svg",
+    "images": [
+      "/images/products/otomotiv.svg",
+      "/images/products/otomotiv-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p103-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 7
+      },
+      {
+        "id": "p103-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 7
+      }
+    ]
+  },
+  {
+    "id": "p104",
+    "sku": "SKU-P104",
+    "slug": "oto-kokusu-p104",
+    "name": "Rota Oto Kokusu",
+    "description": "Oto Kokusu, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "rota",
+    "categoryId": "otomotiv",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 22982,
+    "compareAtKurus": 26682,
+    "rating": 4.2,
+    "reviewCount": 80,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/otomotiv.svg",
+    "images": [
+      "/images/products/otomotiv.svg",
+      "/images/products/otomotiv-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p104-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 8
+      },
+      {
+        "id": "p104-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 8
+      }
+    ]
+  },
+  {
+    "id": "p105",
+    "sku": "SKU-P105",
+    "slug": "bagaj-organizer-p105",
+    "name": "Rota Bagaj Organizer",
+    "description": "Bagaj Organizer, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "rota",
+    "categoryId": "otomotiv",
+    "sellerId": "clone-market",
+    "priceKurus": 23155,
+    "compareAtKurus": null,
+    "rating": 4.3,
+    "reviewCount": 83,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/otomotiv.svg",
+    "images": [
+      "/images/products/otomotiv.svg",
+      "/images/products/otomotiv-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p105-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 9
+      },
+      {
+        "id": "p105-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 9
+      }
+    ]
+  },
+  {
+    "id": "p106",
+    "sku": "SKU-P106",
+    "slug": "guneslik-p106",
+    "name": "Rota Güneşlik",
+    "description": "Güneşlik, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "rota",
+    "categoryId": "otomotiv",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 23328,
+    "compareAtKurus": null,
+    "rating": 4.4,
+    "reviewCount": 86,
+    "isDeal": false,
+    "isNew": true,
+    "imageUrl": "/images/products/otomotiv.svg",
+    "images": [
+      "/images/products/otomotiv.svg",
+      "/images/products/otomotiv-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p106-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 10
+      },
+      {
+        "id": "p106-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 10
+      }
+    ]
+  },
+  {
+    "id": "p107",
+    "sku": "SKU-P107",
+    "slug": "lastik-parlatici-p107",
+    "name": "Rota Lastik Parlatıcı",
+    "description": "Lastik Parlatıcı, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "rota",
+    "categoryId": "otomotiv",
+    "sellerId": "ege-magaza",
+    "priceKurus": 23501,
+    "compareAtKurus": 28401,
+    "rating": 4.5,
+    "reviewCount": 89,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/otomotiv.svg",
+    "images": [
+      "/images/products/otomotiv.svg",
+      "/images/products/otomotiv-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p107-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 11
+      },
+      {
+        "id": "p107-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 11
+      }
+    ]
+  },
+  {
+    "id": "p108",
+    "sku": "SKU-P108",
+    "slug": "acil-set-p108",
+    "name": "Rota Acil Set",
+    "description": "Acil Set, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "rota",
+    "categoryId": "otomotiv",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 23674,
+    "compareAtKurus": null,
+    "rating": 4.6,
+    "reviewCount": 92,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/otomotiv.svg",
+    "images": [
+      "/images/products/otomotiv.svg",
+      "/images/products/otomotiv-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p108-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 12
+      },
+      {
+        "id": "p108-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p109",
+    "sku": "SKU-P109",
+    "slug": "koltuk-kilifi-p109",
+    "name": "Rota Koltuk Kılıfı",
+    "description": "Koltuk Kılıfı, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "rota",
+    "categoryId": "otomotiv",
+    "sellerId": "clone-market",
+    "priceKurus": 23847,
+    "compareAtKurus": null,
+    "rating": 4.7,
+    "reviewCount": 95,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/otomotiv.svg",
+    "images": [
+      "/images/products/otomotiv.svg",
+      "/images/products/otomotiv-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p109-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 13
+      },
+      {
+        "id": "p109-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 13
+      }
+    ]
+  },
+  {
+    "id": "p110",
+    "sku": "SKU-P110",
+    "slug": "paspas-takimi-p110",
+    "name": "Rota Paspas Takımı",
+    "description": "Paspas Takımı, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "rota",
+    "categoryId": "otomotiv",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 24020,
+    "compareAtKurus": 30120,
+    "rating": 4.8,
+    "reviewCount": 98,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/otomotiv.svg",
+    "images": [
+      "/images/products/otomotiv.svg",
+      "/images/products/otomotiv-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p110-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 14
+      },
+      {
+        "id": "p110-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 14
+      }
+    ]
+  },
+  {
+    "id": "p111",
+    "sku": "SKU-P111",
+    "slug": "yapi-bloklari-p111",
+    "name": "Oyunla Yapı Blokları",
+    "description": "Yapı Blokları, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "oyunla",
+    "categoryId": "oyuncak",
+    "sellerId": "clone-market",
+    "priceKurus": 24193,
+    "compareAtKurus": 26693,
+    "rating": 4.9,
+    "reviewCount": 101,
+    "isDeal": true,
+    "isNew": true,
+    "imageUrl": "/images/products/oyuncak.svg",
+    "images": [
+      "/images/products/oyuncak.svg",
+      "/images/products/oyuncak-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p111-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 15
+      },
+      {
+        "id": "p111-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 15
+      }
+    ]
+  },
+  {
+    "id": "p112",
+    "sku": "SKU-P112",
+    "slug": "puzzle-500-parca-p112",
+    "name": "Oyunla Puzzle 500 Parça",
+    "description": "Puzzle 500 Parça, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "oyunla",
+    "categoryId": "oyuncak",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 24366,
+    "compareAtKurus": null,
+    "rating": 3.6,
+    "reviewCount": 104,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/oyuncak.svg",
+    "images": [
+      "/images/products/oyuncak.svg",
+      "/images/products/oyuncak-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p112-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 16
+      },
+      {
+        "id": "p112-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 16
+      }
+    ]
+  },
+  {
+    "id": "p113",
+    "sku": "SKU-P113",
+    "slug": "uzaktan-kumandali-araba-p113",
+    "name": "Oyunla Uzaktan Kumandalı Araba",
+    "description": "Uzaktan Kumandalı Araba, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "oyunla",
+    "categoryId": "oyuncak",
+    "sellerId": "ege-magaza",
+    "priceKurus": 24539,
+    "compareAtKurus": null,
+    "rating": 3.7,
+    "reviewCount": 107,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/oyuncak.svg",
+    "images": [
+      "/images/products/oyuncak.svg",
+      "/images/products/oyuncak-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p113-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 17
+      },
+      {
+        "id": "p113-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 17
+      }
+    ]
+  },
+  {
+    "id": "p114",
+    "sku": "SKU-P114",
+    "slug": "pelus-ayi-p114",
+    "name": "Oyunla Peluş Ayı",
+    "description": "Peluş Ayı, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "oyunla",
+    "categoryId": "oyuncak",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 24712,
+    "compareAtKurus": 28412,
+    "rating": 3.8,
+    "reviewCount": 110,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/oyuncak.svg",
+    "images": [
+      "/images/products/oyuncak.svg",
+      "/images/products/oyuncak-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p114-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 18
+      },
+      {
+        "id": "p114-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 18
+      }
+    ]
+  },
+  {
+    "id": "p115",
+    "sku": "SKU-P115",
+    "slug": "masa-oyunu-p115",
+    "name": "Oyunla Masa Oyunu",
+    "description": "Masa Oyunu, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "oyunla",
+    "categoryId": "oyuncak",
+    "sellerId": "clone-market",
+    "priceKurus": 24885,
+    "compareAtKurus": null,
+    "rating": 3.9,
+    "reviewCount": 113,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/oyuncak.svg",
+    "images": [
+      "/images/products/oyuncak.svg",
+      "/images/products/oyuncak-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p115-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 19
+      },
+      {
+        "id": "p115-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 19
+      }
+    ]
+  },
+  {
+    "id": "p116",
+    "sku": "SKU-P116",
+    "slug": "su-tabancasi-p116",
+    "name": "Oyunla Su Tabancası",
+    "description": "Su Tabancası, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "oyunla",
+    "categoryId": "oyuncak",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 25058,
+    "compareAtKurus": null,
+    "rating": 4,
+    "reviewCount": 116,
+    "isDeal": false,
+    "isNew": true,
+    "imageUrl": "/images/products/oyuncak.svg",
+    "images": [
+      "/images/products/oyuncak.svg",
+      "/images/products/oyuncak-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p116-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 20
+      },
+      {
+        "id": "p116-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 20
+      }
+    ]
+  },
+  {
+    "id": "p117",
+    "sku": "SKU-P117",
+    "slug": "mutfak-seti-p117",
+    "name": "Oyunla Mutfak Seti",
+    "description": "Mutfak Seti, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "oyunla",
+    "categoryId": "oyuncak",
+    "sellerId": "ege-magaza",
+    "priceKurus": 25231,
+    "compareAtKurus": 30131,
+    "rating": 4.1,
+    "reviewCount": 119,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/oyuncak.svg",
+    "images": [
+      "/images/products/oyuncak.svg",
+      "/images/products/oyuncak-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p117-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 21
+      },
+      {
+        "id": "p117-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 21
+      }
+    ]
+  },
+  {
+    "id": "p118",
+    "sku": "SKU-P118",
+    "slug": "robot-figur-p118",
+    "name": "Oyunla Robot Figür",
+    "description": "Robot Figür, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "oyunla",
+    "categoryId": "oyuncak",
+    "sellerId": "marmara-outlet",
+    "priceKurus": 25404,
+    "compareAtKurus": null,
+    "rating": 4.2,
+    "reviewCount": 122,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/oyuncak.svg",
+    "images": [
+      "/images/products/oyuncak.svg",
+      "/images/products/oyuncak-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p118-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 4
+      },
+      {
+        "id": "p118-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p119",
+    "sku": "SKU-P119",
+    "slug": "boyama-seti-p119",
+    "name": "Oyunla Boyama Seti",
+    "description": "Boyama Seti, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "oyunla",
+    "categoryId": "oyuncak",
+    "sellerId": "clone-market",
+    "priceKurus": 25577,
+    "compareAtKurus": null,
+    "rating": 4.3,
+    "reviewCount": 125,
+    "isDeal": true,
+    "isNew": false,
+    "imageUrl": "/images/products/oyuncak.svg",
+    "images": [
+      "/images/products/oyuncak.svg",
+      "/images/products/oyuncak-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p119-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 5
+      },
+      {
+        "id": "p119-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p120",
+    "sku": "SKU-P120",
+    "slug": "scooter-p120",
+    "name": "Oyunla Scooter",
+    "description": "Scooter, eğitim amaçlı örnek katalog kaydıdır. Günlük kullanım için üretilmiş örnek üründür.",
+    "brandId": "oyunla",
+    "categoryId": "oyuncak",
+    "sellerId": "anadolu-depo",
+    "priceKurus": 25750,
+    "compareAtKurus": 31850,
+    "rating": 4.4,
+    "reviewCount": 128,
+    "isDeal": false,
+    "isNew": false,
+    "imageUrl": "/images/products/oyuncak.svg",
+    "images": [
+      "/images/products/oyuncak.svg",
+      "/images/products/oyuncak-alt.svg"
+    ],
+    "variants": [
+      {
+        "id": "p120-siyah-standart",
+        "color": "Siyah",
+        "size": "Standart",
+        "stock": 6
+      },
+      {
+        "id": "p120-beyaz-standart",
+        "color": "Beyaz",
+        "size": "Standart",
+        "stock": 6
+      }
+    ]
+  }
+]
