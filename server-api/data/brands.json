@@ -1,0 +1,62 @@
+[
+  {
+    "id": "nova",
+    "slug": "nova",
+    "name": "NovaTech"
+  },
+  {
+    "id": "lina",
+    "slug": "lina",
+    "name": "LinaModa"
+  },
+  {
+    "id": "evora",
+    "slug": "evora",
+    "name": "Evora"
+  },
+  {
+    "id": "marketia",
+    "slug": "marketia",
+    "name": "Marketia"
+  },
+  {
+    "id": "purelia",
+    "slug": "purelia",
+    "name": "Purelia"
+  },
+  {
+    "id": "aktive",
+    "slug": "aktive",
+    "name": "Aktive"
+  },
+  {
+    "id": "minisoft",
+    "slug": "minisoft",
+    "name": "MiniSoft"
+  },
+  {
+    "id": "folio",
+    "slug": "folio",
+    "name": "Folio"
+  },
+  {
+    "id": "adim",
+    "slug": "adim",
+    "name": "Adım"
+  },
+  {
+    "id": "pati",
+    "slug": "pati",
+    "name": "Pati"
+  },
+  {
+    "id": "rota",
+    "slug": "rota",
+    "name": "Rota"
+  },
+  {
+    "id": "oyunla",
+    "slug": "oyunla",
+    "name": "Oyunla"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "elektronik",
+    "slug": "elektronik",
+    "name": "Elektronik",
+    "parentId": null
+  },
+  {
+    "id": "moda",
+    "slug": "moda",
+    "name": "Moda",
+    "parentId": null
+  },
+  {
+    "id": "ev-yasam",
+    "slug": "ev-yasam",
+    "name": "Ev ve Yaşam",
+    "parentId": null
+  },
+  {
+    "id": "supermarket",
+    "slug": "supermarket",
+    "name": "Süpermarket",
+    "parentId": null
+  },
+  {
+    "id": "kozmetik",
+    "slug": "kozmetik",
+    "name": "Kozmetik",
+    "parentId": null
+  },
+  {
+    "id": "spor",
+    "slug": "spor",
+    "name": "Spor",
+    "parentId": null
+  },
+  {
+    "id": "anne-bebek",
+    "slug": "anne-bebek",
+    "name": "Anne ve Bebek",
+    "parentId": null
+  },
+  {
+    "id": "kitap",
+    "slug": "kitap",
+    "name": "Kitap ve Kırtasiye",
+    "parentId": null
+  },
+  {
+    "id": "ayakkabi",
+    "slug": "ayakkabi",
+    "name": "Ayakkabı ve Çanta",
+    "parentId": null
+  },
+  {
+    "id": "petshop",
+    "slug": "petshop",
+    "name": "Pet Shop",
+    "parentId": null
+  },
+  {
+    "id": "otomotiv",
+    "slug": "otomotiv",
+    "name": "Otomotiv",
+    "parentId": null
+  },
+  {
+    "id": "oyuncak",
+    "slug": "oyuncak",
+    "name": "Oyuncak",
+    "parentId": null
+  }
+]

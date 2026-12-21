@@ -1,0 +1,22 @@
+[
+  {
+    "id": "clone-market",
+    "slug": "clone-market",
+    "name": "Clone Market"
+  },
+  {
+    "id": "anadolu-depo",
+    "slug": "anadolu-depo",
+    "name": "Anadolu Depo"
+  },
+  {
+    "id": "ege-magaza",
+    "slug": "ege-magaza",
+    "name": "Ege Mağaza"
+  },
+  {
+    "id": "marmara-outlet",
+    "slug": "marmara-outlet",
+    "name": "Marmara Outlet"
+  }
+]
