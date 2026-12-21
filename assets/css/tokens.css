@@ -1,0 +1,16 @@
+:root {
+  --pz-blue: #0137f3;
+  --pz-navy: #1d1e32;
+  --pz-bg: #ffffff;
+  --pz-surface: #ffffff;
+  --pz-search-bg: #f3f4f6;
+  --pz-text: #1a1a1a;
+  --pz-text-muted: #555665;
+  --pz-border: #e8e8ed;
+  --pz-danger: #d32f2f;
+  --pz-success: #2e7d32;
+  --pz-radius: 8px;
+  --pz-container: 1200px;
+  --pz-font: 'Segoe UI', sans-serif;
+  --pz-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
