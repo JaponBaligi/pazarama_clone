@@ -1,0 +1,23 @@
+[
+  {
+    "id": "b1",
+    "title": "Elektronikte örnek fırsat",
+    "subtitle": "Kulaklık ve saatlerde vitrin",
+    "href": "/kategori/elektronik",
+    "imageUrl": "/images/banners/hero-1.svg"
+  },
+  {
+    "id": "b2",
+    "title": "Moda seçkisi",
+    "subtitle": "Yeni sezon örnek parçalar",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/banners/hero-2.svg"
+  },
+  {
+    "id": "b3",
+    "title": "Ev yenileme",
+    "subtitle": "Mutfak ve yaşam ürünleri",
+    "href": "/kampanya/ev-yenileme",
+    "imageUrl": "/images/banners/hero-3.svg"
+  }
+]

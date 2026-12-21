@@ -1,0 +1,32 @@
+{
+  "hakkimizda": {
+    "slug": "hakkimizda",
+    "title": "Hakkımızda",
+    "body": "Bu site, web programlama dersi için hazırlanmış eğitim amaçlı bir ön yüz klonudur. Gerçek satış yapılmaz."
+  },
+  "sss": {
+    "slug": "sss",
+    "title": "Sıkça Sorulan Sorular",
+    "body": "Siparişler simüle edilir. Ödeme tahsil edilmez. Kargo takibi örnek durumlarla gösterilir."
+  },
+  "iletisim": {
+    "slug": "iletisim",
+    "title": "İletişim",
+    "body": "Destek formu eğitim demosudur. Gönderilen mesajlar kaydedilmez."
+  },
+  "gizlilik": {
+    "slug": "gizlilik",
+    "title": "Gizlilik Politikası",
+    "body": "Demo hesap verileri Firebase üzerinde, yalnızca ilgili kullanıcının erişimine açık tutulur."
+  },
+  "iade": {
+    "slug": "iade",
+    "title": "İade ve Değişim",
+    "body": "İade süreci simüle edilir. Gerçek kargo oluşturulmaz."
+  },
+  "kullanim-kosullari": {
+    "slug": "kullanim-kosullari",
+    "title": "Kullanım Koşulları",
+    "body": "Proje yayımlanmaz ve ticari kullanılmaz."
+  }
+}
