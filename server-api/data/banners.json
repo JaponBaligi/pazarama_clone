@@ -1,23 +1,1991 @@
 [
   {
-    "id": "b1",
-    "title": "Elektronikte örnek fırsat",
-    "subtitle": "Kulaklık ve saatlerde vitrin",
-    "href": "/kategori/elektronik",
-    "imageUrl": "/images/banners/hero-1.svg"
+    "id": "h001",
+    "title": "Yeni Yıl",
+    "subtitle": "",
+    "href": "/kategori/ev-yasam",
+    "imageUrl": "/images/heroes/xb1jlmv6yv6ax2tu0jhrx.jpg",
+    "placement": "hero",
+    "group": "avantajli"
   },
   {
-    "id": "b2",
-    "title": "Moda seçkisi",
-    "subtitle": "Yeni sezon örnek parçalar",
+    "id": "h002",
+    "title": "Fullstar Perakende Seçili Ürünlerde İndirim",
+    "subtitle": "",
+    "href": "/firsatlar",
+    "imageUrl": "/images/heroes/bddf_kfggti7okhcaafr5.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h003",
+    "title": "Sabri Özel Pazarama'da! Seçili ürünlerde %70'e varan İndirim",
+    "subtitle": "",
     "href": "/kategori/moda",
-    "imageUrl": "/images/banners/hero-2.svg"
+    "imageUrl": "/images/heroes/hpa5lhlghvrzbukeynvg.jpg",
+    "placement": "hero",
+    "group": "avantajli"
   },
   {
-    "id": "b3",
-    "title": "Ev yenileme",
-    "subtitle": "Mutfak ve yaşam ürünleri",
-    "href": "/kampanya/ev-yenileme",
-    "imageUrl": "/images/banners/hero-3.svg"
+    "id": "h004",
+    "title": "Millerin Pazarama'da Alışverişe Dönüşsün",
+    "subtitle": "",
+    "href": "/hesabim/puanlarim",
+    "imageUrl": "/images/heroes/oeivjthcebzgeswhaldni.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h005",
+    "title": "Parfümlerde İndirim",
+    "subtitle": "",
+    "href": "/kategori/kozmetik",
+    "imageUrl": "/images/heroes/gcpmcubb0bc73cnfdovbr.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h006",
+    "title": "Züber 1.000 TL'ye 250 TL Kupon",
+    "subtitle": "",
+    "href": "/kategori/supermarket",
+    "imageUrl": "/images/heroes/wt0g0luiitozamkuqszeu.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h007",
+    "title": "2000 TL altı hediye seçkisi!",
+    "subtitle": "",
+    "href": "/kategori/ev-yasam",
+    "imageUrl": "/images/heroes/50v_u8c_i9g7j0milsotp.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h008",
+    "title": "Anadoludan Lezzetler",
+    "subtitle": "",
+    "href": "/kategori/supermarket",
+    "imageUrl": "/images/heroes/2yakbmv4uikqb5ihwqolz.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h009",
+    "title": "5000 TL altı hediye seçkisi!",
+    "subtitle": "",
+    "href": "/kategori/ev-yasam",
+    "imageUrl": "/images/heroes/4lhqj_h6_6xrslxungnyr.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h010",
+    "title": "10.000 TL altı hediye seçkisi!",
+    "subtitle": "",
+    "href": "/kategori/ev-yasam",
+    "imageUrl": "/images/heroes/fk2pgptnbnjkxpfdz5by2.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h011",
+    "title": "Yılbaşı Ağaçlarında İndirim Fırsatı",
+    "subtitle": "",
+    "href": "/kategori/ev-yasam",
+    "imageUrl": "/images/heroes/dwuk1ii_eitjqvo7ep1j.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h012",
+    "title": "Ev Terliklerinde Yılbaşı Fırsatları",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/yv_gcoakyompxio3svusl.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h013",
+    "title": "Yeni Yıl Seti",
+    "subtitle": "",
+    "href": "/firsatlar",
+    "imageUrl": "/images/heroes/moznarmboxkuumeyn8uil.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h014",
+    "title": "Çiğ badem, Bal Üzümünde Süper Fiyatlar",
+    "subtitle": "",
+    "href": "/kategori/supermarket",
+    "imageUrl": "/images/heroes/teagktue49ykrkmnl8zfi.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h015",
+    "title": "Yılbaşı Dekorasyon Ürünlerinde Fırsatları!",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/h1w4ytzrz3edbrqif1xgh.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h016",
+    "title": "Perfume Point %9 İndirim!",
+    "subtitle": "",
+    "href": "/kategori/kozmetik",
+    "imageUrl": "/images/heroes/kqqll69tuesgrlayajvjm.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h017",
+    "title": "Karci's Oliveoil %20 İndirim",
+    "subtitle": "",
+    "href": "/kategori/supermarket",
+    "imageUrl": "/images/heroes/bpihhdtnjh6gg4iuxu0eb.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h018",
+    "title": "Şekeroğlu Online",
+    "subtitle": "",
+    "href": "/kategori/supermarket",
+    "imageUrl": "/images/heroes/jpqh9rocisuqclzax02.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h019",
+    "title": "İlk Kez Puan Aktar, 3 Katı Hediye Puan Kazan",
+    "subtitle": "",
+    "href": "/hesabim/puanlarim",
+    "imageUrl": "/images/heroes/afwydp90kwrakrgqymi8x.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h020",
+    "title": "Advent Calendar'larda Fırsatlar!",
+    "subtitle": "",
+    "href": "/kategori/kozmetik",
+    "imageUrl": "/images/heroes/snreqikxcx7dfotubo0qy.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h021",
+    "title": "Çiftçi Kadınların Ürünleri",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/gcm9wbwcuztwu1hoprjbe.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h022",
+    "title": "Kahve Makinelerinde %20 İndirim",
+    "subtitle": "",
+    "href": "/arama?q=Kahve",
+    "imageUrl": "/images/heroes/nos76p2cvifyp3pnf9rod.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h023",
+    "title": "DeFacto 2.000 TL'ye 400 TL kupon",
+    "subtitle": "",
+    "href": "/magaza/defacto",
+    "imageUrl": "/images/heroes/cyocytajaac7wwin4nxrq.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h024",
+    "title": "Yeni yıl şıklığı sevdiklerine en güzel hediye!",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/aikpxvtbtbcqzjeiig1lq.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h025",
+    "title": "Yeni Yıla Yeni bi Xiaomi Yakışır",
+    "subtitle": "",
+    "href": "/kategori/cep-telefonu",
+    "imageUrl": "/images/heroes/e81srgj0cronrgupg_3xx.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h026",
+    "title": "Avogarden %20 İndirim",
+    "subtitle": "",
+    "href": "/firsatlar",
+    "imageUrl": "/images/heroes/vxslgnupf9yatt_ugi72a.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h027",
+    "title": "Bugünün Fırsatları",
+    "subtitle": "",
+    "href": "/kampanya/hafta-sonu",
+    "imageUrl": "/images/heroes/azlvzjhc6o4u10l7ip22t.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h028",
+    "title": "Maximum Kart ile Anında PazaramaPuan",
+    "subtitle": "",
+    "href": "/hesabim/puanlarim",
+    "imageUrl": "/images/heroes/bd69j9flcwyoftbh5cdnk.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h029",
+    "title": "Kişisel Bakım ve Sağlıkta Kaçırılmayacak Fırsatlar",
+    "subtitle": "",
+    "href": "/kategori/kozmetik",
+    "imageUrl": "/images/heroes/wbww1iy9_r3hbhoekghxp.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h030",
+    "title": "İdeal Pro Shop",
+    "subtitle": "",
+    "href": "/firsatlar",
+    "imageUrl": "/images/heroes/geok3fr2j3fumbkxamc.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h031",
+    "title": "Hediye Çekleri",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/qa8lnd6rhjowniljbp885.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h032",
+    "title": "Vodafone Pay ile İndirim",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/hjnfas1y4urfczphiyaym.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h033",
+    "title": "Vodafone Pay ile Faturana Yansıt, İndirim Kazan",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/0qpz9judgv5sfplkb5rv.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h034",
+    "title": "Yeni yıl ruhu evinin her köşesinde!",
+    "subtitle": "",
+    "href": "/kategori/ev-yasam",
+    "imageUrl": "/images/heroes/c6p_1v5vt8jcbczn3ua1.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h035",
+    "title": "Yılın en ışıltılı bakım hediyeleri!",
+    "subtitle": "",
+    "href": "/kategori/kozmetik",
+    "imageUrl": "/images/heroes/qcvekhj803kto0iv0yurd.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h036",
+    "title": "Sevdiklerine zamansız bir zarafet hediye et!",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/jwspswnsllwycnzrfhvwe.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h037",
+    "title": "Yeni yılda teknolojiyle sevdiklerine sıcacık bir sürpriz yap!",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/z3lba6ostiyu95u4ebxvr.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h038",
+    "title": "Nevfix Sepette %35 İndirim",
+    "subtitle": "",
+    "href": "/firsatlar",
+    "imageUrl": "/images/heroes/lbay86xqzs1fl8pamphvt.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h039",
+    "title": "Güzellik katacak ürünleri keşfet!",
+    "subtitle": "",
+    "href": "/kategori/kozmetik",
+    "imageUrl": "/images/heroes/ezcoovqofmh98_bdtt_n9.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h040",
+    "title": "CrnPharm Sağlık Sepette %3 İndirim",
+    "subtitle": "",
+    "href": "/firsatlar",
+    "imageUrl": "/images/heroes/cfptdqjaldwh9scd8lig7.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h041",
+    "title": "Fastgross Kişisel Bakım ve Kozmetik Ürünlerinde İnanılmaz Fiyatlar",
+    "subtitle": "",
+    "href": "/firsatlar",
+    "imageUrl": "/images/heroes/qi4eccepjjzxn4xiwr5r.jpg",
+    "placement": "hero",
+    "group": "avantajli"
+  },
+  {
+    "id": "h042",
+    "title": "Ev ve Yaşam İndirimleri",
+    "subtitle": "",
+    "href": "/kategori/ev-yasam",
+    "imageUrl": "/images/heroes/_ok533mhap1paurtrboaj.jpg",
+    "placement": "hero",
+    "group": "ev-yasam"
+  },
+  {
+    "id": "h043",
+    "title": "Karaca'da Yılbaşı Fırsatları",
+    "subtitle": "",
+    "href": "/kategori/ev-yasam",
+    "imageUrl": "/images/heroes/pfmisaoqlscowhfvxlqrj.jpg",
+    "placement": "hero",
+    "group": "ev-yasam"
+  },
+  {
+    "id": "h044",
+    "title": "Einhell Kaçırılmayacak Fırsatlar",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/g31phiiyetu_tpssl_yd.jpg",
+    "placement": "hero",
+    "group": "ev-yasam"
+  },
+  {
+    "id": "h045",
+    "title": "Brita-Art Global",
+    "subtitle": "",
+    "href": "/kategori/ev-yasam",
+    "imageUrl": "/images/heroes/dvsl_slabszgppkuwwfpm.jpg",
+    "placement": "hero",
+    "group": "ev-yasam"
+  },
+  {
+    "id": "h046",
+    "title": "Jumbo Yeni Yıl Sofralarına Özel Fırsatlar",
+    "subtitle": "",
+    "href": "/magaza/karaca-home",
+    "imageUrl": "/images/heroes/iaseapul9mz7r0rqjgb8x.jpg",
+    "placement": "hero",
+    "group": "ev-yasam"
+  },
+  {
+    "id": "h047",
+    "title": "Çocuğum için Bireysel Emeklilik",
+    "subtitle": "",
+    "href": "/kategori/cep-telefonu",
+    "imageUrl": "/images/heroes/shfhfxlzo1r3z5gnuip9e.jpg",
+    "placement": "hero",
+    "group": "anne-bebek"
+  },
+  {
+    "id": "h048",
+    "title": "Anne ve Bebek Ürünleri",
+    "subtitle": "",
+    "href": "/kategori/anne-bebek",
+    "imageUrl": "/images/heroes/ps8pc8g8ir_y8sek9mr_h.jpg",
+    "placement": "hero",
+    "group": "anne-bebek"
+  },
+  {
+    "id": "h049",
+    "title": "OhlalaKoala Bebek Giyim Ürünlerinde Sepette %50 İndirim!",
+    "subtitle": "",
+    "href": "/kategori/anne-bebek",
+    "imageUrl": "/images/heroes/eqsf74mb4ebugvrgz0q9g.jpg",
+    "placement": "hero",
+    "group": "anne-bebek"
+  },
+  {
+    "id": "h050",
+    "title": "Minera Montessori Ürünlerinde %30 İndirim",
+    "subtitle": "",
+    "href": "/kategori/anne-bebek",
+    "imageUrl": "/images/heroes/f6lpufbxnfzf74rom4fea.jpg",
+    "placement": "hero",
+    "group": "anne-bebek"
+  },
+  {
+    "id": "h051",
+    "title": "Momcozy Ürünlerinde %30 İndirim",
+    "subtitle": "",
+    "href": "/kategori/anne-bebek",
+    "imageUrl": "/images/heroes/fqbnrvrrxvpvnk3uiql43.jpg",
+    "placement": "hero",
+    "group": "anne-bebek"
+  },
+  {
+    "id": "h052",
+    "title": "Paddlers Ürünlerinde %40 İndirim",
+    "subtitle": "",
+    "href": "/kategori/anne-bebek",
+    "imageUrl": "/images/heroes/tnbr1m862ipkhzc2c_kqw.jpg",
+    "placement": "hero",
+    "group": "anne-bebek"
+  },
+  {
+    "id": "h053",
+    "title": "Munchkin Ürünlerinde %35'e Varan İndirim",
+    "subtitle": "",
+    "href": "/kategori/anne-bebek",
+    "imageUrl": "/images/heroes/fp_mbkagxmbe3roamo8tj.jpg",
+    "placement": "hero",
+    "group": "anne-bebek"
+  },
+  {
+    "id": "h054",
+    "title": "Mamajoo %30'a Varan İndirim",
+    "subtitle": "",
+    "href": "/kategori/anne-bebek",
+    "imageUrl": "/images/heroes/ncyzhqlpnycxvj139g_.jpg",
+    "placement": "hero",
+    "group": "anne-bebek"
+  },
+  {
+    "id": "h055",
+    "title": "Happy Center 1250 TL’ye 150 TL Kupon",
+    "subtitle": "",
+    "href": "/kategori/anne-bebek",
+    "imageUrl": "/images/heroes/vkssogfd6xo4pwqfkjyw_.jpg",
+    "placement": "hero",
+    "group": "anne-bebek"
+  },
+  {
+    "id": "h056",
+    "title": "Bibs ve Kidful Ürünlerinde %20 İndirim",
+    "subtitle": "",
+    "href": "/kategori/anne-bebek",
+    "imageUrl": "/images/heroes/n3xqk9i3grqyhhsjvzfvi.jpg",
+    "placement": "hero",
+    "group": "anne-bebek"
+  },
+  {
+    "id": "h057",
+    "title": "Welcome Baby Renolux Ürünlerinde %30 İndirim",
+    "subtitle": "",
+    "href": "/kategori/anne-bebek",
+    "imageUrl": "/images/heroes/eggucqumhzsg1ttihbg6r.jpg",
+    "placement": "hero",
+    "group": "anne-bebek"
+  },
+  {
+    "id": "h058",
+    "title": "Yeni Yıla Yeni bi Xiaomi Yakışır",
+    "subtitle": "",
+    "href": "/kategori/cep-telefonu",
+    "imageUrl": "/images/heroes/e81srgj0cronrgupg_3xx.jpg",
+    "placement": "hero",
+    "group": "elektronik"
+  },
+  {
+    "id": "h059",
+    "title": "Tabletlerde Kupon Fırsatı",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/f0wncwekhr8h9qxnh3bti.jpg",
+    "placement": "hero",
+    "group": "elektronik"
+  },
+  {
+    "id": "h060",
+    "title": "İşpay ile Taksit Avantajı",
+    "subtitle": "",
+    "href": "/kategori/cep-telefonu",
+    "imageUrl": "/images/heroes/svtq1jg_smg6ulwc0kw.jpg",
+    "placement": "hero",
+    "group": "elektronik"
+  },
+  {
+    "id": "h061",
+    "title": "Emperor Mağazasında Dev Fırsatlar",
+    "subtitle": "",
+    "href": "/kategori/elektronik",
+    "imageUrl": "/images/heroes/vi8vlyg7k_px8v7olt4m1.jpg",
+    "placement": "hero",
+    "group": "elektronik"
+  },
+  {
+    "id": "h062",
+    "title": "Beyaz Eşyalarda İndirim",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/qvjanjjg8ttwlplzs4l30.jpg",
+    "placement": "hero",
+    "group": "elektronik"
+  },
+  {
+    "id": "h063",
+    "title": "Monster Aryond Monitörler",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/a8rbsxdylxkbhxis6q1l.jpg",
+    "placement": "hero",
+    "group": "elektronik"
+  },
+  {
+    "id": "h064",
+    "title": "Karcher Fırsatlarını Kaçırma",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/9vd4fdu9le5mykiq_ca19.jpg",
+    "placement": "hero",
+    "group": "elektronik"
+  },
+  {
+    "id": "h065",
+    "title": "Bluetooth Kulaklıkları Keşfet",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/bdwtnxf1uzjsfvvti3qfj.jpg",
+    "placement": "hero",
+    "group": "elektronik"
+  },
+  {
+    "id": "h066",
+    "title": "Klimalarda Sepet İndirimleri!",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/hsnd1dzw9o5v1tr9zoav7.jpg",
+    "placement": "hero",
+    "group": "elektronik"
+  },
+  {
+    "id": "h067",
+    "title": "CityBilisim Mağazasında Masaüstü Bilgisayarlarda Sepet İndirimleri!",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/kppnmv2wxprddvvxptqll.jpg",
+    "placement": "hero",
+    "group": "elektronik"
+  },
+  {
+    "id": "h068",
+    "title": "Casper'da Aralık Fırsatları!",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/reddzuccl1ggt83u2jmph.jpg",
+    "placement": "hero",
+    "group": "elektronik"
+  },
+  {
+    "id": "h069",
+    "title": "Dyson Fırsatları",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/ymnwbv7ixsjfivnkq_n7_.jpg",
+    "placement": "hero",
+    "group": "elektronik"
+  },
+  {
+    "id": "h070",
+    "title": "Gaggia Milano %20 İndirim Fırsatı",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/4xjnkivtdkaa_aiat2lf.jpg",
+    "placement": "hero",
+    "group": "elektronik"
+  },
+  {
+    "id": "h071",
+    "title": "Karcher Türkiye mağazasında fırsatlar!",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/jxhnrxjs1br1jjtop9fzw.jpg",
+    "placement": "hero",
+    "group": "elektronik"
+  },
+  {
+    "id": "h072",
+    "title": "Mavi Seçili Ürünlerde %50’ye varan indirim",
+    "subtitle": "",
+    "href": "/magaza/mavi",
+    "imageUrl": "/images/heroes/95wmw1wgutehx92d_pfbd.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h073",
+    "title": "LTB Tüm ürünlerde %10 indirim",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/q1ahg_c6nfvxpoiacybv3.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h074",
+    "title": "Hatemoğlu Seçili ürünlerde %70'e varan indirim",
+    "subtitle": "",
+    "href": "/magaza/hatemoglu",
+    "imageUrl": "/images/heroes/nh4m1cy49xbsk4fpekoc4.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h075",
+    "title": "Lufian Tüm ürünlerde %15 indirim",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/oa7eil2ivkb3tp1p65w2_.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h076",
+    "title": "Colin's Tüm ürünlerde 2 ve üzeri %25 indirim",
+    "subtitle": "",
+    "href": "/magaza/colins",
+    "imageUrl": "/images/heroes/vhftg0ofctoyoasjzti2k.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h077",
+    "title": "Bisse Seçili ürünlerde %30 indirim",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/qsr0mviszkyzpb0hwx08t.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h078",
+    "title": "XINT Seçili ürünlerde %60 indirim",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/5upg8zd5_asiskke5c0iw.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h079",
+    "title": "Bisse Tüm Ürünlerde %25 indirim",
+    "subtitle": "",
+    "href": "/magaza/bisse",
+    "imageUrl": "/images/heroes/g_ch4antgtyp9b15tcdhl.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h080",
+    "title": "Boyner Tüm ürünlerde 2.000 TL'ye 200 TL Kupon",
+    "subtitle": "",
+    "href": "/magaza/boyner",
+    "imageUrl": "/images/heroes/aooteoxogne2azshrasio.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h081",
+    "title": "XINT Seçili Ürünlerde %20 indirim",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/nm5vbxbutmd_ovsblctqn.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h082",
+    "title": "DeFacto %70'e varan indirim",
+    "subtitle": "",
+    "href": "/magaza/defacto",
+    "imageUrl": "/images/heroes/wkactuv8jgb9cwblcvh4d.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h083",
+    "title": "KAFT ürünlerini keşfet",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/ndwt8yac7bhq7uyjnfyoo.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h084",
+    "title": "Kip mağazasında %70'e varan indirim",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/7cjdjvtgseu6rjm9scebb.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h085",
+    "title": "Ramsey %70'e varan indirim",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/fko98c_vdsb5jozcr4zqa.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h086",
+    "title": "Tudors'ta %70'e varan indirim",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/ook7itoesokebbhcgls7.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h087",
+    "title": "nicoletta'da %45 indirime ek 2.ürüne %10 indirim",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/zq4ujalpk2rxqffks5h8r.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h088",
+    "title": "Nautica avantajlı fiyatları keşfet",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/st2onytnot6q8pkbcj_hq.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h089",
+    "title": "Fullamoda Avantajlı Fiyatları Keşfet",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/bardnsv6owlfox0_mma9.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h090",
+    "title": "Happiness İstanbul %80'e varan indirimler",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/vkf7zpvhmjpo4hraarkzh.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h091",
+    "title": "Sense mağazasında %25 indirim",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/ylhe6z4sypu7bnbq11smc.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h092",
+    "title": "NEW JOURNAL mağazasında %20 indirim",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/csj7owevatqgeukmlabn0.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h093",
+    "title": "Süvari'de eşsiz fiyatlar",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/81ccat9hxrlkusqj4ejg.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h094",
+    "title": "SaatveSaat Mağazasında %5 İndirime Ek Kupon Fırsatları!",
+    "subtitle": "",
+    "href": "/magaza/saatvesaat",
+    "imageUrl": "/images/heroes/wsknnyt_hleettgc5srel.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h095",
+    "title": "Bilezikci Sepette %30'a Varan İndirimler!",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/_dpmyclen4xumh04rn0ro.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h096",
+    "title": "Hotiç Sepette %40 İndirim!",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/y46xurqwinztzxfu0tcap.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h097",
+    "title": "Çankaya Saat Sepette %40'a Varan İndirimler!",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/ga21o6mh3ezwrq1idtzqm.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h098",
+    "title": "SporPark Kaçırılmayacak Kış Fırsatları!",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/en3ux1h8mgihsbfgfcdmw.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h099",
+    "title": "Desa Kaçırılmayacak Fırsatlar!",
+    "subtitle": "",
+    "href": "/magaza/desa",
+    "imageUrl": "/images/heroes/gklt2coawifa7ienepbp.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h100",
+    "title": "Vanlılar Saat Sepette %15 İndirim!",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/tz4u0k360qmgcfileeu.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h101",
+    "title": "Trend Time Sepette %20 İndirim!",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/g2pddlrghhdqkyvovxuv1.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h102",
+    "title": "U.S. Polo Assn %15 İndirim",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/7zibnnkw8gb_eayewm8pu.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h103",
+    "title": "MMetalic Tek fiyat 299 TL",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/mx1m0rtp71gb4d5ers0vz.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h104",
+    "title": "Slazenger Çok Al Az Öde Fırsatları",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/ty05jlwzjfyupmv_9e4gu.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h105",
+    "title": "İmza Tüm ürünlerde %10 indirim",
+    "subtitle": "",
+    "href": "/kategori/moda",
+    "imageUrl": "/images/heroes/u5xhi_jka7ekybmzhsdh.jpg",
+    "placement": "hero",
+    "group": "moda"
+  },
+  {
+    "id": "h106",
+    "title": "400 Jest Lira!",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/vbu1k0yftr43qz_wzaznc.jpg",
+    "placement": "hero",
+    "group": "banka"
+  },
+  {
+    "id": "h107",
+    "title": "350 TL PazaramaPuan",
+    "subtitle": "",
+    "href": "/hesabim/puanlarim",
+    "imageUrl": "/images/heroes/0_mee6c4gkzu8sd8osh51.jpg",
+    "placement": "hero",
+    "group": "banka"
+  },
+  {
+    "id": "h108",
+    "title": "Toplamda 500 TL'ye varan İndirim",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/ogcqjfgpl31kg55h796mt.jpg",
+    "placement": "hero",
+    "group": "banka"
+  },
+  {
+    "id": "h109",
+    "title": "Peşin Fiyatına Taksit Fırsatları",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/1f7lz4lu2iqhwlaku3zx.jpg",
+    "placement": "hero",
+    "group": "banka"
+  },
+  {
+    "id": "h110",
+    "title": "Vakıfbank 3 Kat Değerli!",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/cob7ctdiuncgrxiyyal7.jpg",
+    "placement": "hero",
+    "group": "banka"
+  },
+  {
+    "id": "h111",
+    "title": "Puan Kullanım",
+    "subtitle": "",
+    "href": "/hesabim/puanlarim",
+    "imageUrl": "/images/heroes/u9crokyuzcrb0mtfe0x11.jpg",
+    "placement": "hero",
+    "group": "banka"
+  },
+  {
+    "id": "h112",
+    "title": "Maximum Kart Başvuru",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/vzdektj0cy7ayj7xfowl.jpg",
+    "placement": "hero",
+    "group": "banka"
+  },
+  {
+    "id": "h113",
+    "title": "Puan Aktar",
+    "subtitle": "",
+    "href": "/hesabim/puanlarim",
+    "imageUrl": "/images/heroes/tzbye9lqjvxftirrakkej.jpg",
+    "placement": "hero",
+    "group": "banka"
+  },
+  {
+    "id": "h114",
+    "title": "Maximum Peşin Fiyatına Taksit",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/heroes/4bilurgccuzalbez0kphr.jpg",
+    "placement": "hero",
+    "group": "banka"
+  },
+  {
+    "id": "sd01",
+    "title": "İlk Alışverişe Kupon",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side/0kl1cmuc6vvgcpsyobli.jpg",
+    "placement": "side"
+  },
+  {
+    "id": "sd02",
+    "title": "Plus İlk Alışverişe Kupon",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side/bv1duvrvwlz_t5m68nszn.jpg",
+    "placement": "side"
+  },
+  {
+    "id": "sd03",
+    "title": "Pazarama Plus'lılara Biletix'te %50'ye varan İndirim",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side/dmqgvoj0mkducl5qyzshg.jpg",
+    "placement": "side"
+  },
+  {
+    "id": "sd04",
+    "title": "Anadolu Hayat Emeklilik Müşterilerine Özel Anadolu Sigorta Poliçelerinde İndirim",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side/gvvp1zyje_yu7xchfaoys.jpg",
+    "placement": "side"
+  },
+  {
+    "id": "sd05",
+    "title": "Anadolu Hayat Emeklilik Bireysel Emeklilik",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side/e3nps2jehjvqibqbuc0q3.jpg",
+    "placement": "side"
+  },
+  {
+    "id": "sd06",
+    "title": "BES'te Çifte Kazanç",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side/tk0ie2cmcvz2lolx8gn8e.jpg",
+    "placement": "side"
+  },
+  {
+    "id": "sd07",
+    "title": "Puan Aktar",
+    "subtitle": "",
+    "href": "/hesabim/puanlarim",
+    "imageUrl": "/images/side/ha2q6b_llj_cbtrdopd.jpg",
+    "placement": "side"
+  },
+  {
+    "id": "sd08",
+    "title": "Plus Marka Ayrıcalıklarını Keşfet!",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side/wgpky0fqkijadbqns2d.jpg",
+    "placement": "side"
+  },
+  {
+    "id": "sd09",
+    "title": "Çocuğunun Geleceğini Planlayan BES Model Oluyor",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side/tle_uar9zpilieftdtcy.jpg",
+    "placement": "side"
+  },
+  {
+    "id": "sd10",
+    "title": "Pluxee ile Öde",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side/4bezcfwubojvboummndrd.jpg",
+    "placement": "side"
+  },
+  {
+    "id": "sd11",
+    "title": "Sağlık Sigortası Alımına Hediye Çeki",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side/iwfic0umqicrvm37njxgt.jpg",
+    "placement": "side"
+  },
+  {
+    "id": "sd12",
+    "title": "Kasko Sigortası",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side/ev1zqr25hv17ykbby2nx.jpg",
+    "placement": "side"
+  },
+  {
+    "id": "sd13",
+    "title": "Pazarama Plus Koşulları",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side/aop98njzwprap6kj1ahsq.jpg",
+    "placement": "side"
+  },
+  {
+    "id": "sd14",
+    "title": "Pluslılara binbin Scooter'da 150 TL İndirim",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side/jnlfdpjavvecrr6zicxlx.jpg",
+    "placement": "side"
+  },
+  {
+    "id": "sd15",
+    "title": "Pluslılara Vizavis'te Vize Hazırlık Paketlerinde %40 İndirim",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side/bfam0ixcqyipbgyjlvxwt.jpg",
+    "placement": "side"
+  },
+  {
+    "id": "sd16",
+    "title": "Pluslılara Özel Nota Çiçek'te %20 İndirim",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side/mhmkjgh4lxuhl6l0z25pp.jpg",
+    "placement": "side"
+  },
+  {
+    "id": "sd17",
+    "title": "Pluslılara Özel Bambu Çiçek'te %20 İndirim!",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side/od6c09n8rqlwgl_gyukx.jpg",
+    "placement": "side"
+  },
+  {
+    "id": "sd18",
+    "title": "Pluslılara Özel eSimBooking'te %40 İndirim",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side/u_se4qgcxqawprjeyp3in.jpg",
+    "placement": "side"
+  },
+  {
+    "id": "sd19",
+    "title": "Pluslılara Özel eSimBooking'te 4 USD Hediye",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side/bbemyigwejejswbauuics.jpg",
+    "placement": "side"
+  },
+  {
+    "id": "sp1",
+    "title": "Fiyatı Düşenler",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side-promos/b0yxmhi6jbitiawplzoli.jpg",
+    "placement": "side-promo"
+  },
+  {
+    "id": "sp2",
+    "title": "En Çok Değerlendirilenler",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side-promos/u1j5tg1cab20rrakpml72.jpg",
+    "placement": "side-promo"
+  },
+  {
+    "id": "sp3",
+    "title": "400 TL Jest Lira",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/side-promos/vu9zfp9o2v2qehnfowxkj.jpg",
+    "placement": "side-promo"
+  },
+  {
+    "id": "sp4",
+    "title": "350 TL PazaramaPuan!",
+    "subtitle": "",
+    "href": "/hesabim/puanlarim",
+    "imageUrl": "/images/side-promos/09tmvir1w7zyim2oi83xx.jpg",
+    "placement": "side-promo"
+  },
+  {
+    "id": "ps01",
+    "title": "Zsa Zsa Zsu",
+    "subtitle": "",
+    "href": "/magaza/zsa-zsa-zsu",
+    "imageUrl": "/images/popular-stores/nij1kqtstauj65lyn8hva.jpg",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps02",
+    "title": "Bioxcin",
+    "subtitle": "",
+    "href": "/magaza/bioxcin",
+    "imageUrl": "/images/popular-stores/34uvlr5oxde0x3nsor5xv.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps03",
+    "title": "Nutraxin",
+    "subtitle": "",
+    "href": "/magaza/nutraxin",
+    "imageUrl": "/images/popular-stores/m0j_wqaszsnyu7p9boqc0.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps04",
+    "title": "Bioblas",
+    "subtitle": "",
+    "href": "/magaza/bioblas",
+    "imageUrl": "/images/popular-stores/dapwsxyc1gnozelwnv9dr.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps05",
+    "title": "Evidea",
+    "subtitle": "",
+    "href": "/magaza/evidea",
+    "imageUrl": "/images/popular-stores/6hgw2bhcvjrhlugskakxo.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps06",
+    "title": "Ayakkabı Dünyası",
+    "subtitle": "",
+    "href": "/magaza/ayakkabi-dunyasi",
+    "imageUrl": "/images/popular-stores/ogwtncrdw_ojt8ne2vz0e.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps07",
+    "title": "Paşabahçe",
+    "subtitle": "",
+    "href": "/magaza/pasabahce",
+    "imageUrl": "/images/popular-stores/cxmekvk5mi_kpax82j92z.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps08",
+    "title": "DeFacto",
+    "subtitle": "",
+    "href": "/magaza/defacto",
+    "imageUrl": "/images/popular-stores/fmq7s_n_agz97rz8cn4xm.jpg",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps09",
+    "title": "İş Kültür",
+    "subtitle": "",
+    "href": "/magaza/is-kultur",
+    "imageUrl": "/images/popular-stores/nb9nssmesibj_duowhip.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps10",
+    "title": "Adidas",
+    "subtitle": "",
+    "href": "/magaza/adidas",
+    "imageUrl": "/images/popular-stores/li7p290fx2zt4hi3gb8sg.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps11",
+    "title": "Hatemoğlu",
+    "subtitle": "",
+    "href": "/magaza/hatemoglu",
+    "imageUrl": "/images/popular-stores/hatemoglu_3x.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps12",
+    "title": "Mavi",
+    "subtitle": "",
+    "href": "/magaza/mavi",
+    "imageUrl": "/images/popular-stores/xni7hx8kfimmjbju0qeyi.jpg",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps13",
+    "title": "SaatveSaat",
+    "subtitle": "",
+    "href": "/magaza/saatvesaat",
+    "imageUrl": "/images/popular-stores/8sxl6ggbi0dbjovd9hjgh.jpg",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps14",
+    "title": "colins",
+    "subtitle": "",
+    "href": "/magaza/colins",
+    "imageUrl": "/images/popular-stores/gyasnnhvwns4ozafnzhsx.jpg",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps15",
+    "title": "Gürgençler Apple",
+    "subtitle": "",
+    "href": "/magaza/gurgencler-apple",
+    "imageUrl": "/images/popular-stores/u4tmou8rydyuen_bum8n.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps16",
+    "title": "ebebek",
+    "subtitle": "",
+    "href": "/magaza/ebebek",
+    "imageUrl": "/images/popular-stores/tn3txzozmtu3aonc4j2vt.jpg",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps17",
+    "title": "Xint",
+    "subtitle": "",
+    "href": "/magaza/xint",
+    "imageUrl": "/images/popular-stores/lrifuqvuanypouyn6qcr5.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps18",
+    "title": "Bisse",
+    "subtitle": "",
+    "href": "/magaza/bisse",
+    "imageUrl": "/images/popular-stores/oqil1optyvjnbu_ou7tvd.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps19",
+    "title": "Bella Maison",
+    "subtitle": "",
+    "href": "/magaza/bella-maison",
+    "imageUrl": "/images/popular-stores/aeksams_gbuntrpfw28m.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps20",
+    "title": "Samsung Türkiye",
+    "subtitle": "",
+    "href": "/magaza/samsung-turkiye",
+    "imageUrl": "/images/popular-stores/samsung.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps21",
+    "title": "MediaMarkt",
+    "subtitle": "",
+    "href": "/magaza/mediamarkt",
+    "imageUrl": "/images/popular-stores/oqy_fyoycdu0hjxuplql_.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps22",
+    "title": "Einhell",
+    "subtitle": "",
+    "href": "/magaza/einhell",
+    "imageUrl": "/images/popular-stores/piyxppmnqk9wbwd9j0ii.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps23",
+    "title": "Tchibo",
+    "subtitle": "",
+    "href": "/magaza/tchibo",
+    "imageUrl": "/images/popular-stores/7ekwdplwbj0d8k6ll4kqm.jpg",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps24",
+    "title": "Teknosa",
+    "subtitle": "",
+    "href": "/magaza/teknosa",
+    "imageUrl": "/images/popular-stores/zke6os3fy4mzpv4ramxeh.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps25",
+    "title": "Altınyıldız Classics",
+    "subtitle": "",
+    "href": "/magaza/altinyildiz-classics",
+    "imageUrl": "/images/popular-stores/p9hdr5tnur_ajcgurjat.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps26",
+    "title": "Goodyear",
+    "subtitle": "",
+    "href": "/magaza/goodyear-car-accessories",
+    "imageUrl": "/images/popular-stores/trzavdrpsltgvaqc1buwf.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps27",
+    "title": "Ahlatcı Kuyumculuk",
+    "subtitle": "",
+    "href": "/magaza/ahlatci-kuyumculuk",
+    "imageUrl": "/images/popular-stores/ahlatci_kuyumculuk_3x.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps28",
+    "title": "CarrefourSA",
+    "subtitle": "",
+    "href": "/magaza/carrefoursa",
+    "imageUrl": "/images/popular-stores/cewwiouwrynuxgx6zp09v.jpg",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps29",
+    "title": "Tefal",
+    "subtitle": "",
+    "href": "/magaza/tefal",
+    "imageUrl": "/images/popular-stores/jlwacqxtb4qt37yp6uipy.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps30",
+    "title": "Boyner",
+    "subtitle": "",
+    "href": "/magaza/boyner",
+    "imageUrl": "/images/popular-stores/wg9q4evo3_lheuvmaqa6o.jpg",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps31",
+    "title": "Duracell",
+    "subtitle": "",
+    "href": "/magaza/duracell",
+    "imageUrl": "/images/popular-stores/aibepm5bz1wgawcz6uhro.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps32",
+    "title": "Desa",
+    "subtitle": "",
+    "href": "/magaza/desa",
+    "imageUrl": "/images/popular-stores/ctxpjjjko0svt34hja0nf.jpg",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps33",
+    "title": "AgaDigital",
+    "subtitle": "",
+    "href": "/magaza/agakulche",
+    "imageUrl": "/images/popular-stores/plzuippdx3wg4sjevmlve.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps34",
+    "title": "Karcher",
+    "subtitle": "",
+    "href": "/magaza/karcher",
+    "imageUrl": "/images/popular-stores/odvgif_jburjkylmoaah8.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps35",
+    "title": "Karaca Home",
+    "subtitle": "",
+    "href": "/magaza/karaca-home",
+    "imageUrl": "/images/popular-stores/apmuyqd6ykienltpzyut.jpg",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps36",
+    "title": "Homend",
+    "subtitle": "",
+    "href": "/magaza/homend",
+    "imageUrl": "/images/popular-stores/lj4uovqvcoomjwgfysclv.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps37",
+    "title": "Braun",
+    "subtitle": "",
+    "href": "/magaza/braun-shop",
+    "imageUrl": "/images/popular-stores/koexxlsziyw_x1jkfhhxd.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps38",
+    "title": "D'S damat",
+    "subtitle": "",
+    "href": "/magaza/ds-damat",
+    "imageUrl": "/images/popular-stores/9umefacl5yfpcppwzwcg.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps39",
+    "title": "Civil",
+    "subtitle": "",
+    "href": "/magaza/civil",
+    "imageUrl": "/images/popular-stores/izq0_lqzas7ktowltobf5.jpg",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps40",
+    "title": "Karaca",
+    "subtitle": "",
+    "href": "/magaza/karaca",
+    "imageUrl": "/images/popular-stores/yhoqrp9_14h3473d3b5dl.jpg",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps41",
+    "title": "Gekas Kuyumculuk",
+    "subtitle": "",
+    "href": "/magaza/gekas-kuyumculuk",
+    "imageUrl": "/images/popular-stores/dfh2bedls6xojwcrfeu.jpg",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps42",
+    "title": "70mai",
+    "subtitle": "",
+    "href": "/magaza/70mai-turkiye",
+    "imageUrl": "/images/popular-stores/6jf8zjpa4aigfys935j7b.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps43",
+    "title": "KOTON",
+    "subtitle": "",
+    "href": "/magaza/koton",
+    "imageUrl": "/images/popular-stores/l04m8orhmo5bhzfcgwtrc.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps44",
+    "title": "Züber Market",
+    "subtitle": "",
+    "href": "/magaza/zuber-market",
+    "imageUrl": "/images/popular-stores/joi7bgvqvfoysevjgrz_x.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps45",
+    "title": "Fly Teknoloji",
+    "subtitle": "",
+    "href": "/magaza/fly-technology",
+    "imageUrl": "/images/popular-stores/kaqktqxoehvovuwf1ril.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps46",
+    "title": "Wee Baby",
+    "subtitle": "",
+    "href": "/magaza/wee-baby",
+    "imageUrl": "/images/popular-stores/mvbh3llw79gdnau3npfeb.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps47",
+    "title": "Xiaomi Türkiye",
+    "subtitle": "",
+    "href": "/magaza/xiaomi-turkiye",
+    "imageUrl": "/images/popular-stores/oxw2ai5a9tpfb8rhdao3o.jpg",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps48",
+    "title": "City Shop",
+    "subtitle": "",
+    "href": "/magaza/cityshop",
+    "imageUrl": "/images/popular-stores/pnrmbbbtxgqtl5oej4trw.jpg",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps49",
+    "title": "bkmkitap",
+    "subtitle": "",
+    "href": "/magaza/bkmkitap",
+    "imageUrl": "/images/popular-stores/wvd8vl3g6zcd4eqa1xnr.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps50",
+    "title": "Saga Müzik Çekmeköy",
+    "subtitle": "",
+    "href": "/magaza/saga-muzik-cekmekoy",
+    "imageUrl": "/images/popular-stores/nqrmm20yrenpaxsqpbjt.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps51",
+    "title": "Haus",
+    "subtitle": "",
+    "href": "/magaza/haus",
+    "imageUrl": "/images/popular-stores/gwjlapc40ahrvnzng25_a.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps52",
+    "title": "Shark",
+    "subtitle": "",
+    "href": "/magaza/shark",
+    "imageUrl": "/images/popular-stores/mbcroocyd0avlllofim_c.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps53",
+    "title": "Ninja",
+    "subtitle": "",
+    "href": "/magaza/ninja",
+    "imageUrl": "/images/popular-stores/sr5_nmqrb9qiio5uhznpm.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps54",
+    "title": "RHM Dükkan",
+    "subtitle": "",
+    "href": "/magaza/rhm-dukkan",
+    "imageUrl": "/images/popular-stores/getwdpnbcfomvonv0qzdj.png",
+    "placement": "popular-store"
+  },
+  {
+    "id": "ps55",
+    "title": "Gurur Tekstil",
+    "subtitle": "",
+    "href": "/magaza/gurur-tekstil",
+    "imageUrl": "/images/popular-stores/tlnspau2yv6j6odzke0ej.jpg",
+    "placement": "popular-store"
+  },
+  {
+    "id": "sp-boyner",
+    "title": "Boyner",
+    "subtitle": "boyner|seller=",
+    "href": "/firsat/boyner-kozmetik-ve-kisisel-bakim-firsatlari",
+    "imageUrl": "/images/sponsored/hdigf8ykuncbdeakslppx.jpg",
+    "placement": "sponsored",
+    "group": "boyner"
+  },
+  {
+    "id": "sb-boyner-1",
+    "title": "Boyner",
+    "subtitle": "boyner",
+    "href": "/firsat/boyner-kozmetik-ve-kisisel-bakim-firsatlari",
+    "imageUrl": "/images/sponsored-brands/boyner-boyner.png",
+    "placement": "sponsored-brand",
+    "group": "boyner"
+  },
+  {
+    "id": "sp-xint",
+    "title": "Xint",
+    "subtitle": "xint|",
+    "href": "/magaza/xint",
+    "imageUrl": "/images/sponsored/aip6bzbymomoeak6rcou6.jpg",
+    "placement": "sponsored",
+    "group": "xint"
+  },
+  {
+    "id": "sb-xint-1",
+    "title": "Xint",
+    "subtitle": "xint",
+    "href": "/magaza/xint",
+    "imageUrl": "/images/sponsored-brands/xint-xint.png",
+    "placement": "sponsored-brand",
+    "group": "xint"
+  },
+  {
+    "id": "sp-advent",
+    "title": "Advent Calendar",
+    "subtitle": "advent|seller=",
+    "href": "/firsat/advent-calendar-ve-yilbasi-temali-kisisel-bakim-urunlerinde-firsatlar",
+    "imageUrl": "/images/sponsored/io4zypmnchnauan1qjsp8.jpg",
+    "placement": "sponsored",
+    "group": "advent"
+  },
+  {
+    "id": "sb-advent-1",
+    "title": "Charlotte Tilbury",
+    "subtitle": "advent",
+    "href": "/marka/charlotte-tilbury",
+    "imageUrl": "/images/sponsored-brands/advent-charlotte-tilbury.jpg",
+    "placement": "sponsored-brand",
+    "group": "advent"
+  },
+  {
+    "id": "sb-advent-2",
+    "title": "Benefit Cosmetic",
+    "subtitle": "advent",
+    "href": "/marka/benefit-cosmetic",
+    "imageUrl": "/images/sponsored-brands/advent-benefit-cosmetic.jpg",
+    "placement": "sponsored-brand",
+    "group": "advent"
+  },
+  {
+    "id": "sb-advent-3",
+    "title": "Lancome",
+    "subtitle": "advent",
+    "href": "/marka/lancome",
+    "imageUrl": "/images/sponsored-brands/advent-lancome.jpg",
+    "placement": "sponsored-brand",
+    "group": "advent"
+  },
+  {
+    "id": "sb-advent-4",
+    "title": "Fenty Beauty",
+    "subtitle": "advent",
+    "href": "/marka/fenty-beauty",
+    "imageUrl": "/images/sponsored-brands/advent-fenty-beauty.jpg",
+    "placement": "sponsored-brand",
+    "group": "advent"
+  },
+  {
+    "id": "sb-advent-5",
+    "title": "Bvlgari",
+    "subtitle": "advent",
+    "href": "/marka/bvlgari",
+    "imageUrl": "/images/sponsored-brands/advent-bvlgari.jpg",
+    "placement": "sponsored-brand",
+    "group": "advent"
+  },
+  {
+    "id": "sb-advent-6",
+    "title": "Estee Lauder",
+    "subtitle": "advent",
+    "href": "/marka/estee-lauder",
+    "imageUrl": "/images/sponsored-brands/advent-estee-lauder.jpg",
+    "placement": "sponsored-brand",
+    "group": "advent"
+  },
+  {
+    "id": "sb-advent-7",
+    "title": "Chanel",
+    "subtitle": "advent",
+    "href": "/marka/chanel",
+    "imageUrl": "/images/sponsored-brands/advent-chanel.jpg",
+    "placement": "sponsored-brand",
+    "group": "advent"
+  },
+  {
+    "id": "sb-advent-8",
+    "title": "Parfums de Marly",
+    "subtitle": "advent",
+    "href": "/marka/parfums-de-marly",
+    "imageUrl": "/images/sponsored-brands/advent-parfums-de-marly.jpg",
+    "placement": "sponsored-brand",
+    "group": "advent"
+  },
+  {
+    "id": "sb-advent-9",
+    "title": "Nascita",
+    "subtitle": "advent",
+    "href": "/marka/nascita",
+    "imageUrl": "/images/sponsored-brands/advent-nascita.jpg",
+    "placement": "sponsored-brand",
+    "group": "advent"
+  },
+  {
+    "id": "sb-advent-10",
+    "title": "Clinique",
+    "subtitle": "advent",
+    "href": "/marka/clinique",
+    "imageUrl": "/images/sponsored-brands/advent-clinique.jpg",
+    "placement": "sponsored-brand",
+    "group": "advent"
+  },
+  {
+    "id": "sb-advent-11",
+    "title": "POP Beauty",
+    "subtitle": "advent",
+    "href": "/magaza/pop-beauty",
+    "imageUrl": "/images/sponsored-brands/advent-pop-beauty.jpg",
+    "placement": "sponsored-brand",
+    "group": "advent"
+  },
+  {
+    "id": "sb-advent-12",
+    "title": "Golden Rose",
+    "subtitle": "advent",
+    "href": "/magaza/golden-rose",
+    "imageUrl": "/images/sponsored-brands/advent-golden-rose.jpg",
+    "placement": "sponsored-brand",
+    "group": "advent"
+  },
+  {
+    "id": "sp-elektronik",
+    "title": "Elektronik",
+    "subtitle": "elektronik|seller=",
+    "href": "/kategori/elektronik",
+    "imageUrl": "/images/sponsored/z__aejsjppp3e6rfqkbb.jpg",
+    "placement": "sponsored",
+    "group": "elektronik"
+  },
+  {
+    "id": "sb-elektronik-1",
+    "title": "Samsung",
+    "subtitle": "elektronik",
+    "href": "/marka/samsung",
+    "imageUrl": "/images/sponsored-brands/elektronik-samsung.png",
+    "placement": "sponsored-brand",
+    "group": "elektronik"
+  },
+  {
+    "id": "sb-elektronik-2",
+    "title": "TCL",
+    "subtitle": "elektronik",
+    "href": "/marka/tcl",
+    "imageUrl": "/images/sponsored-brands/elektronik-tcl.png",
+    "placement": "sponsored-brand",
+    "group": "elektronik"
+  },
+  {
+    "id": "sb-elektronik-3",
+    "title": "Onvo",
+    "subtitle": "elektronik",
+    "href": "/marka/onvo",
+    "imageUrl": "/images/sponsored-brands/elektronik-onvo.png",
+    "placement": "sponsored-brand",
+    "group": "elektronik"
+  },
+  {
+    "id": "sb-elektronik-4",
+    "title": "Grundig",
+    "subtitle": "elektronik",
+    "href": "/marka/grundig",
+    "imageUrl": "/images/sponsored-brands/elektronik-grundig.png",
+    "placement": "sponsored-brand",
+    "group": "elektronik"
+  },
+  {
+    "id": "sb-elektronik-5",
+    "title": "Philips",
+    "subtitle": "elektronik",
+    "href": "/marka/philips",
+    "imageUrl": "/images/sponsored-brands/elektronik-philips.png",
+    "placement": "sponsored-brand",
+    "group": "elektronik"
+  },
+  {
+    "id": "sb-elektronik-6",
+    "title": "Arçelik",
+    "subtitle": "elektronik",
+    "href": "/marka/arcelik",
+    "imageUrl": "/images/sponsored-brands/elektronik-arcelik.png",
+    "placement": "sponsored-brand",
+    "group": "elektronik"
+  },
+  {
+    "id": "sb-elektronik-7",
+    "title": "Beko",
+    "subtitle": "elektronik",
+    "href": "/marka/beko",
+    "imageUrl": "/images/sponsored-brands/elektronik-beko.jpg",
+    "placement": "sponsored-brand",
+    "group": "elektronik"
+  },
+  {
+    "id": "sb-elektronik-8",
+    "title": "LG",
+    "subtitle": "elektronik",
+    "href": "/marka/lg",
+    "imageUrl": "/images/sponsored-brands/elektronik-lg.png",
+    "placement": "sponsored-brand",
+    "group": "elektronik"
+  },
+  {
+    "id": "sb-elektronik-9",
+    "title": "iFfalcon",
+    "subtitle": "elektronik",
+    "href": "/marka/iffalcon",
+    "imageUrl": "/images/sponsored-brands/elektronik-iffalcon.png",
+    "placement": "sponsored-brand",
+    "group": "elektronik"
+  },
+  {
+    "id": "s1",
+    "title": "Alışveriş Özetin",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/shortcuts/alisveris-ozeti.png",
+    "placement": "shortcut"
+  },
+  {
+    "id": "s2",
+    "title": "Baby Turco",
+    "subtitle": "",
+    "href": "/kategori/anne-bebek",
+    "imageUrl": "/images/shortcuts/baby-turco.jpg",
+    "placement": "shortcut"
+  },
+  {
+    "id": "s3",
+    "title": "Paşabahçe",
+    "subtitle": "",
+    "href": "/kategori/ev-yasam",
+    "imageUrl": "/images/shortcuts/pasabahce.jpg",
+    "placement": "shortcut"
+  },
+  {
+    "id": "s4",
+    "title": "Bugünün Fırsatları",
+    "subtitle": "",
+    "href": "/kampanya/hafta-sonu",
+    "imageUrl": "/images/shortcuts/bugunun-firsatlari.jpg",
+    "placement": "shortcut"
+  },
+  {
+    "id": "s5",
+    "title": "Süper Fırsatlar",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/shortcuts/super-firsatlar.jpg",
+    "placement": "shortcut"
+  },
+  {
+    "id": "s6",
+    "title": "Plus Fırsatları",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/shortcuts/plus-firsatlari.jpg",
+    "placement": "shortcut"
+  },
+  {
+    "id": "s7",
+    "title": "Pazarama Sigorta",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/shortcuts/sigorta.jpg",
+    "placement": "shortcut"
+  },
+  {
+    "id": "s8",
+    "title": "Vodafone",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/shortcuts/vodafone.jpg",
+    "placement": "shortcut"
+  },
+  {
+    "id": "s9",
+    "title": "Shop and Miles",
+    "subtitle": "",
+    "href": "/hesabim/puanlarim",
+    "imageUrl": "/images/shortcuts/shop-and-miles.jpg",
+    "placement": "shortcut"
+  },
+  {
+    "id": "s10",
+    "title": "Pazarama Tatil",
+    "subtitle": "",
+    "href": "/kampanyalar",
+    "imageUrl": "/images/shortcuts/pazarama-tatil.jpg",
+    "placement": "shortcut"
+  },
+  {
+    "id": "s11",
+    "title": "Pazarama Pet",
+    "subtitle": "",
+    "href": "/kategori/petshop",
+    "imageUrl": "/images/shortcuts/pazarama-pet.jpg",
+    "placement": "shortcut"
+  },
+  {
+    "id": "s12",
+    "title": "Pazarama Market",
+    "subtitle": "",
+    "href": "/kategori/supermarket",
+    "imageUrl": "/images/shortcuts/hali-market.jpg",
+    "placement": "shortcut"
   }
 ]

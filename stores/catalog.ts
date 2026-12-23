@@ -7,6 +7,17 @@ export const useCatalogStore = defineStore('catalog', () => {
   const banners = ref<Banner[]>([])
   const featured = ref<Product[]>([])
   const loaded = ref(false)
+  const heroBanners = computed(() => banners.value.filter((item) => item.placement !== 'shortcut' && item.placement !== 'side' && item.placement !== 'side-promo' && item.placement !== 'popular-store' && item.placement !== 'sponsored' && item.placement !== 'sponsored-brand'))
+  const shortcuts = computed(() => banners.value.filter((item) => item.placement === 'shortcut'))
+  const sideBanners = computed(() => banners.value.filter((item) => item.placement === 'side'))
+  const sidePromos = computed(() => banners.value.filter((item) => item.placement === 'side-promo'))
+  const popularStores = computed(() => banners.value.filter((item) => item.placement === 'popular-store'))
+  const sponsoredShelves = computed(() => banners.value.filter((item) => item.placement === 'sponsored'))
+  const sponsoredBanner = computed(() => sponsoredShelves.value[0] || null)
+
+  function sponsoredBrands(group: string) {
+    return banners.value.filter((item) => item.placement === 'sponsored-brand' && item.group === group)
+  }
 
   async function hydrateHome() {
     const api = useApi()
@@ -24,5 +35,5 @@ export const useCatalogStore = defineStore('catalog', () => {
     return { categories: categoryList, brands: brandList, banners: bannerList, featured: productList.items }
   }
 
-  return { categories, brands, banners, featured, loaded, hydrateHome }
+  return { categories, brands, banners, heroBanners, shortcuts, sideBanners, sidePromos, popularStores, sponsoredShelves, sponsoredBanner, sponsoredBrands, featured, loaded, hydrateHome }
 })
