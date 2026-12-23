@@ -5,10 +5,17 @@
       <slot />
     </main>
     <SiteFooter />
+    <CookieConsent />
   </div>
 </template>
 
 <style scoped>
-.layout { min-height: 100vh; display: flex; flex-direction: column; }
-.layout__main { flex: 1; padding: 20px 0 32px; }
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.layout__main {
+  flex: 1;
+}
 </style>

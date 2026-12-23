@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import GuestCouponModal from '~/components/organisms/GuestCouponModal.vue'
+
 const auth = useAuthStore()
 </script>
 
@@ -16,9 +18,12 @@ const auth = useAuthStore()
       <MobileMenu />
       <MiniCartDrawer />
       <LoginModal />
+      <GuestPointsModal />
+      <GuestCouponModal />
       <AddressModal />
       <QuickViewModal />
       <ToastHost />
+      <BackToTop />
     </ClientOnly>
   </div>
 </template>

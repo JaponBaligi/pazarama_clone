@@ -5,6 +5,8 @@ export const useUiStore = defineStore('ui', () => {
   const miniCartOpen = ref(false)
   const mobileMenuOpen = ref(false)
   const loginModalOpen = ref(false)
+  const guestPointsOpen = ref(false)
+  const guestCouponsOpen = ref(false)
   const filterDrawerOpen = ref(false)
   const addressModalOpen = ref(false)
   const editingAddressId = ref<string | null>(null)
@@ -24,6 +26,8 @@ export const useUiStore = defineStore('ui', () => {
     miniCartOpen,
     mobileMenuOpen,
     loginModalOpen,
+    guestPointsOpen,
+    guestCouponsOpen,
     filterDrawerOpen,
     addressModalOpen,
     editingAddressId,

@@ -2,7 +2,7 @@
 import type { NuxtError } from '#app'
 const props = defineProps<{ error: NuxtError }>()
 useSeoMeta({
-  title: () => (props.error.statusCode === 404 ? 'Sayfa bulunamadı | Pazar Clone' : 'Hata | Pazar Clone'),
+  title: () => (props.error.statusCode === 404 ? 'Sayfa bulunamadı | Pazarama' : 'Hata | Pazarama'),
   description: 'İstenen sayfa yüklenemedi.',
 })
 </script>
