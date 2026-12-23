@@ -1,5 +1,7 @@
 :root {
-  --pz-blue: #0137f3;
+  --pz-blue: #0136f4;
+  --pz-magenta: #f219af;
+  --pz-pink: #ff008b;
   --pz-navy: #1d1e32;
   --pz-bg: #ffffff;
   --pz-surface: #ffffff;
@@ -7,10 +9,23 @@
   --pz-text: #1a1a1a;
   --pz-text-muted: #555665;
   --pz-border: #e8e8ed;
+  --pz-price: #1d1e32;
   --pz-danger: #d32f2f;
   --pz-success: #2e7d32;
-  --pz-radius: 8px;
-  --pz-container: 1200px;
-  --pz-font: 'Segoe UI', sans-serif;
+  --pz-header-h: 72px;
+  --pz-radius: 6px;
+  --pz-gap: 16px;
+  --pz-grid-gap: 16px;
+  --pz-card-w: 214px;
+  --pz-container: 1280px;
+  --pz-hero-w: 806px;
+  --pz-hero-h: 435px;
+  --pz-hero-block: 492px;
+  --pz-side-w: 406px;
+  --pz-side-h: 312px;
+  --pz-shortcut: 87px;
+  --pz-shortcut-h: 114px;
+  --pz-ad-h: 72px;
+  --pz-font: 'Open Sans', 'Segoe UI', sans-serif;
   --pz-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
 }

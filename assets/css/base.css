@@ -14,7 +14,7 @@ body,
 body {
   font-family: var(--pz-font);
   color: var(--pz-text);
-  background: #f6f7fb;
+  background: #fff;
   line-height: 1.45;
 }
 
@@ -35,15 +35,28 @@ textarea {
   font: inherit;
 }
 
+:focus-visible {
+  outline: 2px solid var(--pz-blue);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: #dbe4ff;
+  color: var(--pz-navy);
+}
+
 .container {
   width: min(100%, var(--pz-container));
   margin-inline: auto;
   padding-inline: 16px;
+  box-sizing: border-box;
 }
 
 .page-title {
   margin: 0 0 16px;
-  font-size: 1.5rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--pz-navy);
 }
 
 .muted {
@@ -54,17 +67,10 @@ textarea {
   background: var(--pz-surface);
   border: 1px solid var(--pz-border);
   border-radius: var(--pz-radius);
-  box-shadow: var(--pz-shadow);
 }
 
 @media (min-width: 768px) {
   .container {
-    padding-inline: 24px;
-  }
-}
-
-@media (min-width: 1100px) {
-  .container {
-    padding-inline: 28px;
+    padding-inline: 25px;
   }
 }
