@@ -11,7 +11,7 @@ function submit() {
   })) return
   sent.value = true
 }
-usePageSeo('İletişim | Pazar Clone', 'İletişim formu')
+usePageSeo('İletişim | Pazarama', 'İletişim formu')
 </script>
 <template>
   <form class="container card box" @submit.prevent="submit">

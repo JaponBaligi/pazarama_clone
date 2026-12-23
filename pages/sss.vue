@@ -1,5 +1,5 @@
 <script setup lang="ts">
-usePageSeo('SSS | Pazar Clone', 'Sıkça sorulan sorular')
+usePageSeo('SSS | Pazarama', 'Sıkça sorulan sorular')
 </script>
 <template>
   <div class="container card box">

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-usePageSeo('Hakkımızda | Pazar Clone', 'Eğitim amaçlı klon hakkında')
+usePageSeo('Hakkımızda | Pazarama', 'Eğitim amaçlı klon hakkında')
 </script>
 <template>
   <div class="container card box">

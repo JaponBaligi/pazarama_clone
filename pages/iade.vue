@@ -1,5 +1,5 @@
 <script setup lang="ts">
-usePageSeo('İade | Pazar Clone', 'İade ve değişim koşulları')
+usePageSeo('İade | Pazarama', 'İade ve değişim koşulları')
 </script>
 <template>
   <div class="container card box">
