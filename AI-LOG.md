@@ -79,3 +79,13 @@
 - Araç: Cursor / Composer
 - İstem: Değişiklikleri PDF kurallarına göre commit et.
 - Değerlendirme: Görsel, krom, ana sayfa, listeleme, hesap, bilgi sayfaları, canlı rota ve katalog işleri ayrı commit’lere bölündü. `.env` ve deneme fotoğraf klasörleri dışarıda bırakıldı. `nuxt typecheck` commit öncesi hatasız bitti. Demo videosu öğrenciye bırakıldı.
+
+## 17. Ürün görsellerinin onarımı
+- Araç: Cursor / Composer
+- İstem: Eksik görünen ürün fotoğraflarını denetle ve göster.
+- Değerlendirme: Bazı alt kategori dosyaları görsel yerine Cloudflare HTML olarak kaydedilmişti. Bu dosyalar canlı CDN’den yeniden indirildi. İçe aktarıcı artık görsel olmayan yanıtı reddediyor. Türkçe karakterli SKU dosya adı yüzde kodlu kaldığı için İmt ürün fotoğrafı 404 dönüyordu; dosya `IMT1088001.jpg` adına alındı. Ürün sorgusu kodlanmış slug değerini çözüyor. Ana sayfa, kategori listeleri ve ürün sayfalarında tarayıcı görselleri yüklendi. `nuxt typecheck` hatasız bitti. Demo videosu öğrenciye bırakıldı.
+
+## 18. Görsel onarım commitleri
+- Araç: Cursor / Composer
+- İstem: Görsel onarımını ve proje kayıtlarını commit et.
+- Değerlendirme: Bozuk alt kategori görselleri, kodlanmış ürün yolu düzeltmesi ve doküman güncellemesi ayrı commit’lere alındı. `.env` ile deneme fotoğraf klasörleri dışarıda bırakıldı. Demo videosu öğrenciye bırakıldı.

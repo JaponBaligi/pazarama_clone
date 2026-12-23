@@ -21,6 +21,8 @@ Görsel benzerlik için canlı sitedeki logo, favicon, ana sayfa bannerları ve 
 
 Katalog başta 13 üst kategoriden oluşuyordu. `/kombi-k-K04158` gibi alt kategori adresleri üst kategori listesine düşüyordu. Canlı alt kategori vitrinlerinden ürün alındı, kayıtlara alt kategori kodu yazıldı ve liste bu koda göre filtrelendi. Bazı canlı adresler `curl` ile boş Nuxt kabuğu döndü; bu kartlar tarayıcıdan okundu. Katalog, her yaprak için canlı vitrinin bir alt kümesidir.
 
+Bazı ürün dosyaları görsel yerine Cloudflare HTML olarak kaydedilmişti. Ana sayfadaki boş kartlar bu yüzden çıktı. HTML yanıtlar ayıklandı, dosyalar yeniden indirildi. Türkçe karakterli ürün adreslerinde görsel yolu tarayıcıda 404 dönüyordu; dosya adı sadeleştirildi ve ürün sorgusu kodlanmış slug değerini kabul edecek şekilde düzeltildi.
+
 ## 2. Yapay zekânın katkısı
 
 Geliştirmede Cursor içindeki kodlama ajanı kullanıldı. Ajan, gereksinim belgesi ile ilk sürüm arasındaki farkı listeledi. Nuxt klasörleri, `routeRules` dağılımı, Express uçları, örnek JSON veri, Atomic Design bileşenleri, Pinia store’ları ve form doğrulama iskeletleri bu listeden üretildi. Ana sayfa vitrini, mağaza katalogları ve alt bilgi sayfaları canlı siteyle karşılaştırılarak tamamlandı.
@@ -33,6 +35,6 @@ Ajan, Pinia sürüm uyumsuzluğunu ve `PORT` değişkeninin Nuxt’u etkileyece�
 
 Hedef siteye görsel yakınlık, ajanın ilk genel vitrin çıktısıyla sağlanmadı. Canlı DOM ölçüleri ve görseller sonradan tek tek alındı. Alt kategori listesinin üst kategoriye düşmesi de ilk catch-all çözümünde kaldı; kod filtrelemesi sonradan eklendi. Firebase projesinin açılması, e-posta/şifre girişinin etkinleştirilmesi, güvenlik kurallarının yayınlanması ve anahtarların `.env` dosyasına yazılması ajan bağlamına konmadı.
 
-Commit geçmişi geliştirme sırasında düzenli tutulmadı. Teslim öncesinde 61 commit oluşturuldu. Sonraki görsel, sayfa ve katalog değişiklikleri PDF’deki küçük ve sık commit kuralına göre özellik gruplarına bölündü. Demo videosu henüz hazırlanmadı. Savunmada her store, rota ve API ucunun açıklanması öğrenciye aittir.
+Commit geçmişi geliştirme sırasında düzenli tutulmadı. Teslim öncesinde 61 commit oluşturuldu. Sonraki görsel, sayfa ve katalog değişiklikleri PDF’deki küçük ve sık commit kuralına göre özellik gruplarına bölündü. Bozuk ürün görselleri ve kodlanmış ürün adresleri ayrı commit’lere alındı. Demo videosu henüz hazırlanmadı. Savunmada her store, rota ve API ucunun açıklanması öğrenciye aittir.
 
 Yapay zekâ kod ve taslak üretebilir. Hangi yığının seçileceği, çıktının çalışıp çalışmadığı ve teslim edilen işin sorumluluğu öğrencidedir.

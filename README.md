@@ -92,6 +92,6 @@ Pencereler: mini sepet, mobil menü, mobil filtre, adres ekle/düzenle, giriş m
 ## Bilinen eksikler
 
 - Demo videosu ayrıca teslim edilmelidir. Kısa rapor `RAPOR.md` dosyasındadır.
-- Git geçmişinde 72 commit vardır. Bu oturumdaki görsel ve katalog değişiklikleri özellik gruplarına bölünerek kaydedildi.
+- Git geçmişinde 75 commit vardır. Görsel, katalog ve görsel onarım değişiklikleri özellik gruplarına bölünerek kaydedildi.
 - Canlı alt kategori adresleri alt kategori koduyla listelenir. Katalog, her yaprak için canlı vitrinden alınan bir alt kümedir; Pazarama’daki tam ürün envanteri yoktur.
 - Canlı sitedeki tüm mağaza, marka ve ürün kayıtları klon katalogunda yoktur. Eksik SKU arama sayfasına düşer.
