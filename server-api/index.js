@@ -37,6 +37,27 @@ function fail(res, status, error, code) {
   return res.status(status).json({ error, code })
 }
 
+function normalizeLookup(value) {
+  const raw = String(value || '')
+  try {
+    return decodeURIComponent(raw)
+  } catch {
+    return raw
+  }
+}
+
+function findProduct(id) {
+  const wanted = normalizeLookup(id)
+  return products.find((item) => (
+    item.id === id
+    || item.sku === id
+    || item.slug === id
+    || normalizeLookup(item.id) === wanted
+    || normalizeLookup(item.sku) === wanted
+    || normalizeLookup(item.slug) === wanted
+  ))
+}
+
 function paginate(list, query) {
   const page = Math.max(1, Number(query.page) || 1)
   const pageSize = Math.min(48, Math.max(1, Number(query.pageSize) || 12))
@@ -135,13 +156,13 @@ app.get('/api/products', (req, res) => {
 })
 
 app.get('/api/products/:id', (req, res) => {
-  const product = products.find((item) => item.id === req.params.id || item.slug === req.params.id || item.sku === req.params.id)
+  const product = findProduct(req.params.id)
   if (!product) return fail(res, 404, 'Ürün bulunamadı.', 'PRODUCT_NOT_FOUND')
   res.json(decorate(product))
 })
 
 app.get('/api/products/:id/related', (req, res) => {
-  const product = products.find((item) => item.id === req.params.id || item.slug === req.params.id || item.sku === req.params.id)
+  const product = findProduct(req.params.id)
   if (!product) return fail(res, 404, 'Ürün bulunamadı.', 'PRODUCT_NOT_FOUND')
   const related = products
     .filter((item) => item.id !== product.id && (item.sellerId === product.sellerId || item.brandId === product.brandId || item.categoryId === product.categoryId))

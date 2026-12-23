@@ -87,6 +87,17 @@ function parsePrice(text) {
   return Number.isFinite(value) ? Math.round(value * 100) : 0
 }
 
+function isImageFile(path) {
+  if (!existsSync(path)) return false
+  const buf = readFileSync(path)
+  if (buf.length >= 3 && buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff) return true
+  if (buf.length >= 8 && buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47) return true
+  if (buf.length >= 6 && buf.slice(0, 3).toString() === 'GIF') return true
+  if (buf.length >= 12 && buf.slice(0, 4).toString() === 'RIFF' && buf.slice(8, 12).toString() === 'WEBP') return true
+  if (buf.length >= 12 && buf.slice(4, 8).toString() === 'ftyp') return true
+  return false
+}
+
 function curl(url, outFile, accept) {
   return new Promise((resolve) => {
     const child = spawn('curl.exe', [
@@ -101,6 +112,24 @@ function curl(url, outFile, accept) {
     child.on('close', (code) => resolve(code === 0 && existsSync(outFile)))
     child.on('error', () => resolve(false))
   })
+}
+
+async function downloadImage(url, outFile) {
+  if (isImageFile(outFile)) return true
+  const downloaded = await curl(url, outFile, 'image/jpeg,image/png,image/avif,image/webp,*/*;q=0.1')
+  if (downloaded && isImageFile(outFile)) return true
+  if (existsSync(outFile) && !isImageFile(outFile)) unlinkSync(outFile)
+  return false
+}
+
+function imageSku(value) {
+  let raw = String(value || '').replace(/^\/+/, '')
+  try {
+    raw = decodeURIComponent(raw)
+  } catch {
+    // keep the original token when the href is not valid URI encoding
+  }
+  return raw.replace(/[\\/:*?"<>|]/g, '-') || 'urun'
 }
 
 function liveCode(path) {
@@ -140,7 +169,7 @@ function parseCards(html, limit = LIMIT) {
     const list = prices.length > 1 ? Math.max(...prices) : null
     items.push({
       href: href.replace(/^\//, ''),
-      sku: href.match(/p-([A-Za-z0-9]+)/)?.[1] || href,
+      sku: imageSku(href.match(/-p-([^/?#]+)$/i)?.[1] || href),
       name: name.trim(),
       brand: name.trim().split(/\s+/)[0] || 'Marka',
       img,
@@ -333,10 +362,10 @@ await mapPool(targets, async (target) => {
       continue
     }
     const imageFile = join(publicDir, `${card.sku}.jpg`)
-    if (!existsSync(imageFile)) {
-      await curl(card.img, imageFile, 'image/jpeg,image/png,image/avif,image/webp,*/*;q=0.1')
+    if (!isImageFile(imageFile)) {
+      await downloadImage(card.img, imageFile)
     }
-    prepared.push({ card, index, existing: false, hasImage: existsSync(imageFile) })
+    prepared.push({ card, index, existing: false, hasImage: isImageFile(imageFile) })
   }
 
   await enqueueWrite(async () => {
@@ -402,13 +431,13 @@ if (await curl('https://www.pazarama.com/pet-shop-k-K11228', petHtml, 'text/html
       continue
     }
     const imageFile = join(publicDir, `${card.sku}.jpg`)
-    if (!existsSync(imageFile)) {
-      await curl(card.img, imageFile, 'image/jpeg,image/png,image/avif,image/webp,*/*;q=0.1')
+    if (!isImageFile(imageFile)) {
+      await downloadImage(card.img, imageFile)
     }
     const brand = ensureBrand(brands, card.brand)
     const seller = ensureSeller(sellers, brand)
     const id = `sub-11228-${card.sku}`
-    const imageUrl = existsSync(imageFile) ? `/images/subcategories/${card.sku}.jpg` : '/images/photos/urun-elektronik.jpg'
+    const imageUrl = isImageFile(imageFile) ? `/images/subcategories/${card.sku}.jpg` : '/images/photos/urun-elektronik.jpg'
     const product = {
       id,
       sku: card.sku,
