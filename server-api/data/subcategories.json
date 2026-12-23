@@ -1,0 +1,5504 @@
+[
+  {
+    "code": "01201",
+    "name": "Bebek Araç ve Gereçleri",
+    "parentId": "anne-bebek",
+    "path": "/bebek-arac-ve-gerecleri-k-K01201"
+  },
+  {
+    "code": "01017",
+    "name": "Bebek Arabaları ve Taşıma Ürünleri",
+    "parentId": "anne-bebek",
+    "path": "/bebek-arabalari-ve-tasima-urunleri-k-K01017"
+  },
+  {
+    "code": "01184",
+    "name": "Mama Sandalyesi ve Aksesuarları",
+    "parentId": "anne-bebek",
+    "path": "/mama-sandalyesi-ve-aksesuarlari-k-K01184"
+  },
+  {
+    "code": "01187",
+    "name": "Oto Koltuğu ve Ana Kucağı",
+    "parentId": "anne-bebek",
+    "path": "/oto-koltugu-ve-ana-kucagi-k-K01187"
+  },
+  {
+    "code": "01193",
+    "name": "Yürüteç Ve Yürüme Yardımcıları",
+    "parentId": "anne-bebek",
+    "path": "/yurutec-ve-yurume-yardimcilari-k-K01193"
+  },
+  {
+    "code": "01029",
+    "name": "Bebek Bakım Ve Sağlık",
+    "parentId": "anne-bebek",
+    "path": "/bebek-bakim-ve-saglik-k-K01029"
+  },
+  {
+    "code": "01044",
+    "name": "Bebek Sağlık Ürünleri",
+    "parentId": "anne-bebek",
+    "path": "/bebek-saglik-urunleri-k-K01044"
+  },
+  {
+    "code": "01033",
+    "name": "Bebek Bakım Ürünleri",
+    "parentId": "anne-bebek",
+    "path": "/bebek-bakim-urunleri-k-K01033"
+  },
+  {
+    "code": "01030",
+    "name": "Bebek Ağız Ve Diş Bakımı",
+    "parentId": "anne-bebek",
+    "path": "/bebek-agiz-ve-dis-bakimi-k-K01030"
+  },
+  {
+    "code": "01144",
+    "name": "Beslenme Ürünleri",
+    "parentId": "anne-bebek",
+    "path": "/beslenme-urunleri-k-K01144"
+  },
+  {
+    "code": "01203",
+    "name": "Bebek Mamaları",
+    "parentId": "anne-bebek",
+    "path": "/bebek-mamalari-k-K01203"
+  },
+  {
+    "code": "01158",
+    "name": "Anne İçecekleri",
+    "parentId": "anne-bebek",
+    "path": "/anne-icecekleri-k-K01158"
+  },
+  {
+    "code": "01155",
+    "name": "Mama Önlüğü",
+    "parentId": "anne-bebek",
+    "path": "/mama-onlugu-k-K01155"
+  },
+  {
+    "code": "01145",
+    "name": "Alıştırma Bardağı ve Suluk",
+    "parentId": "anne-bebek",
+    "path": "/alistirma-bardagi-ve-suluk-k-K01145"
+  },
+  {
+    "code": "01147",
+    "name": "Bebek Termosu",
+    "parentId": "anne-bebek",
+    "path": "/bebek-termosu-k-K01147"
+  },
+  {
+    "code": "01149",
+    "name": "Biberon ve Aksesuarları",
+    "parentId": "anne-bebek",
+    "path": "/biberon-ve-aksesuarlari-k-K01149"
+  },
+  {
+    "code": "01153",
+    "name": "Ek Besinler",
+    "parentId": "anne-bebek",
+    "path": "/ek-besinler-k-K01153"
+  },
+  {
+    "code": "01157",
+    "name": "Yalancı Emzik ve Aksesuarları",
+    "parentId": "anne-bebek",
+    "path": "/yalanci-emzik-ve-aksesuarlari-k-K01157"
+  },
+  {
+    "code": "01148",
+    "name": "Biberon Isıtıcı ve Sterilizatör",
+    "parentId": "anne-bebek",
+    "path": "/biberon-isitici-ve-sterilizator-k-K01148"
+  },
+  {
+    "code": "01156",
+    "name": "Mama Tabağı, Kaşığı",
+    "parentId": "anne-bebek",
+    "path": "/mama-tabagi-kasigi-k-K01156"
+  },
+  {
+    "code": "01154",
+    "name": "Mama Hazırlayıcı",
+    "parentId": "anne-bebek",
+    "path": "/mama-hazirlayici-k-K01154"
+  },
+  {
+    "code": "01105",
+    "name": "Bebek Odası Mobilyaları",
+    "parentId": "anne-bebek",
+    "path": "/bebek-odasi-mobilyalari-k-K01105"
+  },
+  {
+    "code": "01121",
+    "name": "Bebek Odası Tekstil",
+    "parentId": "anne-bebek",
+    "path": "/bebek-odasi-tekstil-k-K01121"
+  },
+  {
+    "code": "01114",
+    "name": "Bebek Odası Mobilya",
+    "parentId": "anne-bebek",
+    "path": "/bebek-odasi-mobilya-k-K01114"
+  },
+  {
+    "code": "01106",
+    "name": "Bebek Odası dekorasyon",
+    "parentId": "anne-bebek",
+    "path": "/bebek-odasi-dekorasyon-k-K01106"
+  },
+  {
+    "code": "01134",
+    "name": "Beşik, Park Yatak, Salıncak",
+    "parentId": "anne-bebek",
+    "path": "/besik-park-yatak-salincak-k-K01134"
+  },
+  {
+    "code": "01089",
+    "name": "Bebek Güvenlik",
+    "parentId": "anne-bebek",
+    "path": "/bebek-guvenlik-k-K01089"
+  },
+  {
+    "code": "01091",
+    "name": "Bebek Kamerası",
+    "parentId": "anne-bebek",
+    "path": "/bebek-kamerasi-k-K01091"
+  },
+  {
+    "code": "01092",
+    "name": "Bebek Telsizi",
+    "parentId": "anne-bebek",
+    "path": "/bebek-telsizi-k-K01092"
+  },
+  {
+    "code": "01093",
+    "name": "Ev Güvenlik Ürünleri",
+    "parentId": "anne-bebek",
+    "path": "/ev-guvenlik-urunleri-k-K01093"
+  },
+  {
+    "code": "01090",
+    "name": "Araba Güvenlik Ürünleri",
+    "parentId": "anne-bebek",
+    "path": "/araba-guvenlik-urunleri-k-K01090"
+  },
+  {
+    "code": "01099",
+    "name": "Koruyucu Tekstil",
+    "parentId": "anne-bebek",
+    "path": "/koruyucu-tekstil-k-K01099"
+  },
+  {
+    "code": "01055",
+    "name": "Bebek Bezi ve Islak Mendil",
+    "parentId": "anne-bebek",
+    "path": "/bebek-bezi-ve-islak-mendil-k-K01055"
+  },
+  {
+    "code": "01057",
+    "name": "Bebek Bezi",
+    "parentId": "anne-bebek",
+    "path": "/bebek-bezi-k-K01057"
+  },
+  {
+    "code": "01058",
+    "name": "Islak Mendil, Havlu",
+    "parentId": "anne-bebek",
+    "path": "/islak-mendil-havlu-k-K01058"
+  },
+  {
+    "code": "01056",
+    "name": "Alt Açma Örtüsü",
+    "parentId": "anne-bebek",
+    "path": "/alt-acma-ortusu-k-K01056"
+  },
+  {
+    "code": "01159",
+    "name": "Emzirme Ürünleri",
+    "parentId": "anne-bebek",
+    "path": "/emzirme-urunleri-k-K01159"
+  },
+  {
+    "code": "01166",
+    "name": "Müslin Bez",
+    "parentId": "anne-bebek",
+    "path": "/muslin-bez-k-K01166"
+  },
+  {
+    "code": "01161",
+    "name": "Emzirme Sütyeni",
+    "parentId": "anne-bebek",
+    "path": "/emzirme-sutyeni-k-K01161"
+  },
+  {
+    "code": "01165",
+    "name": "Göğüs Ucu Kremi",
+    "parentId": "anne-bebek",
+    "path": "/gogus-ucu-kremi-k-K01165"
+  },
+  {
+    "code": "01163",
+    "name": "Göğüs Pedi ve Koruyucuları",
+    "parentId": "anne-bebek",
+    "path": "/gogus-pedi-ve-koruyuculari-k-K01163"
+  },
+  {
+    "code": "01167",
+    "name": "Süt Saklama Poşeti, Kabı",
+    "parentId": "anne-bebek",
+    "path": "/sut-saklama-poseti-kabi-k-K01167"
+  },
+  {
+    "code": "01162",
+    "name": "Emzirme ve Hamile Yastığı",
+    "parentId": "anne-bebek",
+    "path": "/emzirme-ve-hamile-yastigi-k-K01162"
+  },
+  {
+    "code": "01164",
+    "name": "Göğüs Pompası",
+    "parentId": "anne-bebek",
+    "path": "/gogus-pompasi-k-K01164"
+  },
+  {
+    "code": "01160",
+    "name": "Emzirme Önlüğü, Örtüsü",
+    "parentId": "anne-bebek",
+    "path": "/emzirme-onlugu-ortusu-k-K01160"
+  },
+  {
+    "code": "01001",
+    "name": "Banyo ve Tuvalet",
+    "parentId": "anne-bebek",
+    "path": "/banyo-ve-tuvalet-k-K01001"
+  },
+  {
+    "code": "01002",
+    "name": "Bebek Banyo",
+    "parentId": "anne-bebek",
+    "path": "/bebek-banyo-k-K01002"
+  },
+  {
+    "code": "01012",
+    "name": "Bebek Tuvalet",
+    "parentId": "anne-bebek",
+    "path": "/bebek-tuvalet-k-K01012"
+  },
+  {
+    "code": "01168",
+    "name": "Hamile Giyim",
+    "parentId": "anne-bebek",
+    "path": "/hamile-giyim-k-K01168"
+  },
+  {
+    "code": "01176",
+    "name": "Hamile İç Giyim",
+    "parentId": "anne-bebek",
+    "path": "/hamile-ic-giyim-k-K01176"
+  },
+  {
+    "code": "01169",
+    "name": "Hamile Dış Giyim",
+    "parentId": "anne-bebek",
+    "path": "/hamile-dis-giyim-k-K01169"
+  },
+  {
+    "code": "01100",
+    "name": "Bebek Hediyelik",
+    "parentId": "anne-bebek",
+    "path": "/bebek-hediyelik-k-K01100"
+  },
+  {
+    "code": "01102",
+    "name": "Mevlüt ve Sünnet Hediyelikler",
+    "parentId": "anne-bebek",
+    "path": "/mevlut-ve-sunnet-hediyelikler-k-K01102"
+  },
+  {
+    "code": "01197",
+    "name": "Bebek Takıları",
+    "parentId": "anne-bebek",
+    "path": "/bebek-takilari-k-K01197"
+  },
+  {
+    "code": "01103",
+    "name": "Parti Setleri ve Şekerleri",
+    "parentId": "anne-bebek",
+    "path": "/parti-setleri-ve-sekerleri-k-K01103"
+  },
+  {
+    "code": "01101",
+    "name": "Hediye Sepeti",
+    "parentId": "anne-bebek",
+    "path": "/hediye-sepeti-k-K01101"
+  },
+  {
+    "code": "01104",
+    "name": "Resimlik ve Anı Defteri",
+    "parentId": "anne-bebek",
+    "path": "/resimlik-ve-ani-defteri-k-K01104"
+  },
+  {
+    "code": "01059",
+    "name": "Bebek Giyim",
+    "parentId": "anne-bebek",
+    "path": "/bebek-giyim-k-K01059"
+  },
+  {
+    "code": "01071",
+    "name": "Bebek İç Giyim",
+    "parentId": "anne-bebek",
+    "path": "/ic-giyim-k-K01071"
+  },
+  {
+    "code": "01066",
+    "name": "Eldiven, Atkı",
+    "parentId": "anne-bebek",
+    "path": "/eldiven-atki-k-K01066"
+  },
+  {
+    "code": "01067",
+    "name": "Bebek Eşofman",
+    "parentId": "anne-bebek",
+    "path": "/bebek-esofman-k-K01067"
+  },
+  {
+    "code": "01079",
+    "name": "Bebek Salopet",
+    "parentId": "anne-bebek",
+    "path": "/bebek-salopet-k-K01079"
+  },
+  {
+    "code": "01088",
+    "name": "Yenidoğan Hastane Çıkışı",
+    "parentId": "anne-bebek",
+    "path": "/yenidogan-hastane-cikisi-k-K01088"
+  },
+  {
+    "code": "01073",
+    "name": "Kostüm, Özel Gün Kıyafetleri",
+    "parentId": "anne-bebek",
+    "path": "/kostum-ozel-gun-kiyafetleri-k-K01073"
+  },
+  {
+    "code": "01063",
+    "name": "Bebek Saç Aksesuarları",
+    "parentId": "anne-bebek",
+    "path": "/bebek-sac-aksesuarlari-k-K01063"
+  },
+  {
+    "code": "01062",
+    "name": "Bebek Ayakkabıları, Patik",
+    "parentId": "anne-bebek",
+    "path": "/ayakkabi-patik-k-K01062"
+  },
+  {
+    "code": "01086",
+    "name": "Bebek Uyku Tulumu, Kundak",
+    "parentId": "anne-bebek",
+    "path": "/bebek-uyku-tulumu-k-K01086"
+  },
+  {
+    "code": "01074",
+    "name": "Bebek Kravat, Papyon",
+    "parentId": "anne-bebek",
+    "path": "/bebek-kravat-papyon-k-K01074"
+  },
+  {
+    "code": "01199",
+    "name": "Bebek Üst Giyim",
+    "parentId": "anne-bebek",
+    "path": "/bebek-ust-giyim-k-K01199"
+  },
+  {
+    "code": "01064",
+    "name": "Body, Zıbın",
+    "parentId": "anne-bebek",
+    "path": "/body-zibin-k-K01064"
+  },
+  {
+    "code": "01081",
+    "name": "Bebek Şapka, Bere, Kulaklık",
+    "parentId": "anne-bebek",
+    "path": "/bebek-sapka-bere-kulaklik-k-K01081"
+  },
+  {
+    "code": "01060",
+    "name": "Bebek Alt, Üst Takım",
+    "parentId": "anne-bebek",
+    "path": "/bebek-alt-ust-takim-k-K01060"
+  },
+  {
+    "code": "01078",
+    "name": "Bebek Pijama, Pijama Takımı",
+    "parentId": "anne-bebek",
+    "path": "/bebek-pijama-pijama-takimi-k-K01078"
+  },
+  {
+    "code": "01075",
+    "name": "Bebek Mayo, Plaj Giyim",
+    "parentId": "anne-bebek",
+    "path": "/bebek-mayo-plaj-giyim-k-K01075"
+  },
+  {
+    "code": "01200",
+    "name": "Bebek Alt Giyim",
+    "parentId": "anne-bebek",
+    "path": "/bebek-alt-giyim-k-K01200"
+  },
+  {
+    "code": "01085",
+    "name": "Bebek Tulum",
+    "parentId": "anne-bebek",
+    "path": "/bebek-tulum-k-K01085"
+  },
+  {
+    "code": "01065",
+    "name": "Bebek Elbise",
+    "parentId": "anne-bebek",
+    "path": "/bebek-elbise-k-K01065"
+  },
+  {
+    "code": "01061",
+    "name": "Astronot Tulum",
+    "parentId": "anne-bebek",
+    "path": "/astronot-tulum-k-K01061"
+  },
+  {
+    "code": "02032",
+    "name": "Kadın Ayakkabı",
+    "parentId": "ayakkabi",
+    "path": "/kadin-ayakkabi-k-K02032"
+  },
+  {
+    "code": "02045",
+    "name": "Kadın Sneaker Ayakkabı",
+    "parentId": "ayakkabi",
+    "path": "/kadin-sneaker-ayakkabi-k-K02045"
+  },
+  {
+    "code": "02042",
+    "name": "Kadın Günlük Ayakkabı",
+    "parentId": "ayakkabi",
+    "path": "/kadin-klasik-ayakkabi-k-K02042"
+  },
+  {
+    "code": "02040",
+    "name": "Kadın Babet Ayakkabı",
+    "parentId": "ayakkabi",
+    "path": "/kadin-babet-ayakkabi-k-K02040"
+  },
+  {
+    "code": "02043",
+    "name": "Kadın Loafer Ayakkabı",
+    "parentId": "ayakkabi",
+    "path": "/kadin-loafer-ayakkabi-k-K02043"
+  },
+  {
+    "code": "02044",
+    "name": "Kadın Oxford Ayakkabı",
+    "parentId": "ayakkabi",
+    "path": "/kadin-oxford-ayakkabi-k-K02044"
+  },
+  {
+    "code": "02049",
+    "name": "Topuklu Ayakkabı",
+    "parentId": "ayakkabi",
+    "path": "/topuklu-ayakkabi-k-K02049"
+  },
+  {
+    "code": "02033",
+    "name": "Kadın Bot ve Çizme",
+    "parentId": "ayakkabi",
+    "path": "/kadin-bot-ve-cizme-k-K02033"
+  },
+  {
+    "code": "02046",
+    "name": "Kadın Sandalet, Terlik",
+    "parentId": "ayakkabi",
+    "path": "/kadin-sandalet-terlik-k-K02046"
+  },
+  {
+    "code": "02041",
+    "name": "Kadın Espadril Ayakkabı",
+    "parentId": "ayakkabi",
+    "path": "/kadin-espadril-ayakkabi-k-K02041"
+  },
+  {
+    "code": "02036",
+    "name": "Kadın Ev Terliği, Botu",
+    "parentId": "ayakkabi",
+    "path": "/kadin-ev-terligi-botu-k-K02036"
+  },
+  {
+    "code": "02007",
+    "name": "Erkek Ayakkabı",
+    "parentId": "ayakkabi",
+    "path": "/erkek-ayakkabi-k-K02007"
+  },
+  {
+    "code": "02021",
+    "name": "Erkek Sneaker Ayakkabı",
+    "parentId": "ayakkabi",
+    "path": "/erkek-sneaker-ayakkabi-k-K02021"
+  },
+  {
+    "code": "02015",
+    "name": "Erkek Günlük Ayakkabı",
+    "parentId": "ayakkabi",
+    "path": "/erkek-gunluk-ayakkabi-k-K02015"
+  },
+  {
+    "code": "02019",
+    "name": "Erkek Loafer Ayakkabı",
+    "parentId": "ayakkabi",
+    "path": "/erkek-loafer-ayakkabi-k-K02019"
+  },
+  {
+    "code": "02020",
+    "name": "Erkek Oxford Ayakkabı",
+    "parentId": "ayakkabi",
+    "path": "/erkek-oxford-ayakkabi-k-K02020"
+  },
+  {
+    "code": "02152",
+    "name": "Erkek Sandalet, Terlik",
+    "parentId": "ayakkabi",
+    "path": "/erkek-sandalet-terlik-k-K02152"
+  },
+  {
+    "code": "02017",
+    "name": "Erkek Espadril Ayakkabı",
+    "parentId": "ayakkabi",
+    "path": "/erkek-espadril-ayakkabi-k-K02017"
+  },
+  {
+    "code": "02008",
+    "name": "Erkek Bot ve Çizme",
+    "parentId": "ayakkabi",
+    "path": "/erkek-bot-ve-cizme-k-K02008"
+  },
+  {
+    "code": "02153",
+    "name": "Erkek Ev Terliği, Botu",
+    "parentId": "ayakkabi",
+    "path": "/erkek-ev-terligi-botu-k-K02153"
+  },
+  {
+    "code": "02088",
+    "name": "Takı,Saat ve Aksesuarlar",
+    "parentId": "ayakkabi",
+    "path": "/takisaat-ve-aksesuarlar-k-K02088"
+  },
+  {
+    "code": "02179",
+    "name": "Altın Takılar",
+    "parentId": "ayakkabi",
+    "path": "/altin-takilar-k-K02179"
+  },
+  {
+    "code": "02143",
+    "name": "Külçe Altın, Ziynet Altın",
+    "parentId": "ayakkabi",
+    "path": "/kulce-altin-ziynet-altin-k-K02143"
+  },
+  {
+    "code": "02114",
+    "name": "Kadın Takı ve Aksesuar",
+    "parentId": "ayakkabi",
+    "path": "/kadin-taki-ve-aksesuar-k-K02114"
+  },
+  {
+    "code": "02089",
+    "name": "Erkek Takı ve Aksesuar",
+    "parentId": "ayakkabi",
+    "path": "/erkek-taki-ve-aksesuar-k-K02089"
+  },
+  {
+    "code": "02155",
+    "name": "Çocuk Takı ve Aksesuar",
+    "parentId": "ayakkabi",
+    "path": "/cocuk-taki-ve-aksesuar-k-K02155"
+  },
+  {
+    "code": "02137",
+    "name": "Kış Aksesuarları",
+    "parentId": "ayakkabi",
+    "path": "/kis-aksesuarlari-k-K02137"
+  },
+  {
+    "code": "02116",
+    "name": "Anahtarlık",
+    "parentId": "ayakkabi",
+    "path": "/anahtarlik-k-K02116"
+  },
+  {
+    "code": "02147",
+    "name": "Saat",
+    "parentId": "ayakkabi",
+    "path": "/saat-k-K02147"
+  },
+  {
+    "code": "02109",
+    "name": "Güneş Gözlüğü",
+    "parentId": "ayakkabi",
+    "path": "/gunes-gozlugu-k-K02109"
+  },
+  {
+    "code": "02054",
+    "name": "Kız Çocuk Ayakkabı",
+    "parentId": "ayakkabi",
+    "path": "/kiz-cocuk-ayakkabi-k-K02054"
+  },
+  {
+    "code": "02057",
+    "name": "Kız Çocuk Spor Ayakkabı, Sneaker",
+    "parentId": "ayakkabi",
+    "path": "/kiz-cocuk-spor-ayakkabi-sneaker-k-K02057"
+  },
+  {
+    "code": "02055",
+    "name": "Kız Çocuk Babet, Günlük Ayakkabı",
+    "parentId": "ayakkabi",
+    "path": "/kiz-cocuk-babet-gunluk-ayakkabi-k-K02055"
+  },
+  {
+    "code": "02056",
+    "name": "Kız Çocuk Bot, Çizme",
+    "parentId": "ayakkabi",
+    "path": "/kiz-cocuk-bot-cizme-k-K02056"
+  },
+  {
+    "code": "02191",
+    "name": "Kız Çocuk Topuklu, Abiye Ayakkabı",
+    "parentId": "ayakkabi",
+    "path": "/kiz-cocuk-topuklu-abiye-ayakkabi-k-K02191"
+  },
+  {
+    "code": "02061",
+    "name": "Kız Çocuk Sandalet, Terlik",
+    "parentId": "ayakkabi",
+    "path": "/kiz-cocuk-sandalet-terlik-k-K02061"
+  },
+  {
+    "code": "02058",
+    "name": "Kız Çocuk Ev Terliği, Botu",
+    "parentId": "ayakkabi",
+    "path": "/kiz-cocuk-ev-terligi-botu-k-K02058"
+  },
+  {
+    "code": "02064",
+    "name": "Çanta",
+    "parentId": "ayakkabi",
+    "path": "/canta-k-K02064"
+  },
+  {
+    "code": "02077",
+    "name": "Kadın Çanta",
+    "parentId": "ayakkabi",
+    "path": "/kadin-canta-k-K02077"
+  },
+  {
+    "code": "02068",
+    "name": "Erkek Çanta",
+    "parentId": "ayakkabi",
+    "path": "/erkek-canta-k-K02068"
+  },
+  {
+    "code": "02065",
+    "name": "Bavul Ve Valiz",
+    "parentId": "ayakkabi",
+    "path": "/bavul-ve-valiz-k-K02065"
+  },
+  {
+    "code": "04036",
+    "name": "Notebook Çanta ve Kılıfları",
+    "parentId": "ayakkabi",
+    "path": "/notebook-cantalari-k-K04036"
+  },
+  {
+    "code": "02159",
+    "name": "Kız Çocuk Çanta",
+    "parentId": "ayakkabi",
+    "path": "/kiz-cocuk-canta-k-K02159"
+  },
+  {
+    "code": "02158",
+    "name": "Erkek Çocuk Çanta",
+    "parentId": "ayakkabi",
+    "path": "/erkek-cocuk-canta-k-K02158"
+  },
+  {
+    "code": "02189",
+    "name": "Çanta Yapım Malzemeleri",
+    "parentId": "ayakkabi",
+    "path": "/canta-yapim-malzemeleri-k-k02189"
+  },
+  {
+    "code": "02022",
+    "name": "Erkek Çocuk Ayakkabı",
+    "parentId": "ayakkabi",
+    "path": "/erkek-cocuk-ayakkabi-k-K02022"
+  },
+  {
+    "code": "02025",
+    "name": "Erkek Çocuk Spor Ayakkabı, Sneaker",
+    "parentId": "ayakkabi",
+    "path": "/erkek-cocuk-spor-ayakkabi-sneaker-k-K02025"
+  },
+  {
+    "code": "02023",
+    "name": "Erkek Çocuk Babet ve Günlük Ayakkabı",
+    "parentId": "ayakkabi",
+    "path": "/erkek-cocuk-babet-ve-gunluk-ayakkabi-k-K02023"
+  },
+  {
+    "code": "02024",
+    "name": "Erkek Çocuk Bot, Çizme",
+    "parentId": "ayakkabi",
+    "path": "/erkek-cocuk-bot-cizme-k-K02024"
+  },
+  {
+    "code": "02029",
+    "name": "Erkek Çocuk Sandalet, Terlik",
+    "parentId": "ayakkabi",
+    "path": "/erkek-cocuk-sandalet-terlik-k-K02029"
+  },
+  {
+    "code": "02026",
+    "name": "Erkek Çocuk Ev Terliği, Botu",
+    "parentId": "ayakkabi",
+    "path": "/erkek-cocuk-ev-terligi-botu-k-K02026"
+  },
+  {
+    "code": "02003",
+    "name": "Ayakkabı Bakım",
+    "parentId": "ayakkabi",
+    "path": "/ayakkabi-bakim-k-K02003"
+  },
+  {
+    "code": "02185",
+    "name": "Ayakkabı,Terlik Aksesuarları",
+    "parentId": "ayakkabi",
+    "path": "/ayakkabiterlik-aksesuarlari-k-K02185"
+  },
+  {
+    "code": "02004",
+    "name": "Ayakkabı Bağcığı, Çantası",
+    "parentId": "ayakkabi",
+    "path": "/ayakkabi-bagcigi-cantasi-k-K02004"
+  },
+  {
+    "code": "02005",
+    "name": "Ayakkabı Boyası, Spreyi, Süngeri",
+    "parentId": "ayakkabi",
+    "path": "/ayakkabi-boyasi-spreyi-sungeri-k-K02005"
+  },
+  {
+    "code": "02006",
+    "name": "Kerata, Ayakkabı Çekeceği",
+    "parentId": "ayakkabi",
+    "path": "/kerata-ayakkabi-cekecegi-k-K02006"
+  },
+  {
+    "code": "04249",
+    "name": "Telsiz İletişim Ürünleri",
+    "parentId": "cep-telefonu",
+    "path": "/telsiz-iletisim-urunleri-k-K04249"
+  },
+  {
+    "code": "04251",
+    "name": "Telsiz Aksesuarları",
+    "parentId": "cep-telefonu",
+    "path": "/telsiz-aksesuarlari-k-K04251"
+  },
+  {
+    "code": "04250",
+    "name": "Telsiz",
+    "parentId": "cep-telefonu",
+    "path": "/telsiz-k-K04250"
+  },
+  {
+    "code": "04252",
+    "name": "Telsiz Bataryaları",
+    "parentId": "cep-telefonu",
+    "path": "/telsiz-bataryalari-k-K04252"
+  },
+  {
+    "code": "03044",
+    "name": "Cep Telefonları",
+    "parentId": "cep-telefonu",
+    "path": "/cep-telefonlari-k-K03044"
+  },
+  {
+    "code": "03050",
+    "name": "Teşhir Cep Telefonu ve Aksesuarları",
+    "parentId": "cep-telefonu",
+    "path": "/teshir-cep-telefonu-ve-aksesuarlari-k-K03050"
+  },
+  {
+    "code": "03048",
+    "name": "Kartsız, Taksitli Kampanyalı Telefonlar",
+    "parentId": "cep-telefonu",
+    "path": "/kartsiz-taksitli-kampanyali-telefonlar-k-K03048"
+  },
+  {
+    "code": "03043",
+    "name": "Cep Telefonu",
+    "parentId": "cep-telefonu",
+    "path": "/cep-telefonu-k-K03043"
+  },
+  {
+    "code": "03046",
+    "name": "Yenilenmiş Cep Telefonu",
+    "parentId": "cep-telefonu",
+    "path": "/yenilenmis-cep-telefonu-k-K03046"
+  },
+  {
+    "code": "03001",
+    "name": "Cep Telefonu Aksesuarları",
+    "parentId": "cep-telefonu",
+    "path": "/cep-telefonu-aksesuarlari-k-K03001"
+  },
+  {
+    "code": "02168",
+    "name": "Cep Telefonu Çantası",
+    "parentId": "cep-telefonu",
+    "path": "/cep-telefonu-cantasi-k-K02168"
+  },
+  {
+    "code": "03053",
+    "name": "Cep Telefonu Aksesuar Yedek Parça",
+    "parentId": "cep-telefonu",
+    "path": "/cep-telefonu-aksesuar-yedek-parca-k-K03053"
+  },
+  {
+    "code": "03010",
+    "name": "Cep Telefonu Oyun Aksesuarları",
+    "parentId": "cep-telefonu",
+    "path": "/cep-telefonu-oyun-aksesuarlari-k-K03010"
+  },
+  {
+    "code": "03032",
+    "name": "Stand ve Dock",
+    "parentId": "cep-telefonu",
+    "path": "/stand-ve-dock-k-K03032"
+  },
+  {
+    "code": "03021",
+    "name": "Kablo",
+    "parentId": "cep-telefonu",
+    "path": "/kablo-k-K03021"
+  },
+  {
+    "code": "03040",
+    "name": "Tripod ve Selfie Çubuğu",
+    "parentId": "cep-telefonu",
+    "path": "/tripod-ve-selfie-cubugu-k-K03040"
+  },
+  {
+    "code": "03029",
+    "name": "Kulaklık",
+    "parentId": "cep-telefonu",
+    "path": "/kulaklik-k-K03029"
+  },
+  {
+    "code": "03016",
+    "name": "Giyilebilir Teknoloji",
+    "parentId": "cep-telefonu",
+    "path": "/giyilebilir-teknoloji-k-K03016"
+  },
+  {
+    "code": "03047",
+    "name": "Bluetooth Kulaklık Aksesuarları",
+    "parentId": "cep-telefonu",
+    "path": "/bluetooth-kulaklik-aksesuarlari-k-K03047"
+  },
+  {
+    "code": "03006",
+    "name": "Araç içi Telefon Tutucu",
+    "parentId": "cep-telefonu",
+    "path": "/arac-ici-telefon-tutucu-k-K03006"
+  },
+  {
+    "code": "03020",
+    "name": "Hafıza Kartı, Micro SD",
+    "parentId": "cep-telefonu",
+    "path": "/hafiza-karti-micro-sd-k-K03020"
+  },
+  {
+    "code": "03034",
+    "name": "Şarj Ürünleri",
+    "parentId": "cep-telefonu",
+    "path": "/sarj-urunleri-k-K03034"
+  },
+  {
+    "code": "03028",
+    "name": "Kılıf",
+    "parentId": "cep-telefonu",
+    "path": "/kilif-k-K03028"
+  },
+  {
+    "code": "03033",
+    "name": "Stylus Kalem",
+    "parentId": "cep-telefonu",
+    "path": "/stylus-kalem-k-K03033"
+  },
+  {
+    "code": "03027",
+    "name": "Kamera Aksesuarları",
+    "parentId": "cep-telefonu",
+    "path": "/kamera-aksesuarlari-k-K03027"
+  },
+  {
+    "code": "03007",
+    "name": "Askı İpleri ve Bilek Askıları",
+    "parentId": "cep-telefonu",
+    "path": "/aski-ipleri-ve-bilek-askilari-k-K03007"
+  },
+  {
+    "code": "03038",
+    "name": "Tamir, Bakım, Onarım",
+    "parentId": "cep-telefonu",
+    "path": "/tamir-bakim-onarim-k-K03038"
+  },
+  {
+    "code": "03002",
+    "name": "Akıllı Saat ve Aksesuar",
+    "parentId": "cep-telefonu",
+    "path": "/akilli-saat-aksesuar-k-K03002"
+  },
+  {
+    "code": "03039",
+    "name": "Taşınabilir Hoparlör",
+    "parentId": "cep-telefonu",
+    "path": "/tasinabilir-hoparlor-k-K03039"
+  },
+  {
+    "code": "03008",
+    "name": "Bluetooth Araç Kiti",
+    "parentId": "cep-telefonu",
+    "path": "/bluetooth-arac-kiti-k-K03008"
+  },
+  {
+    "code": "03011",
+    "name": "Cep Telefonu Yedek Parça",
+    "parentId": "cep-telefonu",
+    "path": "/cep-telefonu-yedek-parca-k-K03011"
+  },
+  {
+    "code": "03014",
+    "name": "Ekran Genişleticiler, Büyüteç",
+    "parentId": "cep-telefonu",
+    "path": "/ekran-genisleticiler-buyutec-k-K03014"
+  },
+  {
+    "code": "03030",
+    "name": "Powerbank, Taşınabilir Şarj Cihazı",
+    "parentId": "cep-telefonu",
+    "path": "/powerbank-tasinabilir-sarj-cihazi-k-K03030"
+  },
+  {
+    "code": "03015",
+    "name": "Ekran Koruyucu",
+    "parentId": "cep-telefonu",
+    "path": "/ekran-koruyucu-k-K03015"
+  },
+  {
+    "code": "03009",
+    "name": "Bluetooth Kulaklık",
+    "parentId": "cep-telefonu",
+    "path": "/bluetooth-kulaklik-k-K03009"
+  },
+  {
+    "code": "04016",
+    "name": "Bilgisayar ve Tablet",
+    "parentId": "elektronik",
+    "path": "/bilgisayar-ve-tablet-k-K04016"
+  },
+  {
+    "code": "04260",
+    "name": "Bilgisayar Outlet ve Teşhir Ürünleri",
+    "parentId": "elektronik",
+    "path": "/bilgisayar-outlet-ve-teshir-urunleri-k-K04260"
+  },
+  {
+    "code": "04078",
+    "name": "Dizüstü Bilgisayar",
+    "parentId": "elektronik",
+    "path": "/dizustu-bilgisayar-k-K04078"
+  },
+  {
+    "code": "04096",
+    "name": "Tabletler",
+    "parentId": "elektronik",
+    "path": "/tabletler-k-K04096"
+  },
+  {
+    "code": "04079",
+    "name": "Masaüstü Bilgisayar",
+    "parentId": "elektronik",
+    "path": "/masaustu-bilgisayar-k-K04079"
+  },
+  {
+    "code": "04043",
+    "name": "All In One Bilgisayar",
+    "parentId": "elektronik",
+    "path": "/all-in-one-bilgisayar-k-K04043"
+  },
+  {
+    "code": "04080",
+    "name": "Mini Masaüstü",
+    "parentId": "elektronik",
+    "path": "/mini-masaustu-k-K04080"
+  },
+  {
+    "code": "04029",
+    "name": "Bilgisayar Aksesuarları",
+    "parentId": "elektronik",
+    "path": "/bilgisayar-aksesuarlari-k-K04029"
+  },
+  {
+    "code": "04088",
+    "name": "Tablet Aksesuarları",
+    "parentId": "elektronik",
+    "path": "/tablet-aksesuarlari-k-K04088"
+  },
+  {
+    "code": "04081",
+    "name": "Monitör",
+    "parentId": "elektronik",
+    "path": "/bilgisayar-monitor-k-K04081"
+  },
+  {
+    "code": "04017",
+    "name": "Ağ, Modem",
+    "parentId": "elektronik",
+    "path": "/ag-modem-k-K04017"
+  },
+  {
+    "code": "04214",
+    "name": "Yazıcılar",
+    "parentId": "elektronik",
+    "path": "/yazicilar-k-K04214"
+  },
+  {
+    "code": "04044",
+    "name": "Bilgisayar Bileşenleri",
+    "parentId": "elektronik",
+    "path": "/bilgisayar-bilesenleri-k-K04044"
+  },
+  {
+    "code": "04073",
+    "name": "Bilgisayar Mikrofonu",
+    "parentId": "elektronik",
+    "path": "/bilgisayar-mikrofonu-k-K04073"
+  },
+  {
+    "code": "04062",
+    "name": "Çevre Birimleri",
+    "parentId": "elektronik",
+    "path": "/cevre-birimleri-k-K04062"
+  },
+  {
+    "code": "04097",
+    "name": "Yazılım",
+    "parentId": "elektronik",
+    "path": "/yazilim-k-K04097"
+  },
+  {
+    "code": "04164",
+    "name": "Projeksiyon",
+    "parentId": "elektronik",
+    "path": "/projeksiyon-k-K04164"
+  },
+  {
+    "code": "04140",
+    "name": "Fotoğraf Makinesi",
+    "parentId": "elektronik",
+    "path": "/fotograf-makinesi-k-K04140"
+  },
+  {
+    "code": "04256",
+    "name": "Yenilenmiş Tablet",
+    "parentId": "elektronik",
+    "path": "/yenilenmis-tablet-k-K04256"
+  },
+  {
+    "code": "04257",
+    "name": "Yenilenmiş Bilgisayar (Dizüstü, Masaüstü)",
+    "parentId": "elektronik",
+    "path": "/yenilenmis-dizustu-bilgisayar-k-K04257"
+  },
+  {
+    "code": "04003",
+    "name": "Beyaz Eşyalar",
+    "parentId": "elektronik",
+    "path": "/beyaz-esyalar-k-K04003"
+  },
+  {
+    "code": "04012",
+    "name": "Kurutma Makinesi",
+    "parentId": "elektronik",
+    "path": "/kurutma-makinesi-k-K04012"
+  },
+  {
+    "code": "04008",
+    "name": "Çamaşır Makinesi",
+    "parentId": "elektronik",
+    "path": "/camasir-makinesi-k-K04008"
+  },
+  {
+    "code": "04006",
+    "name": "Bulaşık Makinesi",
+    "parentId": "elektronik",
+    "path": "/bulasik-makinesi-k-K04006"
+  },
+  {
+    "code": "04007",
+    "name": "Buzdolabı",
+    "parentId": "elektronik",
+    "path": "/buzdolabi-k-K04007"
+  },
+  {
+    "code": "04010",
+    "name": "Derin Dondurucu",
+    "parentId": "elektronik",
+    "path": "/derin-dondurucu-k-K04010"
+  },
+  {
+    "code": "04015",
+    "name": "Su Sebili",
+    "parentId": "elektronik",
+    "path": "/su-sebili-k-K04015"
+  },
+  {
+    "code": "04004",
+    "name": "Ankastre Set",
+    "parentId": "elektronik",
+    "path": "/ankastre-set-k-K04004"
+  },
+  {
+    "code": "04011",
+    "name": "Fırın",
+    "parentId": "elektronik",
+    "path": "/firin-k-K04011"
+  },
+  {
+    "code": "04013",
+    "name": "Mikrodalga Fırın",
+    "parentId": "elektronik",
+    "path": "/mikrodalga-firin-k-K04013"
+  },
+  {
+    "code": "04014",
+    "name": "Ocak",
+    "parentId": "elektronik",
+    "path": "/ocak-k-K04014"
+  },
+  {
+    "code": "04009",
+    "name": "Davlumbaz",
+    "parentId": "elektronik",
+    "path": "/davlumbaz-k-K04009"
+  },
+  {
+    "code": "04005",
+    "name": "Aspiratör",
+    "parentId": "elektronik",
+    "path": "/aspirator-k-K04005"
+  },
+  {
+    "code": "04254",
+    "name": "Şarap Soğutucu",
+    "parentId": "elektronik",
+    "path": "/sarap-sogutucu-k-K04254"
+  },
+  {
+    "code": "04238",
+    "name": "Beyaz Eşya Çeyiz Seti",
+    "parentId": "elektronik",
+    "path": "/beyaz-esya-ceyiz-seti-k-K04238"
+  },
+  {
+    "code": "04114",
+    "name": "Endüstriyel Mutfak Ürünleri",
+    "parentId": "elektronik",
+    "path": "/endustriyel-mutfak-urunleri-k-K04114"
+  },
+  {
+    "code": "04258",
+    "name": "Beyaz Eşya Yedek Parça, Aksesuarlar",
+    "parentId": "elektronik",
+    "path": "/beyaz-esya-yedek-parca-aksesuarlar-k-K04258"
+  },
+  {
+    "code": "04261",
+    "name": "Beyaz Eşya Outlet ve Teşhir Ürünleri",
+    "parentId": "elektronik",
+    "path": "/beyaz-esya-outlet-ve-teshir-urunleri-k-K04261"
+  },
+  {
+    "code": "04101",
+    "name": "Elektrikli Ev Aletleri",
+    "parentId": "elektronik",
+    "path": "/elektrikli-ev-aletleri-k-K04101"
+  },
+  {
+    "code": "04245",
+    "name": "Outlet ve Teşhir Ürünleri",
+    "parentId": "elektronik",
+    "path": "/outlet-ve-teshir-urunleri-k-K04245"
+  },
+  {
+    "code": "04132",
+    "name": "Süpürgeler",
+    "parentId": "elektronik",
+    "path": "/supurgeler-k-K04132"
+  },
+  {
+    "code": "04116",
+    "name": "Fritözler",
+    "parentId": "elektronik",
+    "path": "/fritozler-k-K04116"
+  },
+  {
+    "code": "04105",
+    "name": "Küçük Mutfak Aletleri",
+    "parentId": "elektronik",
+    "path": "/kucuk-mutfak-aletleri-k-K04105"
+  },
+  {
+    "code": "04137",
+    "name": "Ütüler",
+    "parentId": "elektronik",
+    "path": "/utuler-k-K04137"
+  },
+  {
+    "code": "04104",
+    "name": "Hava Temizleme ve Nem Alma Cihazları",
+    "parentId": "elektronik",
+    "path": "/hava-temizleme-ve-nem-alma-cihazlari-k-K04104"
+  },
+  {
+    "code": "04102",
+    "name": "Dikiş Makinesi",
+    "parentId": "elektronik",
+    "path": "/dikis-makinesi-k-K04102"
+  },
+  {
+    "code": "04113",
+    "name": "Elektrikli Ev Aletleri Yedek Parça",
+    "parentId": "elektronik",
+    "path": "/elektrikli-ev-aletleri-yedek-parca-k-K04113"
+  },
+  {
+    "code": "04103",
+    "name": "Dikiş Makinesi Aksesuarları",
+    "parentId": "elektronik",
+    "path": "/dikis-makinesi-aksesuarlari-k-K04103"
+  },
+  {
+    "code": "04246",
+    "name": "Gıda Vakum Makineleri",
+    "parentId": "elektronik",
+    "path": "/gida-vakum-makineleri-k-K04246"
+  },
+  {
+    "code": "04170",
+    "name": "Televizyon ve Ses Sistemleri",
+    "parentId": "elektronik",
+    "path": "/televizyon-ve-ses-sistemleri-k-K04170"
+  },
+  {
+    "code": "04188",
+    "name": "Televizyon",
+    "parentId": "elektronik",
+    "path": "/televizyon-k-K04188"
+  },
+  {
+    "code": "04242",
+    "name": "Televizyon Yedek Parçaları",
+    "parentId": "elektronik",
+    "path": "/televizyon-yedek-parcalari-k-K04242"
+  },
+  {
+    "code": "04184",
+    "name": "TV Box",
+    "parentId": "elektronik",
+    "path": "/tv-box-k-K04184"
+  },
+  {
+    "code": "04187",
+    "name": "Ses Sistemleri, Hoparlörler",
+    "parentId": "elektronik",
+    "path": "/ses-sistemleri-hoparlorler-k-K04187"
+  },
+  {
+    "code": "04171",
+    "name": "Ev Sinema Sistemleri",
+    "parentId": "elektronik",
+    "path": "/ev-sinema-sistemleri-k-K04171"
+  },
+  {
+    "code": "04233",
+    "name": "Radyo",
+    "parentId": "elektronik",
+    "path": "/radyo-k-K04233"
+  },
+  {
+    "code": "04185",
+    "name": "MP3 Player",
+    "parentId": "elektronik",
+    "path": "/mp3-player-k-K04185"
+  },
+  {
+    "code": "04186",
+    "name": "Ses Kayıt Cihazı",
+    "parentId": "elektronik",
+    "path": "/ses-kayit-cihazi-k-K04186"
+  },
+  {
+    "code": "04189",
+    "name": "Televizyon Aksesuarları",
+    "parentId": "elektronik",
+    "path": "/televizyon-aksesuarlari-k-K04189"
+  },
+  {
+    "code": "04172",
+    "name": "Kablo ve Soketler",
+    "parentId": "elektronik",
+    "path": "/kablo-ve-soketler-k-K04172"
+  },
+  {
+    "code": "04196",
+    "name": "Uydu Alıcıları, Aksesuarları",
+    "parentId": "elektronik",
+    "path": "/uydu-alicilari-aksesuarlari-k-K04196"
+  },
+  {
+    "code": "04002",
+    "name": "Ev Teknolojileri",
+    "parentId": "elektronik",
+    "path": "/ev-teknolojileri-k-K04002"
+  },
+  {
+    "code": "04208",
+    "name": "Güvenlik Sistemleri",
+    "parentId": "elektronik",
+    "path": "/guvenlik-sistemleri-k-K04208"
+  },
+  {
+    "code": "04265",
+    "name": "Televizyon Outlet, Teşhir",
+    "parentId": "elektronik",
+    "path": "/televizyon-outlet-teshir-k-K04265"
+  },
+  {
+    "code": "04237",
+    "name": "Kişisel Bakım Aletleri",
+    "parentId": "elektronik",
+    "path": "/kisisel-bakim-aletleri-k-K04237"
+  },
+  {
+    "code": "07117",
+    "name": "Saç Şekillendirme Cihazları",
+    "parentId": "elektronik",
+    "path": "/sac-sekillendirme-cihazlari-k-k07117"
+  },
+  {
+    "code": "07070",
+    "name": "Tıraş Makinesi",
+    "parentId": "elektronik",
+    "path": "/tiras-makinesi-k-k07070"
+  },
+  {
+    "code": "07071",
+    "name": "Tıraş Makinesi Yedek Parçaları",
+    "parentId": "elektronik",
+    "path": "/tiras-makinesi-yedek-parcalari-k-k07071"
+  },
+  {
+    "code": "07073",
+    "name": "Tüy Temizleme Makinesi",
+    "parentId": "elektronik",
+    "path": "/tuy-temizleme-makinesi-k-k07073"
+  },
+  {
+    "code": "07059",
+    "name": "Epilatör",
+    "parentId": "elektronik",
+    "path": "/epilator-k-k07059"
+  },
+  {
+    "code": "07060",
+    "name": "Epilatör Başlıkları ve Yedek Parçalar",
+    "parentId": "elektronik",
+    "path": "/epilator-basliklari-ve-yedek-parcalar-k-k07060"
+  },
+  {
+    "code": "07110",
+    "name": "Saç Kurutma, Fön Makinesi",
+    "parentId": "elektronik",
+    "path": "/sac-kurutma-fon-makinesi-k-k07110"
+  },
+  {
+    "code": "07254",
+    "name": "Baskül, Tartı",
+    "parentId": "elektronik",
+    "path": "/baskul-tarti-k-k07254"
+  },
+  {
+    "code": "04155",
+    "name": "Klima ve Isıtıcılar",
+    "parentId": "elektronik",
+    "path": "/klima-ve-isiticilar-k-K04155"
+  },
+  {
+    "code": "04158",
+    "name": "Kombi",
+    "parentId": "elektronik",
+    "path": "/kombi-k-K04158"
+  },
+  {
+    "code": "04157",
+    "name": "Klima",
+    "parentId": "elektronik",
+    "path": "/klima-k-K04157"
+  },
+  {
+    "code": "04159",
+    "name": "Sobalar ve Isıtıcılar",
+    "parentId": "elektronik",
+    "path": "/sobalar-ve-isiticilar-k-K04159"
+  },
+  {
+    "code": "04161",
+    "name": "Termosifon, Boyler",
+    "parentId": "elektronik",
+    "path": "/termosifon-boyler-k-K04161"
+  },
+  {
+    "code": "04160",
+    "name": "Şofben",
+    "parentId": "elektronik",
+    "path": "/sofben-k-K04160"
+  },
+  {
+    "code": "05750",
+    "name": "Oda Termostatı",
+    "parentId": "elektronik",
+    "path": "/oda-termostati-k-k05750"
+  },
+  {
+    "code": "04162",
+    "name": "Vantilatörler",
+    "parentId": "elektronik",
+    "path": "/vantilatorler-k-K04162"
+  },
+  {
+    "code": "04156",
+    "name": "Hava Perdesi",
+    "parentId": "elektronik",
+    "path": "/hava-perdesi-k-K04156"
+  },
+  {
+    "code": "04163",
+    "name": "Yedek Parça, Aksesuar",
+    "parentId": "elektronik",
+    "path": "/klima-isitici-yedek-parca-aksesuar-k-K04163"
+  },
+  {
+    "code": "04262",
+    "name": "Klima ve Isıtıcılar Outlet ve Teşhir Ürünleri",
+    "parentId": "elektronik",
+    "path": "/klima-ve-isiticilar-outlet-ve-teshir-urunleri-k-K04262"
+  },
+  {
+    "code": "05384",
+    "name": "Sofra & Mutfak",
+    "parentId": "ev-yasam",
+    "path": "/mutfak-alet-ve-cihazlari-k-k05384"
+  },
+  {
+    "code": "05481",
+    "name": "Tencere, Tava",
+    "parentId": "ev-yasam",
+    "path": "/tencere-tava-k-k05481"
+  },
+  {
+    "code": "05508",
+    "name": "Yemek Takımı",
+    "parentId": "ev-yasam",
+    "path": "/yemek-takimi-k-k05508"
+  },
+  {
+    "code": "05495",
+    "name": "Kahvaltı Takımı",
+    "parentId": "ev-yasam",
+    "path": "/kahvalti-takimi-k-k05495"
+  },
+  {
+    "code": "05491",
+    "name": "Çatal, Kaşık, Bıçak",
+    "parentId": "ev-yasam",
+    "path": "/catal-kasik-bicak-k-k05491"
+  },
+  {
+    "code": "05408",
+    "name": "Bıçak, Rende",
+    "parentId": "ev-yasam",
+    "path": "/bicak-rende-k-k05408"
+  },
+  {
+    "code": "05930",
+    "name": "Tabak",
+    "parentId": "ev-yasam",
+    "path": "/tabak-k-K05930"
+  },
+  {
+    "code": "05469",
+    "name": "Saklama",
+    "parentId": "ev-yasam",
+    "path": "/saklama-k-k05469"
+  },
+  {
+    "code": "05932",
+    "name": "Kahve Fincanı, Kupa",
+    "parentId": "ev-yasam",
+    "path": "/kahve-fincani-kupa-k-K05932"
+  },
+  {
+    "code": "05928",
+    "name": "Bardak, Kadeh",
+    "parentId": "ev-yasam",
+    "path": "/bardak-kadeh-k-K05928"
+  },
+  {
+    "code": "05927",
+    "name": "Çaydanlık",
+    "parentId": "ev-yasam",
+    "path": "/caydanlik-k-K05927"
+  },
+  {
+    "code": "05502",
+    "name": "Sürahi, Karaf",
+    "parentId": "ev-yasam",
+    "path": "/surahi-karaf-k-k05502"
+  },
+  {
+    "code": "05386",
+    "name": "Kahve Demleme",
+    "parentId": "ev-yasam",
+    "path": "/cay-kahve-demleme-k-k05386"
+  },
+  {
+    "code": "05398",
+    "name": "Fırın Tepsisi, Borcam",
+    "parentId": "ev-yasam",
+    "path": "/firin-tepsisi-borcam-k-k05398"
+  },
+  {
+    "code": "05397",
+    "name": "Kek Kalıbı",
+    "parentId": "ev-yasam",
+    "path": "/firinda-pisirme-kek-pasta-kaplari-k-k05397"
+  },
+  {
+    "code": "05933",
+    "name": "Pratik Mutfak Aletleri",
+    "parentId": "ev-yasam",
+    "path": "/pratik-mutfak-aletleri-k-K05933"
+  },
+  {
+    "code": "05463",
+    "name": "Mutfak düzenleyici",
+    "parentId": "ev-yasam",
+    "path": "/duzenleme-k-k05463"
+  },
+  {
+    "code": "05385",
+    "name": "Bulaşık Sepeti",
+    "parentId": "ev-yasam",
+    "path": "/bulasik-sepeti-k-k05385"
+  },
+  {
+    "code": "05487",
+    "name": "Servis Gereçleri",
+    "parentId": "ev-yasam",
+    "path": "/sofra-servis-sunum-k-k05487"
+  },
+  {
+    "code": "05911",
+    "name": "Çöp Atık Sistemleri",
+    "parentId": "ev-yasam",
+    "path": "/cop-atik-sistemleri-k-K05911"
+  },
+  {
+    "code": "05403",
+    "name": "Mutfak Çeyiz Seti",
+    "parentId": "ev-yasam",
+    "path": "/mutfak-ceyiz-seti-k-k05403"
+  },
+  {
+    "code": "05213",
+    "name": "Ev Düzenleme",
+    "parentId": "ev-yasam",
+    "path": "/ev-duzenleme-k-k05213"
+  },
+  {
+    "code": "05218",
+    "name": "Hurç",
+    "parentId": "ev-yasam",
+    "path": "/hurc-k-k05218"
+  },
+  {
+    "code": "05216",
+    "name": "Dolap İçi, Çekmece Düzenleyici",
+    "parentId": "ev-yasam",
+    "path": "/dolap-ici-cekmece-duzenleyici-k-k05216"
+  },
+  {
+    "code": "05185",
+    "name": "Sepet, Kutu",
+    "parentId": "ev-yasam",
+    "path": "/dekoratif-sepet-k-k05185"
+  },
+  {
+    "code": "05214",
+    "name": "Ayakkabı Kutusu",
+    "parentId": "ev-yasam",
+    "path": "/ayakkabi-kutusu-hurcu-k-k05214"
+  },
+  {
+    "code": "05897",
+    "name": "Çok Amaçlı, Dekoratif Raf",
+    "parentId": "ev-yasam",
+    "path": "/cok-amacli-dekoratif-raf-k-K05897"
+  },
+  {
+    "code": "05217",
+    "name": "Elbise Askısı",
+    "parentId": "ev-yasam",
+    "path": "/elbise-askisi-k-k05217"
+  },
+  {
+    "code": "05220",
+    "name": "Takı Askısı",
+    "parentId": "ev-yasam",
+    "path": "/taki-askisi-k-k05220"
+  },
+  {
+    "code": "05372",
+    "name": "Makyaj & Takı Organizeri",
+    "parentId": "ev-yasam",
+    "path": "/taki-makyaj-dolabi-k-k05372"
+  },
+  {
+    "code": "05221",
+    "name": "Takı Kutusu",
+    "parentId": "ev-yasam",
+    "path": "/taki-kutusu-k-k05221"
+  },
+  {
+    "code": "05173",
+    "name": "Mandal",
+    "parentId": "ev-yasam",
+    "path": "/mandal-k-k05173"
+  },
+  {
+    "code": "05171",
+    "name": "Çamaşır Sepeti",
+    "parentId": "ev-yasam",
+    "path": "/kirli-sepeti-k-k05171"
+  },
+  {
+    "code": "05174",
+    "name": "Ütü Masası",
+    "parentId": "ev-yasam",
+    "path": "/utu-masasi-k-k05174"
+  },
+  {
+    "code": "05175",
+    "name": "Ütü Masası Kılıfı ve Aksesuarları",
+    "parentId": "ev-yasam",
+    "path": "/utu-masasi-ortusu-k-k05175"
+  },
+  {
+    "code": "05172",
+    "name": "Kurutmalık",
+    "parentId": "ev-yasam",
+    "path": "/kurutma-askisi-k-k05172"
+  },
+  {
+    "code": "05396",
+    "name": "Çöp Kovası",
+    "parentId": "ev-yasam",
+    "path": "/cop-kovasi-k-k05396"
+  },
+  {
+    "code": "05289",
+    "name": "Mobilya",
+    "parentId": "ev-yasam",
+    "path": "/mobilya-k-k05289"
+  },
+  {
+    "code": "05354",
+    "name": "Sehpa",
+    "parentId": "ev-yasam",
+    "path": "/sehpalar-k-k05354"
+  },
+  {
+    "code": "05359",
+    "name": "TV Sehpası, Ünitesi",
+    "parentId": "ev-yasam",
+    "path": "/tv-sehpasi-k-k05359"
+  },
+  {
+    "code": "05348",
+    "name": "Koltuk, Çekyat",
+    "parentId": "ev-yasam",
+    "path": "/kanepe-cekyat-k-k05348"
+  },
+  {
+    "code": "05353",
+    "name": "Berjer, TV Koltuk",
+    "parentId": "ev-yasam",
+    "path": "/tekli-koltuk-berjer-k-k05353"
+  },
+  {
+    "code": "05352",
+    "name": "Sallanan Sandalye",
+    "parentId": "ev-yasam",
+    "path": "/sallanan-sandalye-k-k05352"
+  },
+  {
+    "code": "05350",
+    "name": "L Koltuk",
+    "parentId": "ev-yasam",
+    "path": "/l-koltuk-k-k05350"
+  },
+  {
+    "code": "05318",
+    "name": "Raf",
+    "parentId": "ev-yasam",
+    "path": "/raf-k-k05318"
+  },
+  {
+    "code": "05316",
+    "name": "Kitaplık",
+    "parentId": "ev-yasam",
+    "path": "/kitaplik-k-k05316"
+  },
+  {
+    "code": "05293",
+    "name": "Dresuar",
+    "parentId": "ev-yasam",
+    "path": "/dresuar-k-k05293"
+  },
+  {
+    "code": "05349",
+    "name": "Koltuk Takımı",
+    "parentId": "ev-yasam",
+    "path": "/koltuk-takimi-k-k05349"
+  },
+  {
+    "code": "05945",
+    "name": "Servis Arabası",
+    "parentId": "ev-yasam",
+    "path": "/servis-arabasi-k-K05945"
+  },
+  {
+    "code": "05327",
+    "name": "Çok Amaçlı Dolap",
+    "parentId": "ev-yasam",
+    "path": "/cok-amacli-dolap-k-k05327"
+  },
+  {
+    "code": "05351",
+    "name": "Puf",
+    "parentId": "ev-yasam",
+    "path": "/puf-minder-k-k05351"
+  },
+  {
+    "code": "05346",
+    "name": "Gazetelik, Dergilik",
+    "parentId": "ev-yasam",
+    "path": "/gazetelik-dergilik-k-k05346"
+  },
+  {
+    "code": "05382",
+    "name": "Yemek Masası",
+    "parentId": "ev-yasam",
+    "path": "/yemek-masasi-k-k05382"
+  },
+  {
+    "code": "05380",
+    "name": "Sandalye, Tabure, Bank",
+    "parentId": "ev-yasam",
+    "path": "/sandalye-k-k05380"
+  },
+  {
+    "code": "05296",
+    "name": "Şemsiyelik",
+    "parentId": "ev-yasam",
+    "path": "/semsiyelik-k-k05296"
+  },
+  {
+    "code": "05383",
+    "name": "Yemek Odası Takımı",
+    "parentId": "ev-yasam",
+    "path": "/yemek-odasi-takimi-k-k05383"
+  },
+  {
+    "code": "05378",
+    "name": "Büfe, Konsol, Vitrin",
+    "parentId": "ev-yasam",
+    "path": "/bufe-k-k05378"
+  },
+  {
+    "code": "05291",
+    "name": "Ayakkabılık",
+    "parentId": "ev-yasam",
+    "path": "/ayakkabilik-k-k05291"
+  },
+  {
+    "code": "05295",
+    "name": "Portmanto",
+    "parentId": "ev-yasam",
+    "path": "/portmanto-k-k05295"
+  },
+  {
+    "code": "05292",
+    "name": "Ayaklı Askılık",
+    "parentId": "ev-yasam",
+    "path": "/ayakli-askilik-k-k05292"
+  },
+  {
+    "code": "05294",
+    "name": "Kapı, Duvar Askılığı",
+    "parentId": "ev-yasam",
+    "path": "/kapi-duvar-askiligi-k-k05294"
+  },
+  {
+    "code": "05361",
+    "name": "Yatak Odası",
+    "parentId": "ev-yasam",
+    "path": "/yatak-odasi-k-k05361"
+  },
+  {
+    "code": "05319",
+    "name": "Çocuk, Genç Odası",
+    "parentId": "ev-yasam",
+    "path": "/cocuk-genc-odasi-k-k05319"
+  },
+  {
+    "code": "05328",
+    "name": "Mutfak Mobilyası",
+    "parentId": "ev-yasam",
+    "path": "/mutfak-mobilyasi-k-k05328"
+  },
+  {
+    "code": "05335",
+    "name": "Ofis Mobilyası",
+    "parentId": "ev-yasam",
+    "path": "/ofis-mobilyasi-k-k05335"
+  },
+  {
+    "code": "05510",
+    "name": "Yapı Market",
+    "parentId": "ev-yasam",
+    "path": "/yapi-market-k-k05510"
+  },
+  {
+    "code": "05813",
+    "name": "Mutfak Yapı Malzemeleri",
+    "parentId": "ev-yasam",
+    "path": "/mutfak-k-k05813"
+  },
+  {
+    "code": "05586",
+    "name": "Elektrikli El Aletleri",
+    "parentId": "ev-yasam",
+    "path": "/elektrikli-el-aletleri-k-k05586"
+  },
+  {
+    "code": "05706",
+    "name": "Hırdavat Ürünleri",
+    "parentId": "ev-yasam",
+    "path": "/hirdavat-urunleri-k-k05706"
+  },
+  {
+    "code": "05562",
+    "name": "Elektrik Tesisat Malzemeleri",
+    "parentId": "ev-yasam",
+    "path": "/elektrik-tesisat-malzemeleri-k-k05562"
+  },
+  {
+    "code": "05766",
+    "name": "İnşaat, Yapı Malzemeleri",
+    "parentId": "ev-yasam",
+    "path": "/insaat-yapi-malzemeleri-k-k05766"
+  },
+  {
+    "code": "05543",
+    "name": "Boya ve Boya Malzemeleri",
+    "parentId": "ev-yasam",
+    "path": "/boya-ve-boya-malzemeleri-k-k05543"
+  },
+  {
+    "code": "05788",
+    "name": "İş Güvenlik Ürünleri",
+    "parentId": "ev-yasam",
+    "path": "/is-guvenlik-urunleri-k-k05788"
+  },
+  {
+    "code": "05818",
+    "name": "Ölçüm Cihazları",
+    "parentId": "ev-yasam",
+    "path": "/olcum-cihazlari-k-k05818"
+  },
+  {
+    "code": "05802",
+    "name": "Kaldırma, Taşıma Ekipmanları",
+    "parentId": "ev-yasam",
+    "path": "/kaldirma-tasima-ekipmanlari-k-k05802"
+  },
+  {
+    "code": "05511",
+    "name": "Asansör, Asansör Malzemesi",
+    "parentId": "ev-yasam",
+    "path": "/asansor-asansor-malzemesi-k-k05511"
+  },
+  {
+    "code": "05877",
+    "name": "Güneş Enerjisi Sistemleri",
+    "parentId": "ev-yasam",
+    "path": "/gunes-enerjisi-sistemleri-k-K05877"
+  },
+  {
+    "code": "05131",
+    "name": "Aydınlatma",
+    "parentId": "ev-yasam",
+    "path": "/aydinlatma-k-k05131"
+  },
+  {
+    "code": "05133",
+    "name": "Ampul",
+    "parentId": "ev-yasam",
+    "path": "/ampul-k-k05133"
+  },
+  {
+    "code": "05142",
+    "name": "Avize, Sarkıt",
+    "parentId": "ev-yasam",
+    "path": "/avize-sarkit-k-k05142"
+  },
+  {
+    "code": "05132",
+    "name": "Abajur",
+    "parentId": "ev-yasam",
+    "path": "/abajur-k-k05132"
+  },
+  {
+    "code": "05147",
+    "name": "Lambader",
+    "parentId": "ev-yasam",
+    "path": "/lambader-k-k05147"
+  },
+  {
+    "code": "05140",
+    "name": "Aplik",
+    "parentId": "ev-yasam",
+    "path": "/aplik-k-k05140"
+  },
+  {
+    "code": "05150",
+    "name": "Masa Lambası",
+    "parentId": "ev-yasam",
+    "path": "/masa-lambasi-k-k05150"
+  },
+  {
+    "code": "05145",
+    "name": "Gece Lambası",
+    "parentId": "ev-yasam",
+    "path": "/gece-lambasi-k-k05145"
+  },
+  {
+    "code": "05934",
+    "name": "Led Aydınlatma",
+    "parentId": "ev-yasam",
+    "path": "/led-aydinlatma-k-K05934"
+  },
+  {
+    "code": "05143",
+    "name": "Çocuk Odası Aydınlatma",
+    "parentId": "ev-yasam",
+    "path": "/cocuk-odasi-aydinlatma-k-k05143"
+  },
+  {
+    "code": "05141",
+    "name": "Armatür",
+    "parentId": "ev-yasam",
+    "path": "/armatur-k-k05141"
+  },
+  {
+    "code": "05152",
+    "name": "Spot",
+    "parentId": "ev-yasam",
+    "path": "/spotlar-k-k05152"
+  },
+  {
+    "code": "05151",
+    "name": "Projektör",
+    "parentId": "ev-yasam",
+    "path": "/projektor-k-k05151"
+  },
+  {
+    "code": "05146",
+    "name": "Japon, Çin Feneri",
+    "parentId": "ev-yasam",
+    "path": "/japon-cin-feneri-k-k05146"
+  },
+  {
+    "code": "05153",
+    "name": "Tuz Lambası",
+    "parentId": "ev-yasam",
+    "path": "/tuz-lambasi-k-k05153"
+  },
+  {
+    "code": "05130",
+    "name": "Dekorasyon",
+    "parentId": "ev-yasam",
+    "path": "/dekorasyon-k-k05130"
+  },
+  {
+    "code": "05187",
+    "name": "Ayna",
+    "parentId": "ev-yasam",
+    "path": "/ayna-k-k05187"
+  },
+  {
+    "code": "05202",
+    "name": "Tablo",
+    "parentId": "ev-yasam",
+    "path": "/tablo-k-k05202"
+  },
+  {
+    "code": "05860",
+    "name": "Dekoratif Sticker",
+    "parentId": "ev-yasam",
+    "path": "/dekoratif-sticker-k-K05860"
+  },
+  {
+    "code": "05863",
+    "name": "Mum",
+    "parentId": "ev-yasam",
+    "path": "/mum-k-K05863"
+  },
+  {
+    "code": "05224",
+    "name": "Şamdan, Mumluk",
+    "parentId": "ev-yasam",
+    "path": "/samdan-mumluk-k-k05224"
+  },
+  {
+    "code": "05178",
+    "name": "Dekoratif Fener Mumluk",
+    "parentId": "ev-yasam",
+    "path": "/dekoratif-fener-mumluk-k-k05178"
+  },
+  {
+    "code": "05948",
+    "name": "Çubuklu Oda Kokusu",
+    "parentId": "ev-yasam",
+    "path": "/cubuklu-oda-kokusu-k-K05948"
+  },
+  {
+    "code": "05179",
+    "name": "Dekoratif Tabak ve Kase",
+    "parentId": "ev-yasam",
+    "path": "/dekoratif-tabak-ve-kaseler-k-k05179"
+  },
+  {
+    "code": "05180",
+    "name": "Gondol",
+    "parentId": "ev-yasam",
+    "path": "/gondol-k-k05180"
+  },
+  {
+    "code": "05176",
+    "name": "Dekoratif Obje, Biblo, Figür",
+    "parentId": "ev-yasam",
+    "path": "/dekoratif-biblo-figur-k-k05176"
+  },
+  {
+    "code": "05184",
+    "name": "Vazo, Saksı",
+    "parentId": "ev-yasam",
+    "path": "/dekoratif-saksi-k-k05184"
+  },
+  {
+    "code": "05226",
+    "name": "Yapay Çiçek, Meyve",
+    "parentId": "ev-yasam",
+    "path": "/yapay-cicek-meyve-k-k05226"
+  },
+  {
+    "code": "05854",
+    "name": "Tütsülük ve Buhurdanlık",
+    "parentId": "ev-yasam",
+    "path": "/tutsuluk-ve-buhurdanlik-k-K05854"
+  },
+  {
+    "code": "05182",
+    "name": "Nazar Boncuğu",
+    "parentId": "ev-yasam",
+    "path": "/nazar-boncugu-k-k05182"
+  },
+  {
+    "code": "05841",
+    "name": "Masa Saati",
+    "parentId": "ev-yasam",
+    "path": "/masa-saati-k-k05841"
+  },
+  {
+    "code": "05853",
+    "name": "Kül Tablaları",
+    "parentId": "ev-yasam",
+    "path": "/kul-tablalari-k-K05853"
+  },
+  {
+    "code": "05183",
+    "name": "Şaraplık",
+    "parentId": "ev-yasam",
+    "path": "/sarapliklar-k-k05183"
+  },
+  {
+    "code": "05843",
+    "name": "Şömine, Şömine Aksesuarları",
+    "parentId": "ev-yasam",
+    "path": "/somine-aksesuarlari-k-k05843"
+  },
+  {
+    "code": "05222",
+    "name": "Fotoğraf Albümü",
+    "parentId": "ev-yasam",
+    "path": "/fotograf-albumu-k-k05222"
+  },
+  {
+    "code": "05223",
+    "name": "Fotoğraf Çerçevesi",
+    "parentId": "ev-yasam",
+    "path": "/fotograf-cercevesi-k-k05223"
+  },
+  {
+    "code": "05913",
+    "name": "Hediyelik Ürün",
+    "parentId": "ev-yasam",
+    "path": "/konsept-hediyelik-k-K05913"
+  },
+  {
+    "code": "05924",
+    "name": "Koleksiyoner ürünleri",
+    "parentId": "ev-yasam",
+    "path": "/koleksiyon-k-k05924"
+  },
+  {
+    "code": "05181",
+    "name": "Magnet",
+    "parentId": "ev-yasam",
+    "path": "/magnet-k-k05181"
+  },
+  {
+    "code": "05876",
+    "name": "Kumbara",
+    "parentId": "ev-yasam",
+    "path": "/kumbara-k-K05876"
+  },
+  {
+    "code": "06140",
+    "name": "Poster, Afiş",
+    "parentId": "ev-yasam",
+    "path": "/poster-afis-k-k06140"
+  },
+  {
+    "code": "05872",
+    "name": "Duvar Panelleri",
+    "parentId": "ev-yasam",
+    "path": "/duvar-panelleri-k-K05872"
+  },
+  {
+    "code": "05194",
+    "name": "Duvar Saati",
+    "parentId": "ev-yasam",
+    "path": "/duvar-saati-k-k05194"
+  },
+  {
+    "code": "05855",
+    "name": "Duvar Süsleri",
+    "parentId": "ev-yasam",
+    "path": "/duvar-susleri-k-K05855"
+  },
+  {
+    "code": "05193",
+    "name": "Duvar Halısı, Örtüsü",
+    "parentId": "ev-yasam",
+    "path": "/duvar-halisi-ortusu-k-k05193"
+  },
+  {
+    "code": "05926",
+    "name": "Yılbaşı Ağacı",
+    "parentId": "ev-yasam",
+    "path": "/yilbasi-agaci-k-k05926"
+  },
+  {
+    "code": "05896",
+    "name": "Yılbaşı Süsleri",
+    "parentId": "ev-yasam",
+    "path": "/yilbasi-susleri-k-K05896"
+  },
+  {
+    "code": "05227",
+    "name": "Ev Tekstili",
+    "parentId": "ev-yasam",
+    "path": "/ev-tekstili-k-k05227"
+  },
+  {
+    "code": "05272",
+    "name": "Battaniye",
+    "parentId": "ev-yasam",
+    "path": "/battaniye-k-k05272"
+  },
+  {
+    "code": "05274",
+    "name": "Elektrikli Battaniye",
+    "parentId": "ev-yasam",
+    "path": "/elektrikli-battaniye-k-k05274"
+  },
+  {
+    "code": "05275",
+    "name": "Nevresim Takımı",
+    "parentId": "ev-yasam",
+    "path": "/nevresim-takimi-k-k05275"
+  },
+  {
+    "code": "05267",
+    "name": "Sandalye Kılıfı",
+    "parentId": "ev-yasam",
+    "path": "/sandalye-kilifi-k-k05267"
+  },
+  {
+    "code": "05268",
+    "name": "Sandalye Minderi",
+    "parentId": "ev-yasam",
+    "path": "/sandalye-minderi-k-k05268"
+  },
+  {
+    "code": "05922",
+    "name": "Nevresim Seti",
+    "parentId": "ev-yasam",
+    "path": "/nevresim-seti-k-k05922"
+  },
+  {
+    "code": "05276",
+    "name": "Pike takımı",
+    "parentId": "ev-yasam",
+    "path": "/pike-pike-takimi-k-k05276"
+  },
+  {
+    "code": "05936",
+    "name": "Pike Seti",
+    "parentId": "ev-yasam",
+    "path": "/pike-seti-k-K05936"
+  },
+  {
+    "code": "05278",
+    "name": "Yastık",
+    "parentId": "ev-yasam",
+    "path": "/yastik-k-k05278"
+  },
+  {
+    "code": "05946",
+    "name": "Yorgan",
+    "parentId": "ev-yasam",
+    "path": "/yorgan-k-K05946"
+  },
+  {
+    "code": "05277",
+    "name": "Uyku Seti",
+    "parentId": "ev-yasam",
+    "path": "/uyku-seti-k-k05277"
+  },
+  {
+    "code": "05287",
+    "name": "Yatak Örtüsü",
+    "parentId": "ev-yasam",
+    "path": "/yatak-ortusu-k-k05287"
+  },
+  {
+    "code": "05273",
+    "name": "Çarşaf",
+    "parentId": "ev-yasam",
+    "path": "/carsaf-k-k05273"
+  },
+  {
+    "code": "05891",
+    "name": "Baza Eteği",
+    "parentId": "ev-yasam",
+    "path": "/baza-etegi-k-K05891"
+  },
+  {
+    "code": "05271",
+    "name": "Alez",
+    "parentId": "ev-yasam",
+    "path": "/alez-k-k05271"
+  },
+  {
+    "code": "05373",
+    "name": "Yatak",
+    "parentId": "ev-yasam",
+    "path": "/yatak-k-k05373"
+  },
+  {
+    "code": "05255",
+    "name": "Perde ve Güneşlik",
+    "parentId": "ev-yasam",
+    "path": "/perde-k-k05255"
+  },
+  {
+    "code": "05246",
+    "name": "Kumaş",
+    "parentId": "ev-yasam",
+    "path": "/kumas-k-k05246"
+  },
+  {
+    "code": "05266",
+    "name": "Koltuk Örtüsü, Şalı",
+    "parentId": "ev-yasam",
+    "path": "/koltuk-ortusu-sali-k-k05266"
+  },
+  {
+    "code": "05286",
+    "name": "Yastık Kılıfı",
+    "parentId": "ev-yasam",
+    "path": "/yastik-kilifi-k-k05286"
+  },
+  {
+    "code": "05265",
+    "name": "Dekoratif Yastık, Kırlent, Kılıf",
+    "parentId": "ev-yasam",
+    "path": "/dekoratif-yastik-kirlent-kilif-k-k05265"
+  },
+  {
+    "code": "05269",
+    "name": "Yer Minderi",
+    "parentId": "ev-yasam",
+    "path": "/yer-minderi-k-k05269"
+  },
+  {
+    "code": "05865",
+    "name": "Uyku Pedi",
+    "parentId": "ev-yasam",
+    "path": "/uyku-pedi-k-K05865"
+  },
+  {
+    "code": "05247",
+    "name": "Mutfak Tekstili",
+    "parentId": "ev-yasam",
+    "path": "/mutfak-tekstili-k-k05247"
+  },
+  {
+    "code": "05237",
+    "name": "Tekstil Çeyiz Seti",
+    "parentId": "ev-yasam",
+    "path": "/ceyiz-seti-k-k05237"
+  },
+  {
+    "code": "05238",
+    "name": "Halı, Kilim",
+    "parentId": "ev-yasam",
+    "path": "/halilar-k-k05238"
+  },
+  {
+    "code": "05512",
+    "name": "Banyo",
+    "parentId": "ev-yasam",
+    "path": "/banyo-k-k05512"
+  },
+  {
+    "code": "05155",
+    "name": "Banyo Aksesuarları",
+    "parentId": "ev-yasam",
+    "path": "/banyo-aksesuarlari-k-k05155"
+  },
+  {
+    "code": "05313",
+    "name": "Banyo Dolabı",
+    "parentId": "ev-yasam",
+    "path": "/banyo-dolabi-k-k05313"
+  },
+  {
+    "code": "05228",
+    "name": "Banyo Tekstili",
+    "parentId": "ev-yasam",
+    "path": "/banyo-tekstili-k-k05228"
+  },
+  {
+    "code": "05525",
+    "name": "Batarya, Musluk",
+    "parentId": "ev-yasam",
+    "path": "/batarya-musluk-k-k05525"
+  },
+  {
+    "code": "05537",
+    "name": "Vitrifiye",
+    "parentId": "ev-yasam",
+    "path": "/vitrifiye-k-k05537"
+  },
+  {
+    "code": "05532",
+    "name": "Duş",
+    "parentId": "ev-yasam",
+    "path": "/dus-k-k05532"
+  },
+  {
+    "code": "05513",
+    "name": "Banyo Tesisatı",
+    "parentId": "ev-yasam",
+    "path": "/banyo-tesisati-k-k05513"
+  },
+  {
+    "code": "05001",
+    "name": "Bahçe",
+    "parentId": "ev-yasam",
+    "path": "/bahce-k-k05001"
+  },
+  {
+    "code": "05003",
+    "name": "Bahçe Dekorasyonu",
+    "parentId": "ev-yasam",
+    "path": "/bahce-dekorasyonu-k-k05003"
+  },
+  {
+    "code": "05297",
+    "name": "Bahçe Mobilyası",
+    "parentId": "ev-yasam",
+    "path": "/bahce-mobilyasi-k-k05297"
+  },
+  {
+    "code": "05060",
+    "name": "Çiçek, Bitki",
+    "parentId": "ev-yasam",
+    "path": "/cicek-bitki-k-k05060"
+  },
+  {
+    "code": "05114",
+    "name": "Mangal, Barbekü",
+    "parentId": "ev-yasam",
+    "path": "/mangal-barbeku-k-k05114"
+  },
+  {
+    "code": "05035",
+    "name": "Bahçe Makineleri",
+    "parentId": "ev-yasam",
+    "path": "/bahce-makineleri-k-k05035"
+  },
+  {
+    "code": "05020",
+    "name": "Bahçe El Aletleri",
+    "parentId": "ev-yasam",
+    "path": "/bahce-el-aletleri-k-k05020"
+  },
+  {
+    "code": "05122",
+    "name": "Sulama",
+    "parentId": "ev-yasam",
+    "path": "/sulama-k-k05122"
+  },
+  {
+    "code": "05899",
+    "name": "Kümes Hayvancılığı",
+    "parentId": "ev-yasam",
+    "path": "/kumes-hayvanciligi-k-K05899"
+  },
+  {
+    "code": "05075",
+    "name": "Havuz & Havuz Ekipmanları",
+    "parentId": "ev-yasam",
+    "path": "/havuz-havuz-ekipmanlari-k-k05075"
+  },
+  {
+    "code": "05900",
+    "name": "Büyükbaş ve Küçükbaş Ekipmanları",
+    "parentId": "ev-yasam",
+    "path": "/buyukbas-ve-kucukbas-ekipmanlari-k-K05900"
+  },
+  {
+    "code": "05002",
+    "name": "Arıcılık Malzemeleri",
+    "parentId": "ev-yasam",
+    "path": "/aricilik-malzemeleri-k-k05002"
+  },
+  {
+    "code": "05110",
+    "name": "Hayvancılık Makineleri",
+    "parentId": "ev-yasam",
+    "path": "/hayvancilik-makineleri-k-k05110"
+  },
+  {
+    "code": "05909",
+    "name": "Sauna & Sauna Ekipmanları",
+    "parentId": "ev-yasam",
+    "path": "/sauna-sauna-ekipmanlari-k-K05909"
+  },
+  {
+    "code": "05113",
+    "name": "Katı Yakıt Sobası",
+    "parentId": "ev-yasam",
+    "path": "/kati-yakit-sobasi-k-k05113"
+  },
+  {
+    "code": "07123",
+    "name": "Kozmetik",
+    "parentId": "kozmetik",
+    "path": "/kozmetik-k-k07123"
+  },
+  {
+    "code": "07303",
+    "name": "Parfüm Şişesi, Seyahat Tipi Şişe",
+    "parentId": "kozmetik",
+    "path": "/parfum-sisesi-seyahat-tipi-sise-k-K07303"
+  },
+  {
+    "code": "07215",
+    "name": "Parfüm Setleri",
+    "parentId": "kozmetik",
+    "path": "/parfum-setleri-k-k07215"
+  },
+  {
+    "code": "07213",
+    "name": "Deodorant",
+    "parentId": "kozmetik",
+    "path": "/deodorant-k-k07213"
+  },
+  {
+    "code": "07216",
+    "name": "Vücut Spreyi & Parfümü",
+    "parentId": "kozmetik",
+    "path": "/vucut-spreyi-k-k07216"
+  },
+  {
+    "code": "07214",
+    "name": "Parfüm",
+    "parentId": "kozmetik",
+    "path": "/parfum-k-k07214"
+  },
+  {
+    "code": "07085",
+    "name": "Kolonya",
+    "parentId": "kozmetik",
+    "path": "/kolonya-k-k07085"
+  },
+  {
+    "code": "07002",
+    "name": "Ağız, Diş Bakım",
+    "parentId": "kozmetik",
+    "path": "/agiz-dis-bakim-k-k07002"
+  },
+  {
+    "code": "07009",
+    "name": "Diş İpi",
+    "parentId": "kozmetik",
+    "path": "/dis-ipi-k-k07009"
+  },
+  {
+    "code": "07011",
+    "name": "Diş Macunu Sıkma Makinesi",
+    "parentId": "kozmetik",
+    "path": "/dis-macunu-sikma-makinesi-k-k07011"
+  },
+  {
+    "code": "07008",
+    "name": "Diş Fırçası Kabı",
+    "parentId": "kozmetik",
+    "path": "/dis-fircasi-kabi-k-k07008"
+  },
+  {
+    "code": "07013",
+    "name": "Elektrikli Diş Fırçası, Yedek Başlığı",
+    "parentId": "kozmetik",
+    "path": "/elektrikli-dis-fircasi-yedek-basligi-k-k07013"
+  },
+  {
+    "code": "07005",
+    "name": "Arayüz Fırçası",
+    "parentId": "kozmetik",
+    "path": "/arayuz-fircasi-k-k07005"
+  },
+  {
+    "code": "07012",
+    "name": "Diş Parlatıcı, Beyazlatıcı",
+    "parentId": "kozmetik",
+    "path": "/dis-parlatici-beyazlatici-k-k07012"
+  },
+  {
+    "code": "07007",
+    "name": "Diş Fırçası",
+    "parentId": "kozmetik",
+    "path": "/dis-fircasi-k-k07007"
+  },
+  {
+    "code": "07010",
+    "name": "Diş Macunu",
+    "parentId": "kozmetik",
+    "path": "/dis-macunu-k-k07010"
+  },
+  {
+    "code": "07003",
+    "name": "Ağız Duşu",
+    "parentId": "kozmetik",
+    "path": "/agiz-dusu-k-k07003"
+  },
+  {
+    "code": "07004",
+    "name": "Ağız Gargarası, Spreyi",
+    "parentId": "kozmetik",
+    "path": "/agiz-gargarasi-spreyi-k-k07004"
+  },
+  {
+    "code": "07298",
+    "name": "Diş Protez Yapıştırıcı",
+    "parentId": "kozmetik",
+    "path": "/dis-protez-yapistirici-k-k07298"
+  },
+  {
+    "code": "07006",
+    "name": "Dil Temizleyiciler",
+    "parentId": "kozmetik",
+    "path": "/dil-temizleyiciler-k-k07006"
+  },
+  {
+    "code": "07079",
+    "name": "Kadın Ped, Hijyen Ürünleri",
+    "parentId": "kozmetik",
+    "path": "/kadin-ped-hijyen-urunleri-k-k07079"
+  },
+  {
+    "code": "07080",
+    "name": "Genital Bölge Bakımı",
+    "parentId": "kozmetik",
+    "path": "/genital-bolge-bakimi-k-k07080"
+  },
+  {
+    "code": "07081",
+    "name": "Kadın Pedleri",
+    "parentId": "kozmetik",
+    "path": "/kadin-pedleri-k-k07081"
+  },
+  {
+    "code": "07313",
+    "name": "Hijyen Ürünleri",
+    "parentId": "kozmetik",
+    "path": "/hijyen-urunleri-k-K07313"
+  },
+  {
+    "code": "07274",
+    "name": "Yatak Koruyucu Örtü",
+    "parentId": "kozmetik",
+    "path": "/yatak-koruyucu-ortu-k-k07274"
+  },
+  {
+    "code": "07233",
+    "name": "Steril Eldiven",
+    "parentId": "kozmetik",
+    "path": "/steril-eldiven-k-k07233"
+  },
+  {
+    "code": "07229",
+    "name": "Cerrahi Maske",
+    "parentId": "kozmetik",
+    "path": "/cerrahi-maske-k-k07229"
+  },
+  {
+    "code": "07228",
+    "name": "Cerrahi Bone",
+    "parentId": "kozmetik",
+    "path": "/cerrahi-bone-k-k07228"
+  },
+  {
+    "code": "07231",
+    "name": "Galoş, Galoşmatik",
+    "parentId": "kozmetik",
+    "path": "/galos-galosmatik-k-k07231"
+  },
+  {
+    "code": "07086",
+    "name": "Kulak Temizleme",
+    "parentId": "kozmetik",
+    "path": "/kulak-temizleme-k-k07086"
+  },
+  {
+    "code": "07034",
+    "name": "Dezenfektan, Antiseptik",
+    "parentId": "kozmetik",
+    "path": "/dezenfektan-antiseptik-k-k07034"
+  },
+  {
+    "code": "07124",
+    "name": "Cilt Bakımı",
+    "parentId": "kozmetik",
+    "path": "/cilt-bakimi-k-k07124"
+  },
+  {
+    "code": "07135",
+    "name": "Kaş, Kirpik Bakımı",
+    "parentId": "kozmetik",
+    "path": "/kas-kirpik-bakimi-k-k07135"
+  },
+  {
+    "code": "07125",
+    "name": "Dudak Bakımı",
+    "parentId": "kozmetik",
+    "path": "/dudak-bakimi-k-k07125"
+  },
+  {
+    "code": "07130",
+    "name": "Erkek Bakım",
+    "parentId": "kozmetik",
+    "path": "/erkek-bakim-k-k07130"
+  },
+  {
+    "code": "07147",
+    "name": "Yüz Bakımı",
+    "parentId": "kozmetik",
+    "path": "/yuz-bakimi-k-k07147"
+  },
+  {
+    "code": "07133",
+    "name": "Göz Bakımı",
+    "parentId": "kozmetik",
+    "path": "/goz-bakimi-k-k07133"
+  },
+  {
+    "code": "07157",
+    "name": "Güneş Bakım Ürünleri",
+    "parentId": "kozmetik",
+    "path": "/gunes-bakim-urunleri-k-k07157"
+  },
+  {
+    "code": "07159",
+    "name": "Güneş Koruyucuları",
+    "parentId": "kozmetik",
+    "path": "/gunes-koruyuculari-k-k07159"
+  },
+  {
+    "code": "07160",
+    "name": "Güneş Sonrası Bakım",
+    "parentId": "kozmetik",
+    "path": "/gunes-sonrasi-bakim-k-k07160"
+  },
+  {
+    "code": "07161",
+    "name": "Güneş Yağı, Bronzlaştırıcı",
+    "parentId": "kozmetik",
+    "path": "/gunes-yagi-bronzlastirici-k-k07161"
+  },
+  {
+    "code": "07101",
+    "name": "Saç Bakım",
+    "parentId": "kozmetik",
+    "path": "/sac-bakim-k-k07101"
+  },
+  {
+    "code": "07310",
+    "name": "Sakal Boyası",
+    "parentId": "kozmetik",
+    "path": "/sakal-boyasi-k-K07310"
+  },
+  {
+    "code": "07106",
+    "name": "Saç Boyama Kabı, Fırçası",
+    "parentId": "kozmetik",
+    "path": "/sac-boyama-kabi-fircasi-k-k07106"
+  },
+  {
+    "code": "07108",
+    "name": "Saç Dökülmesine Karşı Ürünler",
+    "parentId": "kozmetik",
+    "path": "/sac-dokulmesine-karsi-urunler-k-k07108"
+  },
+  {
+    "code": "07105",
+    "name": "Saç Bakım Yağı",
+    "parentId": "kozmetik",
+    "path": "/sac-bakim-yagi-k-k07105"
+  },
+  {
+    "code": "07103",
+    "name": "Peruk, Çıtçıt, Postiş",
+    "parentId": "kozmetik",
+    "path": "/peruk-citcit-postis-k-k07103"
+  },
+  {
+    "code": "07112",
+    "name": "Saç Serumu",
+    "parentId": "kozmetik",
+    "path": "/sac-serumu-k-k07112"
+  },
+  {
+    "code": "07107",
+    "name": "Saç Boyası",
+    "parentId": "kozmetik",
+    "path": "/sac-boyasi-k-k07107"
+  },
+  {
+    "code": "07122",
+    "name": "Tarak, Fırça",
+    "parentId": "kozmetik",
+    "path": "/tarak-firca-k-k07122"
+  },
+  {
+    "code": "07111",
+    "name": "Saç Maskesi",
+    "parentId": "kozmetik",
+    "path": "/sac-maskesi-k-k07111"
+  },
+  {
+    "code": "07102",
+    "name": "Bigudi",
+    "parentId": "kozmetik",
+    "path": "/bigudi-k-k07102"
+  },
+  {
+    "code": "07121",
+    "name": "Şampuan",
+    "parentId": "kozmetik",
+    "path": "/sampuan-k-k07121"
+  },
+  {
+    "code": "07109",
+    "name": "Saç Kremi",
+    "parentId": "kozmetik",
+    "path": "/sac-kremi-k-k07109"
+  },
+  {
+    "code": "07104",
+    "name": "Saç Bakım Setleri",
+    "parentId": "kozmetik",
+    "path": "/sac-bakim-setleri-k-k07104"
+  },
+  {
+    "code": "07075",
+    "name": "Kuaför Ürünleri",
+    "parentId": "kozmetik",
+    "path": "/kuafor-urunleri-k-k07075"
+  },
+  {
+    "code": "07113",
+    "name": "Saç Şekillendiriciler",
+    "parentId": "kozmetik",
+    "path": "/sac-sekillendiriciler-k-k07113"
+  },
+  {
+    "code": "07252",
+    "name": "Sağlık Ürünleri",
+    "parentId": "kozmetik",
+    "path": "/saglik-urunleri-k-k07252"
+  },
+  {
+    "code": "07089",
+    "name": "Kulak Temizleme Mumu",
+    "parentId": "kozmetik",
+    "path": "/kulak-temizleme-mumu-k-k07089"
+  },
+  {
+    "code": "07293",
+    "name": "Tansiyon Aleti",
+    "parentId": "kozmetik",
+    "path": "/tansiyon-aleti-k-k07293"
+  },
+  {
+    "code": "07253",
+    "name": "Ateş Ölçer",
+    "parentId": "kozmetik",
+    "path": "/ates-olcer-k-k07253"
+  },
+  {
+    "code": "07217",
+    "name": "Medikal Ürünler",
+    "parentId": "kozmetik",
+    "path": "/medikal-urunler-k-k07217"
+  },
+  {
+    "code": "07275",
+    "name": "Yetişkin Bezi",
+    "parentId": "kozmetik",
+    "path": "/yetiskin-bezi-k-k07275"
+  },
+  {
+    "code": "07264",
+    "name": "Hasta Bakım Ürünleri",
+    "parentId": "kozmetik",
+    "path": "/hasta-bakim-urunleri-k-k07264"
+  },
+  {
+    "code": "07292",
+    "name": "Şeker, Kolestrol Ölçüm Cihazı",
+    "parentId": "kozmetik",
+    "path": "/seker-kolestrol-olcum-cihazi-k-k07292"
+  },
+  {
+    "code": "07301",
+    "name": "Oksimetre",
+    "parentId": "kozmetik",
+    "path": "/oksimetre-k-k07301"
+  },
+  {
+    "code": "07255",
+    "name": "Cerrahi Müdahale",
+    "parentId": "kozmetik",
+    "path": "/cerrahi-mudahale-k-k07255"
+  },
+  {
+    "code": "07296",
+    "name": "Zayıflama Kemeri",
+    "parentId": "kozmetik",
+    "path": "/zayiflama-kemeri-k-k07296"
+  },
+  {
+    "code": "07276",
+    "name": "Horlama Önleyiciler",
+    "parentId": "kozmetik",
+    "path": "/horlama-onleyiciler-k-k07276"
+  },
+  {
+    "code": "07295",
+    "name": "Varis Çorabı",
+    "parentId": "kozmetik",
+    "path": "/varis-corabi-k-k07295"
+  },
+  {
+    "code": "07294",
+    "name": "Tens Cihazı, Pedi",
+    "parentId": "kozmetik",
+    "path": "/tens-cihazi-pedi-k-k07294"
+  },
+  {
+    "code": "07260",
+    "name": "Fizik Tedavi",
+    "parentId": "kozmetik",
+    "path": "/fizik-tedavi-k-k07260"
+  },
+  {
+    "code": "07287",
+    "name": "Sıcak,Soğuk Kompres",
+    "parentId": "kozmetik",
+    "path": "/sicaksoguk-yardim-k-k07287"
+  },
+  {
+    "code": "07281",
+    "name": "İlk Yardım Ürünleri",
+    "parentId": "kozmetik",
+    "path": "/ilk-yardim-urunleri-k-k07281"
+  },
+  {
+    "code": "07136",
+    "name": "Vücut Bakımı",
+    "parentId": "kozmetik",
+    "path": "/vucut-bakimi-k-k07136"
+  },
+  {
+    "code": "07142",
+    "name": "Vücut Pudrası",
+    "parentId": "kozmetik",
+    "path": "/vucut-pudrasi-k-k07142"
+  },
+  {
+    "code": "07141",
+    "name": "Vücut Peelingi, Scrub",
+    "parentId": "kozmetik",
+    "path": "/vucut-peelingi-scrub-k-k07141"
+  },
+  {
+    "code": "07143",
+    "name": "Vücut Şekillendiriciler",
+    "parentId": "kozmetik",
+    "path": "/vucut-sekillendiriciler-k-k07143"
+  },
+  {
+    "code": "07138",
+    "name": "Göğüs Bakımı",
+    "parentId": "kozmetik",
+    "path": "/gogus-bakimi-k-k07138"
+  },
+  {
+    "code": "07137",
+    "name": "Vücut Nemlendiriciler",
+    "parentId": "kozmetik",
+    "path": "/vucut-nemlendiriciler-k-k07137"
+  },
+  {
+    "code": "07098",
+    "name": "Masaj",
+    "parentId": "kozmetik",
+    "path": "/masaj-k-k07098"
+  },
+  {
+    "code": "07064",
+    "name": "Erkek Tıraş Ürünleri",
+    "parentId": "kozmetik",
+    "path": "/erkek-tiras-urunleri-k-k07064"
+  },
+  {
+    "code": "07069",
+    "name": "Tıraş Jeli, Köpüğü, Sabunu, Kremi",
+    "parentId": "kozmetik",
+    "path": "/tiras-jeli-kopugu-sabunu-kremi-k-k07069"
+  },
+  {
+    "code": "07067",
+    "name": "Tıraş Çantası",
+    "parentId": "kozmetik",
+    "path": "/tiras-cantasi-k-k07067"
+  },
+  {
+    "code": "07065",
+    "name": "Kulak, Burun Makası",
+    "parentId": "kozmetik",
+    "path": "/kulak-burun-makasi-k-k07065"
+  },
+  {
+    "code": "07068",
+    "name": "Tıraş Fırçası, Tası",
+    "parentId": "kozmetik",
+    "path": "/tiras-fircasi-tasi-k-k07068"
+  },
+  {
+    "code": "07066",
+    "name": "Tıraş Bıçağı,Yedeği",
+    "parentId": "kozmetik",
+    "path": "/tiras-bicagiyedegi-k-k07066"
+  },
+  {
+    "code": "07074",
+    "name": "Ustura",
+    "parentId": "kozmetik",
+    "path": "/ustura-k-k07074"
+  },
+  {
+    "code": "07072",
+    "name": "Tıraş Sonrası Ürünler",
+    "parentId": "kozmetik",
+    "path": "/tiras-sonrasi-urunler-k-k07072"
+  },
+  {
+    "code": "07015",
+    "name": "Aile Planlaması Ürünleri",
+    "parentId": "kozmetik",
+    "path": "/cinsel-saglik-urunleri-k-k07015"
+  },
+  {
+    "code": "07017",
+    "name": "Kayganlaştırıcı Jel",
+    "parentId": "kozmetik",
+    "path": "/kayganlastirici-jel-k-k07017"
+  },
+  {
+    "code": "07016",
+    "name": "Gebelik, Ovulasyon Testi",
+    "parentId": "kozmetik",
+    "path": "/gebelik-ovulasyon-testi-k-k07016"
+  },
+  {
+    "code": "07019",
+    "name": "Prezervatif",
+    "parentId": "kozmetik",
+    "path": "/prezervatif-k-k07019"
+  },
+  {
+    "code": "07126",
+    "name": "El,Ayak,Tırnak Bakımı",
+    "parentId": "kozmetik",
+    "path": "/elayaktirnak-bakimi-k-k07126"
+  },
+  {
+    "code": "07128",
+    "name": "El Kremi",
+    "parentId": "kozmetik",
+    "path": "/el-kremi-k-k07128"
+  },
+  {
+    "code": "07029",
+    "name": "Ayak Koku Giderici",
+    "parentId": "kozmetik",
+    "path": "/ayak-koku-giderici-k-k07029"
+  },
+  {
+    "code": "07030",
+    "name": "Ayak ve Topuk Törpüsü, Ponza",
+    "parentId": "kozmetik",
+    "path": "/ayak-ve-topuk-torpusu-ponza-k-k07030"
+  },
+  {
+    "code": "07127",
+    "name": "Ayak Kremi",
+    "parentId": "kozmetik",
+    "path": "/ayak-kremi-k-k07127"
+  },
+  {
+    "code": "07031",
+    "name": "Ayak Kokusu ve Terleme Karşıtı Bakım",
+    "parentId": "kozmetik",
+    "path": "/mantar-onleme-k-k07031"
+  },
+  {
+    "code": "07033",
+    "name": "Tabanlık, Koruyucu Ürünler",
+    "parentId": "kozmetik",
+    "path": "/tabanlik-koruyucu-urunler-k-k07033"
+  },
+  {
+    "code": "07032",
+    "name": "Nasır Önleme",
+    "parentId": "kozmetik",
+    "path": "/nasir-onleme-k-k07032"
+  },
+  {
+    "code": "07129",
+    "name": "Tırnak Bakım Ürünleri",
+    "parentId": "kozmetik",
+    "path": "/tirnak-bakim-urunleri-k-k07129"
+  },
+  {
+    "code": "07090",
+    "name": "Manikür, Pedikür",
+    "parentId": "kozmetik",
+    "path": "/manikur-pedikur-k-k07090"
+  },
+  {
+    "code": "07162",
+    "name": "Makyaj",
+    "parentId": "kozmetik",
+    "path": "/makyaj-k-k07162"
+  },
+  {
+    "code": "07188",
+    "name": "Makyaj Temizleyiciler",
+    "parentId": "kozmetik",
+    "path": "/makyaj-temizleyiciler-k-k07188"
+  },
+  {
+    "code": "07187",
+    "name": "Makyaj Setleri",
+    "parentId": "kozmetik",
+    "path": "/makyaj-setleri-k-k07187"
+  },
+  {
+    "code": "07178",
+    "name": "Makyaj Araçları",
+    "parentId": "kozmetik",
+    "path": "/makyaj-araclari-k-k07178"
+  },
+  {
+    "code": "07193",
+    "name": "Tırnak Makyajı",
+    "parentId": "kozmetik",
+    "path": "/tirnak-makyaji-k-k07193"
+  },
+  {
+    "code": "07304",
+    "name": "Kalıcı Makyaj İğnesi",
+    "parentId": "kozmetik",
+    "path": "/kalici-makyaj-k-K07304"
+  },
+  {
+    "code": "07077",
+    "name": "Kalıcı Makyaj Ekipmanları",
+    "parentId": "kozmetik",
+    "path": "/kalici-makyaj-ekipmanlari-k-k07077"
+  },
+  {
+    "code": "07167",
+    "name": "Göz Makyajı",
+    "parentId": "kozmetik",
+    "path": "/goz-makyaji-k-k07167"
+  },
+  {
+    "code": "07035",
+    "name": "Dövme",
+    "parentId": "kozmetik",
+    "path": "/dovme-k-k07035"
+  },
+  {
+    "code": "07163",
+    "name": "Dudak Makyajı",
+    "parentId": "kozmetik",
+    "path": "/dudak-makyaji-k-k07163"
+  },
+  {
+    "code": "07201",
+    "name": "Yüz Makyajı",
+    "parentId": "kozmetik",
+    "path": "/yuz-makyaji-k-k07201"
+  },
+  {
+    "code": "07050",
+    "name": "Epilasyon, Ağda",
+    "parentId": "kozmetik",
+    "path": "/epilasyon-agda-k-k07050"
+  },
+  {
+    "code": "07063",
+    "name": "Yüz Epilasyon Ürünleri",
+    "parentId": "kozmetik",
+    "path": "/yuz-epilasyon-urunleri-k-k07063"
+  },
+  {
+    "code": "07061",
+    "name": "Kadın Tıraş Ürünleri",
+    "parentId": "kozmetik",
+    "path": "/kadin-tiras-urunleri-k-k07061"
+  },
+  {
+    "code": "07051",
+    "name": "Ağda Malzemeleri",
+    "parentId": "kozmetik",
+    "path": "/agda-malzemeleri-k-k07051"
+  },
+  {
+    "code": "07058",
+    "name": "Cımbız",
+    "parentId": "kozmetik",
+    "path": "/cimbiz-k-k07058"
+  },
+  {
+    "code": "07062",
+    "name": "Tüy Dökücü, Sarartıcı",
+    "parentId": "kozmetik",
+    "path": "/tuy-dokucu-sarartici-k-k07062"
+  },
+  {
+    "code": "07043",
+    "name": "Duş, Banyo",
+    "parentId": "kozmetik",
+    "path": "/dus-banyo-k-k07043"
+  },
+  {
+    "code": "07048",
+    "name": "Duş Jeli",
+    "parentId": "kozmetik",
+    "path": "/dus-jeli-k-k07048"
+  },
+  {
+    "code": "07044",
+    "name": "Banyo Fırçaları",
+    "parentId": "kozmetik",
+    "path": "/banyo-fircalari-k-k07044"
+  },
+  {
+    "code": "07047",
+    "name": "Banyo Lifi, Süngeri",
+    "parentId": "kozmetik",
+    "path": "/banyo-lifi-sungeri-k-k07047"
+  },
+  {
+    "code": "07045",
+    "name": "Banyo Kesesi",
+    "parentId": "kozmetik",
+    "path": "/banyo-kesesi-k-k07045"
+  },
+  {
+    "code": "07046",
+    "name": "Banyo Köpüğü, Yağı, Tuzu",
+    "parentId": "kozmetik",
+    "path": "/banyo-kopugu-yagi-tuzu-k-k07046"
+  },
+  {
+    "code": "07049",
+    "name": "Sabun",
+    "parentId": "kozmetik",
+    "path": "/sabun-k-k07049"
+  },
+  {
+    "code": "07312",
+    "name": "Gıda Takviyeleri & Vitaminler",
+    "parentId": "kozmetik",
+    "path": "/gida-takviyeleri-vitaminler-k-K07312"
+  },
+  {
+    "code": "10186",
+    "name": "Vitamin, Mineral",
+    "parentId": "kozmetik",
+    "path": "/vitamin-mineral-k-K10186"
+  },
+  {
+    "code": "10386",
+    "name": "Kolajen",
+    "parentId": "kozmetik",
+    "path": "/kolajen-k-K10386"
+  },
+  {
+    "code": "06142",
+    "name": "Kırtasiye, Ofis",
+    "parentId": "kitap",
+    "path": "/ofis-kirtasiye-k-k06142"
+  },
+  {
+    "code": "02161",
+    "name": "Beslenme Çantası",
+    "parentId": "kitap",
+    "path": "/erkek-cocuk-beslenme-cantasi-k-K02161"
+  },
+  {
+    "code": "06380",
+    "name": "Kalemler",
+    "parentId": "kitap",
+    "path": "/kalem-k-K06380"
+  },
+  {
+    "code": "06190",
+    "name": "Takvim",
+    "parentId": "kitap",
+    "path": "/takvim-k-k06190"
+  },
+  {
+    "code": "06247",
+    "name": "Suluk, Matara",
+    "parentId": "kitap",
+    "path": "/suluk-matara-k-k06247"
+  },
+  {
+    "code": "06250",
+    "name": "Küllük",
+    "parentId": "kitap",
+    "path": "/kulluk-k-k06250"
+  },
+  {
+    "code": "06231",
+    "name": "Ofis Elektroniği",
+    "parentId": "kitap",
+    "path": "/ofis-elektronigi-k-k06231"
+  },
+  {
+    "code": "06207",
+    "name": "Sanat, Hobi ve Resim Malzemeleri",
+    "parentId": "kitap",
+    "path": "/sanat-hobi-ve-resim-malzemeleri-k-k06207"
+  },
+  {
+    "code": "06145",
+    "name": "Kağıt Ürünler",
+    "parentId": "kitap",
+    "path": "/kagit-urunler-k-k06145"
+  },
+  {
+    "code": "06191",
+    "name": "Okul Çantası",
+    "parentId": "kitap",
+    "path": "/okul-cantasi-k-k06191"
+  },
+  {
+    "code": "06192",
+    "name": "Sınıf ve Laboratuvar Malzemeleri",
+    "parentId": "kitap",
+    "path": "/sinif-ve-laboratuvar-malzemeleri-k-k06192"
+  },
+  {
+    "code": "06206",
+    "name": "Yaka Kartı ve Aksesuarları",
+    "parentId": "kitap",
+    "path": "/yaka-karti-ve-aksesuarlari-k-k06206"
+  },
+  {
+    "code": "06156",
+    "name": "Dosyalama, Arşivleme",
+    "parentId": "kitap",
+    "path": "/dosyalama-arsivleme-k-k06156"
+  },
+  {
+    "code": "06248",
+    "name": "Kalem Kutusu",
+    "parentId": "kitap",
+    "path": "/kalem-kutusu-k-k06248"
+  },
+  {
+    "code": "06251",
+    "name": "Kitap Kılıfları",
+    "parentId": "kitap",
+    "path": "/kitap-kiliflari-k-k06251"
+  },
+  {
+    "code": "06170",
+    "name": "Masaüstü Gereçleri",
+    "parentId": "kitap",
+    "path": "/masaustu-gerecleri-k-k06170"
+  },
+  {
+    "code": "06143",
+    "name": "Defter, Ajanda",
+    "parentId": "kitap",
+    "path": "/defter-ajanda-k-k06143"
+  },
+  {
+    "code": "06249",
+    "name": "Ofis Çöp Kovası",
+    "parentId": "kitap",
+    "path": "/ofis-cop-kovasi-k-k06249"
+  },
+  {
+    "code": "06001",
+    "name": "Film, Müzik",
+    "parentId": "kitap",
+    "path": "/film-muzik-k-k06001"
+  },
+  {
+    "code": "06051",
+    "name": "Film",
+    "parentId": "kitap",
+    "path": "/film-k-k06051"
+  },
+  {
+    "code": "06054",
+    "name": "Müzik",
+    "parentId": "kitap",
+    "path": "/muzik-muzik-aletleri-k-k06054"
+  },
+  {
+    "code": "06252",
+    "name": "Oyuncak",
+    "parentId": "kitap",
+    "path": "/oyuncak-k-k06252"
+  },
+  {
+    "code": "06403",
+    "name": "Akıllı Robot",
+    "parentId": "kitap",
+    "path": "/akilli-robot-k-K06403"
+  },
+  {
+    "code": "06410",
+    "name": "Makyaj Oyun Setleri",
+    "parentId": "kitap",
+    "path": "/makyaj-oyun-setleri-k-k06410"
+  },
+  {
+    "code": "01202",
+    "name": "Akülü ve Pedallı Araç",
+    "parentId": "kitap",
+    "path": "/akulu-ve-pedalli-arac-k-K01202"
+  },
+  {
+    "code": "06266",
+    "name": "Stres Oyuncakları",
+    "parentId": "kitap",
+    "path": "/stres-oyuncaklari-k-k06266"
+  },
+  {
+    "code": "06377",
+    "name": "Çocuk Bisikleti ve Scooter",
+    "parentId": "kitap",
+    "path": "/cocuk-bisikleti-ve-scooter-k-k06377"
+  },
+  {
+    "code": "06264",
+    "name": "Mıknatıs, Manyetik Toplar",
+    "parentId": "kitap",
+    "path": "/miknatis-manyetik-toplar-k-k06264"
+  },
+  {
+    "code": "06268",
+    "name": "Çocuk Oyuncakları",
+    "parentId": "kitap",
+    "path": "/cocuk-oyuncaklari-k-k06268"
+  },
+  {
+    "code": "06286",
+    "name": "Eğitici Oyuncaklar",
+    "parentId": "kitap",
+    "path": "/egitici-oyuncaklar-k-k06286"
+  },
+  {
+    "code": "06285",
+    "name": "Pelüş Oyuncaklar",
+    "parentId": "kitap",
+    "path": "/pelus-oyuncaklar-k-k06285"
+  },
+  {
+    "code": "06287",
+    "name": "Robot Oyuncaklar",
+    "parentId": "kitap",
+    "path": "/robot-oyuncaklar-k-k06287"
+  },
+  {
+    "code": "06278",
+    "name": "Oyuncak Bebekler",
+    "parentId": "kitap",
+    "path": "/oyuncak-bebekler-k-k06278"
+  },
+  {
+    "code": "06267",
+    "name": "Lego, Yapı Oyuncakları",
+    "parentId": "kitap",
+    "path": "/lego-yapi-oyuncaklari-k-k06267"
+  },
+  {
+    "code": "06263",
+    "name": "Zeka Oyunları",
+    "parentId": "kitap",
+    "path": "/zeka-oyunlari-k-k06263"
+  },
+  {
+    "code": "06262",
+    "name": "Puzzle",
+    "parentId": "kitap",
+    "path": "/puzzle-k-k06262"
+  },
+  {
+    "code": "06298",
+    "name": "Beceri Oyuncakları",
+    "parentId": "kitap",
+    "path": "/beceri-oyuncaklari-k-k06298"
+  },
+  {
+    "code": "06282",
+    "name": "Figür Oyuncak",
+    "parentId": "kitap",
+    "path": "/figur-oyuncak-k-k06282"
+  },
+  {
+    "code": "06254",
+    "name": "Masa Oyunları",
+    "parentId": "kitap",
+    "path": "/masa-oyunlari-k-k06254"
+  },
+  {
+    "code": "06301",
+    "name": "Bahçe ve Plaj Oyuncakları",
+    "parentId": "kitap",
+    "path": "/bahce-ve-plaj-oyuncaklari-k-k06301"
+  },
+  {
+    "code": "06288",
+    "name": "Oyuncak Araçlar",
+    "parentId": "kitap",
+    "path": "/oyuncak-araclar-k-k06288"
+  },
+  {
+    "code": "06317",
+    "name": "Hobi",
+    "parentId": "kitap",
+    "path": "/hobi-k-k06317"
+  },
+  {
+    "code": "06398",
+    "name": "Tütün Aksesuarları",
+    "parentId": "kitap",
+    "path": "/tutun-aksesuarlari-k-K06398"
+  },
+  {
+    "code": "06374",
+    "name": "Nargile, Nargile Aksesuarları",
+    "parentId": "kitap",
+    "path": "/nargile-nargile-aksesuarlari-k-k06374"
+  },
+  {
+    "code": "06348",
+    "name": "Figür Model",
+    "parentId": "kitap",
+    "path": "/figur-model-k-k06348"
+  },
+  {
+    "code": "06328",
+    "name": "Maket, Maket Aksesuarı",
+    "parentId": "kitap",
+    "path": "/maket-maket-aksesuari-k-k06328"
+  },
+  {
+    "code": "06344",
+    "name": "Drone, Drone Aksesuar",
+    "parentId": "kitap",
+    "path": "/drone-drone-aksesuar-k-k06344"
+  },
+  {
+    "code": "06337",
+    "name": "Uzaktan Kumandalı Araçlar",
+    "parentId": "kitap",
+    "path": "/uzaktan-kumandali-araclar-k-k06337"
+  },
+  {
+    "code": "06349",
+    "name": "3D Kalem",
+    "parentId": "kitap",
+    "path": "/3d-kalem-k-k06349"
+  },
+  {
+    "code": "06350",
+    "name": "Parti malzemeleri, Aksesuarları",
+    "parentId": "kitap",
+    "path": "/parti-malzemeleri-aksesuarlari-k-k06350"
+  },
+  {
+    "code": "06356",
+    "name": "El İşi Malzemeleri",
+    "parentId": "kitap",
+    "path": "/el-isi-malzemeleri-k-k06356"
+  },
+  {
+    "code": "06318",
+    "name": "Model Araçlar",
+    "parentId": "kitap",
+    "path": "/model-araclar-k-k06318"
+  },
+  {
+    "code": "06002",
+    "name": "Kitap",
+    "parentId": "kitap",
+    "path": "/kitap-dergi-k-k06002"
+  },
+  {
+    "code": "06394",
+    "name": "Okuma Lambası",
+    "parentId": "kitap",
+    "path": "/okuma-lambasi-k-K06394"
+  },
+  {
+    "code": "06031",
+    "name": "Araştırma, Tarih Kitapları",
+    "parentId": "kitap",
+    "path": "/arastirma-tarih-k-k06031"
+  },
+  {
+    "code": "06022",
+    "name": "Eğitim Kitapları",
+    "parentId": "kitap",
+    "path": "/egitim-kitaplari-k-k06022"
+  },
+  {
+    "code": "06003",
+    "name": "Edebiyat Kitapları",
+    "parentId": "kitap",
+    "path": "/edebiyat-kitaplari-k-k06003"
+  },
+  {
+    "code": "06048",
+    "name": "Yabancı Dilde Kitaplar",
+    "parentId": "kitap",
+    "path": "/yabanci-dilde-kitaplar-k-k06048"
+  },
+  {
+    "code": "06038",
+    "name": "Ekonomi ve Pazarlama Kitapları",
+    "parentId": "kitap",
+    "path": "/ekonomi-ve-pazarlama-k-k06038"
+  },
+  {
+    "code": "06049",
+    "name": "Dergiler Kitapları",
+    "parentId": "kitap",
+    "path": "/dergiler-k-k06049"
+  },
+  {
+    "code": "06035",
+    "name": "Felsefe Kitapları",
+    "parentId": "kitap",
+    "path": "/felsefe-k-k06035"
+  },
+  {
+    "code": "06046",
+    "name": "Sağlık, Spor, Diyet Kitapları",
+    "parentId": "kitap",
+    "path": "/saglik-spor-diyet-k-k06046"
+  },
+  {
+    "code": "06044",
+    "name": "Hobi Kitapları",
+    "parentId": "kitap",
+    "path": "/hobi-kitaplari-k-k06044"
+  },
+  {
+    "code": "06032",
+    "name": "Siyaset ve İdeoloji Kitapları",
+    "parentId": "kitap",
+    "path": "/siyaset-ve-ideoloji-k-k06032"
+  },
+  {
+    "code": "06033",
+    "name": "Sosyoloji, Toplum Kitapları",
+    "parentId": "kitap",
+    "path": "/sosyoloji-toplum-k-k06033"
+  },
+  {
+    "code": "06045",
+    "name": "Bebek Bakım ve Aile Kitapları",
+    "parentId": "kitap",
+    "path": "/bebek-bakim-ve-aile-k-k06045"
+  },
+  {
+    "code": "06050",
+    "name": "Atatürk Kitapları",
+    "parentId": "kitap",
+    "path": "/ataturk-kitaplari-k-k06050"
+  },
+  {
+    "code": "06043",
+    "name": "Turizm ve Gezi Kitapları",
+    "parentId": "kitap",
+    "path": "/turizm-ve-gezi-k-k06043"
+  },
+  {
+    "code": "06016",
+    "name": "Çocuk, Gençlik Kitapları",
+    "parentId": "kitap",
+    "path": "/cocuk-genclik-kitaplari-k-k06016"
+  },
+  {
+    "code": "06030",
+    "name": "Akademik Kitaplar",
+    "parentId": "kitap",
+    "path": "/akademik-kitaplar-k-k06030"
+  },
+  {
+    "code": "06039",
+    "name": "Arkeoloji ve Antropoloji Kitapları",
+    "parentId": "kitap",
+    "path": "/arkeoloji-ve-antropoloji-k-k06039"
+  },
+  {
+    "code": "06037",
+    "name": "Mitoloji Kitapları",
+    "parentId": "kitap",
+    "path": "/mitoloji-k-k06037"
+  },
+  {
+    "code": "06041",
+    "name": "Sanat ve Tasarım Kitapları",
+    "parentId": "kitap",
+    "path": "/sanat-ve-tasarim-k-k06041"
+  },
+  {
+    "code": "06042",
+    "name": "Çizgi Roman ve Mizah Kitapları",
+    "parentId": "kitap",
+    "path": "/cizgi-roman-ve-mizah-k-k06042"
+  },
+  {
+    "code": "06036",
+    "name": "Din Kitapları",
+    "parentId": "kitap",
+    "path": "/din-k-k06036"
+  },
+  {
+    "code": "06040",
+    "name": "Bilim ve Teknik Kitapları",
+    "parentId": "kitap",
+    "path": "/bilim-ve-teknik-k-k06040"
+  },
+  {
+    "code": "06034",
+    "name": "Psikoloji, Kişisel Gelişim Kitapları",
+    "parentId": "kitap",
+    "path": "/psikoloji-kisisel-gelisim-k-k06034"
+  },
+  {
+    "code": "06047",
+    "name": "Yemek Kitapları",
+    "parentId": "kitap",
+    "path": "/yemek-kitaplari-k-k06047"
+  },
+  {
+    "code": "04087",
+    "name": "E-Kitap Okuyucular",
+    "parentId": "kitap",
+    "path": "/e-kitap-okuyucular-k-K04087"
+  },
+  {
+    "code": "08090",
+    "name": "Kadın Giyim",
+    "parentId": "moda",
+    "path": "/kadin-k-K08090"
+  },
+  {
+    "code": "08185",
+    "name": "Kadın Tişört",
+    "parentId": "moda",
+    "path": "/kadin-tisort-k-K08185"
+  },
+  {
+    "code": "08180",
+    "name": "Kadın Bluz",
+    "parentId": "moda",
+    "path": "/kadin-bluz-k-K08180"
+  },
+  {
+    "code": "08182",
+    "name": "Kadın Gömlek",
+    "parentId": "moda",
+    "path": "/kadin-gomlek-k-K08182"
+  },
+  {
+    "code": "08184",
+    "name": "Kadın Sweatshirt",
+    "parentId": "moda",
+    "path": "/kadin-sweatshirt-k-K08184"
+  },
+  {
+    "code": "08112",
+    "name": "Kadın İç Giyim,Uyku Giyim",
+    "parentId": "moda",
+    "path": "/kadin-ic-giyimuyku-giyim-k-K08112"
+  },
+  {
+    "code": "08108",
+    "name": "Kadın Elbise",
+    "parentId": "moda",
+    "path": "/kadin-elbise-k-K08108"
+  },
+  {
+    "code": "08095",
+    "name": "Kadın Etek",
+    "parentId": "moda",
+    "path": "/kadin-etek-k-K08095"
+  },
+  {
+    "code": "08097",
+    "name": "Kadın Pantolon",
+    "parentId": "moda",
+    "path": "/kadin-pantolon-k-K08097"
+  },
+  {
+    "code": "08102",
+    "name": "Kadın Mont",
+    "parentId": "moda",
+    "path": "/kadin-mont-k-K08102"
+  },
+  {
+    "code": "08101",
+    "name": "Kadın Kaban",
+    "parentId": "moda",
+    "path": "/kaban-k-K08101"
+  },
+  {
+    "code": "08135",
+    "name": "Kadın Plaj Giyim",
+    "parentId": "moda",
+    "path": "/kadin-plaj-giyim-k-K08135"
+  },
+  {
+    "code": "08145",
+    "name": "Tesettür Giyim ve Aksesuarı",
+    "parentId": "moda",
+    "path": "/tesettur-giyim-ve-aksesuari-k-K08145"
+  },
+  {
+    "code": "08215",
+    "name": "Kadın Kot Etek",
+    "parentId": "moda",
+    "path": "/kadin-kot-etek-k-K08215"
+  },
+  {
+    "code": "08213",
+    "name": "Kadın Kot Ceket",
+    "parentId": "moda",
+    "path": "/kadin-kot-ceket-k-K08213"
+  },
+  {
+    "code": "08201",
+    "name": "Kadın Büyük Beden",
+    "parentId": "moda",
+    "path": "/kadin-buyuk-beden-k-K08201"
+  },
+  {
+    "code": "08132",
+    "name": "Kadın Tulum,Salopet",
+    "parentId": "moda",
+    "path": "/kadin-tulumsalopet-k-K08132"
+  },
+  {
+    "code": "08187",
+    "name": "Kadın Takım Elbise",
+    "parentId": "moda",
+    "path": "/kadin-takim-elbise-k-K08187"
+  },
+  {
+    "code": "08099",
+    "name": "Kadın Tayt",
+    "parentId": "moda",
+    "path": "/kadin-tayt-k-K08099"
+  },
+  {
+    "code": "08131",
+    "name": "Kadın Alt Üst Takım",
+    "parentId": "moda",
+    "path": "/kadin-alt-ust-takim-k-K08131"
+  },
+  {
+    "code": "08173",
+    "name": "Kadın Üst Giyim",
+    "parentId": "moda",
+    "path": "/kadin-ust-giyim-k-K08173"
+  },
+  {
+    "code": "08100",
+    "name": "Kadın Dış Giyim",
+    "parentId": "moda",
+    "path": "/kadin-dis-giyim-k-K08100"
+  },
+  {
+    "code": "08092",
+    "name": "Kadın Alt Giyim",
+    "parentId": "moda",
+    "path": "/kadin-alt-giyim-k-K08092"
+  },
+  {
+    "code": "08061",
+    "name": "Erkek Giyim",
+    "parentId": "moda",
+    "path": "/erkek-k-K08061"
+  },
+  {
+    "code": "08216",
+    "name": "Erkek Alt Üst Takım",
+    "parentId": "moda",
+    "path": "/erkek-alt-ust-takim-k-K08216"
+  },
+  {
+    "code": "08089",
+    "name": "Erkek Tişört",
+    "parentId": "moda",
+    "path": "/erkek-tisort-k-K08089"
+  },
+  {
+    "code": "08088",
+    "name": "Erkek Sweatshirt",
+    "parentId": "moda",
+    "path": "/erkek-sweatshirt-k-K08088"
+  },
+  {
+    "code": "08085",
+    "name": "Erkek Gömlek",
+    "parentId": "moda",
+    "path": "/erkek-gomlek-k-K08085"
+  },
+  {
+    "code": "08075",
+    "name": "Erkek Eşofman",
+    "parentId": "moda",
+    "path": "/erkek-esofman-takimi-k-K08075"
+  },
+  {
+    "code": "08064",
+    "name": "Erkek Jeans",
+    "parentId": "moda",
+    "path": "/erkek-jeans-k-K08064"
+  },
+  {
+    "code": "08070",
+    "name": "Erkek Ceket",
+    "parentId": "moda",
+    "path": "/erkek-ceket-k-K08070"
+  },
+  {
+    "code": "08067",
+    "name": "Erkek Şort, Bermuda, Kapri",
+    "parentId": "moda",
+    "path": "/erkek-sort-bermuda-kapri-k-K08067"
+  },
+  {
+    "code": "08077",
+    "name": "Erkek İç Giyim,Uyku Giyim",
+    "parentId": "moda",
+    "path": "/erkek-ic-giyimuyku-giyim-k-K08077"
+  },
+  {
+    "code": "08068",
+    "name": "Erkek Deniz Şortu, Mayo",
+    "parentId": "moda",
+    "path": "/erkek-deniz-sortu-mayo-k-K08068"
+  },
+  {
+    "code": "08074",
+    "name": "Erkek Takım Elbise",
+    "parentId": "moda",
+    "path": "/erkek-takim-elbise-k-K08074"
+  },
+  {
+    "code": "08071",
+    "name": "Erkek Mont, Kaban",
+    "parentId": "moda",
+    "path": "/erkek-mont-kaban-k-K08071"
+  },
+  {
+    "code": "08083",
+    "name": "Erkek Üst Giyim",
+    "parentId": "moda",
+    "path": "/erkek-ust-giyim-k-K08083"
+  },
+  {
+    "code": "08069",
+    "name": "Erkek Dış Giyim",
+    "parentId": "moda",
+    "path": "/erkek-dis-giyim-k-K08069"
+  },
+  {
+    "code": "08063",
+    "name": "Erkek Alt Giyim",
+    "parentId": "moda",
+    "path": "/erkek-alt-giyim-k-K08063"
+  },
+  {
+    "code": "08076",
+    "name": "Hac, Umre Kıyafetleri",
+    "parentId": "moda",
+    "path": "/hac-umre-kiyafetleri-k-K08076"
+  },
+  {
+    "code": "08217",
+    "name": "Erkek Büyük Beden",
+    "parentId": "moda",
+    "path": "/erkek-buyuk-beden-k-K08217"
+  },
+  {
+    "code": "08029",
+    "name": "Kız Çocuk Giyim",
+    "parentId": "moda",
+    "path": "/kiz-cocuk-giyim-k-K08029"
+  },
+  {
+    "code": "08048",
+    "name": "Kız Çocuk İç Çamaşırı ve Pijama",
+    "parentId": "moda",
+    "path": "/kiz-cocuk-ic-camasiri-ve-pijama-k-K08048"
+  },
+  {
+    "code": "08053",
+    "name": "Kız Çocuk Mayo, Bikini",
+    "parentId": "moda",
+    "path": "/kiz-cocuk-mayo-bikini-k-K08053"
+  },
+  {
+    "code": "08054",
+    "name": "Kız Çocuk Üst Giyim",
+    "parentId": "moda",
+    "path": "/kiz-cocuk-ust-giyim-k-K08054"
+  },
+  {
+    "code": "08043",
+    "name": "Kız Çocuk Elbise, Tulum, Salopet",
+    "parentId": "moda",
+    "path": "/kiz-cocuk-elbise-tulum-salopet-k-K08043"
+  },
+  {
+    "code": "08204",
+    "name": "Kız Çocuk Takım",
+    "parentId": "moda",
+    "path": "/kiz-cocuk-takim-k-K08204"
+  },
+  {
+    "code": "08038",
+    "name": "Kız Çocuk Dış Giyim",
+    "parentId": "moda",
+    "path": "/kiz-cocuk-dis-giyim-k-K08038"
+  },
+  {
+    "code": "08031",
+    "name": "Kız Çocuk Alt Giyim",
+    "parentId": "moda",
+    "path": "/kiz-cocuk-alt-giyim-k-K08031"
+  },
+  {
+    "code": "08002",
+    "name": "Erkek Çocuk Giyim",
+    "parentId": "moda",
+    "path": "/erkek-cocuk-giyim-k-K08002"
+  },
+  {
+    "code": "08015",
+    "name": "Erkek Çocuk Takım",
+    "parentId": "moda",
+    "path": "/erkek-cocuk-takim-k-K08015"
+  },
+  {
+    "code": "08010",
+    "name": "Erkek Çocuk Dış Giyim",
+    "parentId": "moda",
+    "path": "/erkek-cocuk-dis-giyim-k-K08010"
+  },
+  {
+    "code": "08022",
+    "name": "Erkek Çocuk Tulum, Salopet",
+    "parentId": "moda",
+    "path": "/erkek-cocuk-tulum-salopet-k-K08022"
+  },
+  {
+    "code": "08021",
+    "name": "Erkek Çocuk Mayo, Deniz Şortu",
+    "parentId": "moda",
+    "path": "/erkek-cocuk-mayo-deniz-sortu-k-K08021"
+  },
+  {
+    "code": "08016",
+    "name": "Erkek Çocuk İç Çamaşırı ve Pijama",
+    "parentId": "moda",
+    "path": "/erkek-cocuk-ic-camasiri-ve-pijama-k-K08016"
+  },
+  {
+    "code": "08004",
+    "name": "Erkek Çocuk Alt Giyim",
+    "parentId": "moda",
+    "path": "/erkek-cocuk-alt-giyim-k-K08004"
+  },
+  {
+    "code": "08023",
+    "name": "Erkek Çocuk Üst Giyim",
+    "parentId": "moda",
+    "path": "/erkek-cocuk-ust-giyim-k-K08023"
+  },
+  {
+    "code": "12636",
+    "name": "Oto Lastikler",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-tumu-k-K12636"
+  },
+  {
+    "code": "12641",
+    "name": "Oto Lastikler (205/55R16)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-20555r16-k-K12641"
+  },
+  {
+    "code": "12638",
+    "name": "Oto Lastikler (185/65R15)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-18565r15-k-K12638"
+  },
+  {
+    "code": "12639",
+    "name": "Oto Lastikler (195/55R16)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-19555r16-k-K12639"
+  },
+  {
+    "code": "12642",
+    "name": "Oto Lastikler (215/60R17)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-21560r17-k-K12642"
+  },
+  {
+    "code": "12644",
+    "name": "Oto Lastikler (225/45R17)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-22545r17-k-K12644"
+  },
+  {
+    "code": "12637",
+    "name": "Oto Lastikler (175/65R14)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-17565r14-k-K12637"
+  },
+  {
+    "code": "12643",
+    "name": "Oto Lastikler (215/65R16)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-21565r16-k-K12643"
+  },
+  {
+    "code": "12640",
+    "name": "Oto Lastikler (195/65R15)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-19565r15-k-K12640"
+  },
+  {
+    "code": "12663",
+    "name": "Oto Lastikler (185/65R14)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-185-65r14-k-K12663"
+  },
+  {
+    "code": "12675",
+    "name": "Oto Lastikler (225/50R17)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-225-50r17-k-K12675"
+  },
+  {
+    "code": "12679",
+    "name": "Oto Lastikler (235/45R18)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-235-45r18-k-K12679"
+  },
+  {
+    "code": "12682",
+    "name": "Oto Lastikler (245/45R18)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-245-45r18-k-K12682"
+  },
+  {
+    "code": "12676",
+    "name": "Oto Lastikler (225/55R17)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-225-55r17-k-K12676"
+  },
+  {
+    "code": "12665",
+    "name": "Oto Lastikler (195/60R15)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-195-60r15-k-K12665"
+  },
+  {
+    "code": "12672",
+    "name": "Oto Lastikler (215/55R17)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-215-55r17-k-K12672"
+  },
+  {
+    "code": "12680",
+    "name": "Oto Lastikler (235/55R18)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-235-55r18-k-K12680"
+  },
+  {
+    "code": "12673",
+    "name": "Oto Lastikler (215/75R16)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-215-75r16-k-K12673"
+  },
+  {
+    "code": "12662",
+    "name": "Oto Lastikler (185/60R15)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-185-60r15-k-K12662"
+  },
+  {
+    "code": "12668",
+    "name": "Oto Lastikler (205/60R16)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-205-60r16-k-K12668"
+  },
+  {
+    "code": "12671",
+    "name": "Oto Lastikler (215/55R16)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-215-55r16-k-K12671"
+  },
+  {
+    "code": "12674",
+    "name": "Oto Lastikler (225/40R18)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-225-40r18-k-K12674"
+  },
+  {
+    "code": "12323",
+    "name": "Oto Lastikler (Diğer)",
+    "parentId": "otomotiv",
+    "path": "/oto-lastikler-k-K12323"
+  },
+  {
+    "code": "12700",
+    "name": "Tiny House ve Karavan",
+    "parentId": "otomotiv",
+    "path": "/tiny-house-ve-karavan-k-K12700"
+  },
+  {
+    "code": "05121",
+    "name": "Tiny House",
+    "parentId": "otomotiv",
+    "path": "/tiny-house-k-k05121"
+  },
+  {
+    "code": "12188",
+    "name": "Karavan Malzemeleri",
+    "parentId": "otomotiv",
+    "path": "/karavan-malzemeleri-k-K12188"
+  },
+  {
+    "code": "12699",
+    "name": "Karavan",
+    "parentId": "otomotiv",
+    "path": "/tiny-house-k-K12699"
+  },
+  {
+    "code": "12080",
+    "name": "Oto Aksesuarları",
+    "parentId": "otomotiv",
+    "path": "/oto-aksesuarlari-k-K12080"
+  },
+  {
+    "code": "12628",
+    "name": "Yağ Motor Katkıları",
+    "parentId": "otomotiv",
+    "path": "/yag-motor-katkilari-k-K12628"
+  },
+  {
+    "code": "12604",
+    "name": "Tuning Auto Sport Ürünleri",
+    "parentId": "otomotiv",
+    "path": "/tuning-auto-sport-urunleri-k-K12604"
+  },
+  {
+    "code": "12290",
+    "name": "Oto Bakım Temizlik Ürünleri",
+    "parentId": "otomotiv",
+    "path": "/oto-bakim-temizlik-urunleri-k-K12290"
+  },
+  {
+    "code": "12202",
+    "name": "Oto Koltuk Kılıfları",
+    "parentId": "otomotiv",
+    "path": "/koltuk-kiliflari-k-K12202"
+  },
+  {
+    "code": "12342",
+    "name": "Oto Yedek Parça",
+    "parentId": "otomotiv",
+    "path": "/oto-yedek-parca-k-K12342"
+  },
+  {
+    "code": "12227",
+    "name": "Oto Paspaslar",
+    "parentId": "otomotiv",
+    "path": "/paspaslar-k-K12227"
+  },
+  {
+    "code": "12324",
+    "name": "Oto Ses ve Görüntü Sistemleri",
+    "parentId": "otomotiv",
+    "path": "/oto-ses-ve-goruntu-sistemleri-k-K12324"
+  },
+  {
+    "code": "12081",
+    "name": "Oto Aksesuar Ürünleri",
+    "parentId": "otomotiv",
+    "path": "/oto-aksesuar-urunleri-k-K12081"
+  },
+  {
+    "code": "12001",
+    "name": "Motosiklet",
+    "parentId": "otomotiv",
+    "path": "/motosiklet-k-K12001"
+  },
+  {
+    "code": "12706",
+    "name": "ATV Lastikleri",
+    "parentId": "otomotiv",
+    "path": "/atv-lastikleri-k-K12706"
+  },
+  {
+    "code": "12053",
+    "name": "Motosiklet Yedek Parçaları",
+    "parentId": "otomotiv",
+    "path": "/motosiklet-yedek-parcalari-k-K12053"
+  },
+  {
+    "code": "12019",
+    "name": "Motosiklet Aksesuarları",
+    "parentId": "otomotiv",
+    "path": "/motosiklet-aksesuarlari-k-K12019"
+  },
+  {
+    "code": "12038",
+    "name": "Motosiklet Kaskları ve Yedek Parçaları",
+    "parentId": "otomotiv",
+    "path": "/motosiklet-kasklari-ve-yedek-parcalari-k-K12038"
+  },
+  {
+    "code": "12710",
+    "name": "Motosiklet Modelleri",
+    "parentId": "otomotiv",
+    "path": "/motosiklet-modelleri-k-K12710"
+  },
+  {
+    "code": "12039",
+    "name": "Motosiklet Sürücü Ekipmanları",
+    "parentId": "otomotiv",
+    "path": "/motosiklet-surucu-ekipmanlari-k-K12039"
+  },
+  {
+    "code": "12073",
+    "name": "Sürücü Koruma",
+    "parentId": "otomotiv",
+    "path": "/surucu-koruma-k-K12073"
+  },
+  {
+    "code": "12002",
+    "name": "Bakım ve Temizlik",
+    "parentId": "otomotiv",
+    "path": "/bakim-ve-temizlik-k-K12002"
+  },
+  {
+    "code": "12006",
+    "name": "Motosiklet Çantaları",
+    "parentId": "otomotiv",
+    "path": "/motosiklet-cantalari-k-K12006"
+  },
+  {
+    "code": "12069",
+    "name": "Motosiklet Lastikleri",
+    "parentId": "otomotiv",
+    "path": "/motosiklet-lastikleri-k-K12069"
+  },
+  {
+    "code": "09001",
+    "name": "Dijital Servisler",
+    "parentId": "oyun-konsol",
+    "path": "/dijital-servisler-k-K09001"
+  },
+  {
+    "code": "09149",
+    "name": "Dijital Ürünler",
+    "parentId": "oyun-konsol",
+    "path": "/dijital-urunler-k-K09149"
+  },
+  {
+    "code": "09094",
+    "name": "E-Kitap",
+    "parentId": "oyun-konsol",
+    "path": "/e-kitap-k-K09094"
+  },
+  {
+    "code": "09046",
+    "name": "Canlı Etkinlikler",
+    "parentId": "oyun-konsol",
+    "path": "/canli-etkinlikler-k-K09046"
+  },
+  {
+    "code": "09007",
+    "name": "Hediye Kartları",
+    "parentId": "oyun-konsol",
+    "path": "/hediye-kartlari-k-K09007"
+  },
+  {
+    "code": "09005",
+    "name": "Kişisel Bakım ve Kişisel Gelişim",
+    "parentId": "oyun-konsol",
+    "path": "/kisisel-bakim-ve-kisisel-gelisim-k-K09005"
+  },
+  {
+    "code": "09009",
+    "name": "Online Etkinlikler",
+    "parentId": "oyun-konsol",
+    "path": "/online-etkinlikler-k-K09009"
+  },
+  {
+    "code": "09010",
+    "name": "Bağış",
+    "parentId": "oyun-konsol",
+    "path": "/bagis-k-K09010"
+  },
+  {
+    "code": "09006",
+    "name": "Online Eğitim",
+    "parentId": "oyun-konsol",
+    "path": "/online-egitim-k-K09006"
+  },
+  {
+    "code": "09047",
+    "name": "E-Pin ve Cüzdan Kodları",
+    "parentId": "oyun-konsol",
+    "path": "/e-pin-ve-cuzdan-kodlari-k-K09047"
+  },
+  {
+    "code": "09011",
+    "name": "Bilgisayar Oyunları ve Aksesuarları",
+    "parentId": "oyun-konsol",
+    "path": "/bilgisayar-oyunlari-ve-aksesuarlari-k-K09011"
+  },
+  {
+    "code": "09014",
+    "name": "Direksiyon Seti",
+    "parentId": "oyun-konsol",
+    "path": "/direksiyon-seti-k-K09014"
+  },
+  {
+    "code": "09012",
+    "name": "Bilgisayar Oyunu",
+    "parentId": "oyun-konsol",
+    "path": "/bilgisayar-oyunu-k-K09012"
+  },
+  {
+    "code": "09013",
+    "name": "PC Joystick, Gamepad",
+    "parentId": "oyun-konsol",
+    "path": "/pc-joystick-gamepad-k-K09013"
+  },
+  {
+    "code": "09015",
+    "name": "Oyun Konsolu ve Oyunları",
+    "parentId": "oyun-konsol",
+    "path": "/oyun-konsolu-ve-oyunlari-k-K09015"
+  },
+  {
+    "code": "09020",
+    "name": "Playstation 4",
+    "parentId": "oyun-konsol",
+    "path": "/playstation-4-k-K09020"
+  },
+  {
+    "code": "09017",
+    "name": "Playstation 5",
+    "parentId": "oyun-konsol",
+    "path": "/playstation-5-k-K09017"
+  },
+  {
+    "code": "09036",
+    "name": "Xbox One",
+    "parentId": "oyun-konsol",
+    "path": "/xbox-one-k-K09036"
+  },
+  {
+    "code": "09045",
+    "name": "Retro Oyun Konsolları",
+    "parentId": "oyun-konsol",
+    "path": "/retro-oyun-konsollari-k-K09045"
+  },
+  {
+    "code": "09016",
+    "name": "Oyunlar",
+    "parentId": "oyun-konsol",
+    "path": "/oyunlar-k-K09016"
+  },
+  {
+    "code": "09024",
+    "name": "Playstation 3",
+    "parentId": "oyun-konsol",
+    "path": "/playstation-3-k-K09024"
+  },
+  {
+    "code": "09033",
+    "name": "Xbox 360",
+    "parentId": "oyun-konsol",
+    "path": "/xbox-360-k-K09033"
+  },
+  {
+    "code": "09030",
+    "name": "Xbox Series S",
+    "parentId": "oyun-konsol",
+    "path": "/xbox-series-s-k-K09030"
+  },
+  {
+    "code": "09039",
+    "name": "Nintendo",
+    "parentId": "oyun-konsol",
+    "path": "/nintendo-k-K09039"
+  },
+  {
+    "code": "09042",
+    "name": "Nintendo Wii",
+    "parentId": "oyun-konsol",
+    "path": "/nintendo-wii-k-K09042"
+  },
+  {
+    "code": "09027",
+    "name": "Xbox Series X",
+    "parentId": "oyun-konsol",
+    "path": "/xbox-series-x-k-K09027"
+  },
+  {
+    "code": "09188",
+    "name": "Yenilenmiş Oyun Konsolu",
+    "parentId": "oyun-konsol",
+    "path": "/yenilenmis-oyun-konsolu-k-K09188"
+  },
+  {
+    "code": "11251",
+    "name": "Köpek",
+    "parentId": "petshop",
+    "path": "/kopek-k-K11251"
+  },
+  {
+    "code": "11252",
+    "name": "Köpek Maması",
+    "parentId": "petshop",
+    "path": "/kopek-mamasi-k-K11252"
+  },
+  {
+    "code": "11264",
+    "name": "Köpek Hijyen,Bakım Ürünleri",
+    "parentId": "petshop",
+    "path": "/kopek-hijyenbakim-urunleri-k-K11264"
+  },
+  {
+    "code": "11263",
+    "name": "Köpek Tasmaları",
+    "parentId": "petshop",
+    "path": "/kopek-tasmalari-k-K11263"
+  },
+  {
+    "code": "11253",
+    "name": "Köpek Mama ve Su Kapları",
+    "parentId": "petshop",
+    "path": "/kopek-mama-ve-su-kaplari-k-K11253"
+  },
+  {
+    "code": "11229",
+    "name": "Kedi",
+    "parentId": "petshop",
+    "path": "/kedi-k-K11229"
+  },
+  {
+    "code": "11230",
+    "name": "Kedi Maması",
+    "parentId": "petshop",
+    "path": "/kedi-mamasi-k-K11230"
+  },
+  {
+    "code": "11234",
+    "name": "Kedi Kumları",
+    "parentId": "petshop",
+    "path": "/kedi-kumlari-k-K11234"
+  },
+  {
+    "code": "11242",
+    "name": "Kedi Tırmalama",
+    "parentId": "petshop",
+    "path": "/kedi-tirmalama-k-K11242"
+  },
+  {
+    "code": "11241",
+    "name": "Kedi Oyuncakları",
+    "parentId": "petshop",
+    "path": "/kedi-oyuncaklari-k-K11241"
+  },
+  {
+    "code": "11274",
+    "name": "Balık",
+    "parentId": "petshop",
+    "path": "/balik-k-K11274"
+  },
+  {
+    "code": "11280",
+    "name": "Akvaryum Filtreleri",
+    "parentId": "petshop",
+    "path": "/akvaryum-filtreleri-k-K11280"
+  },
+  {
+    "code": "11275",
+    "name": "Balık Yemi",
+    "parentId": "petshop",
+    "path": "/balik-yemi-k-K11275"
+  },
+  {
+    "code": "11276",
+    "name": "Akvaryum",
+    "parentId": "petshop",
+    "path": "/akvaryum-k-K11276"
+  },
+  {
+    "code": "11277",
+    "name": "Akvaryum Ekipmanları",
+    "parentId": "petshop",
+    "path": "/akvaryum-ekipmanlari-k-K11277"
+  },
+  {
+    "code": "11286",
+    "name": "Kuş",
+    "parentId": "petshop",
+    "path": "/kus-k-K11286"
+  },
+  {
+    "code": "11288",
+    "name": "Kuş Yemi, Kraker",
+    "parentId": "petshop",
+    "path": "/kus-yemi-kraker-k-K11288"
+  },
+  {
+    "code": "11287",
+    "name": "Kuş Kafesleri, Aksesuarları",
+    "parentId": "petshop",
+    "path": "/kus-kafesleri-aksesuarlari-k-K11287"
+  },
+  {
+    "code": "11297",
+    "name": "Kemirgenler",
+    "parentId": "petshop",
+    "path": "/kemirgenler-k-K11297"
+  },
+  {
+    "code": "11307",
+    "name": "Sürüngenler",
+    "parentId": "petshop",
+    "path": "/surungenler-k-K11307"
+  },
+  {
+    "code": "10160",
+    "name": "Spor Giyim",
+    "parentId": "spor",
+    "path": "/spor-giyim-k-K10160"
+  },
+  {
+    "code": "10162",
+    "name": "Spor Eşofman Altı",
+    "parentId": "spor",
+    "path": "/sporcu-esofman-alti-k-K10162"
+  },
+  {
+    "code": "10174",
+    "name": "Çanta ve Aksesuar",
+    "parentId": "spor",
+    "path": "/canta-ve-aksesuar-k-K10174"
+  },
+  {
+    "code": "10161",
+    "name": "Spor Eşofman Takımı",
+    "parentId": "spor",
+    "path": "/sporcu-esofman-takimi-k-K10161"
+  },
+  {
+    "code": "10169",
+    "name": "Sporcu Atleti",
+    "parentId": "spor",
+    "path": "/sporcu-atleti-k-K10169"
+  },
+  {
+    "code": "10168",
+    "name": "Sporcu Mont, Kaban, Yağmurluk",
+    "parentId": "spor",
+    "path": "/sporcu-mont-kaban-yagmurluk-k-K10168"
+  },
+  {
+    "code": "10167",
+    "name": "Sporcu Şort",
+    "parentId": "spor",
+    "path": "/sporcu-sort-k-K10167"
+  },
+  {
+    "code": "10163",
+    "name": "Sporcu Sütyeni",
+    "parentId": "spor",
+    "path": "/sporcu-sutyeni-k-K10163"
+  },
+  {
+    "code": "10166",
+    "name": "Sporcu Sweatshirt",
+    "parentId": "spor",
+    "path": "/sporcu-sweatshirt-k-K10166"
+  },
+  {
+    "code": "10164",
+    "name": "Sporcu Taytı",
+    "parentId": "spor",
+    "path": "/sporcu-tayti-k-K10164"
+  },
+  {
+    "code": "10165",
+    "name": "Sporcu Tişört",
+    "parentId": "spor",
+    "path": "/sporcu-tisort-k-K10165"
+  },
+  {
+    "code": "10390",
+    "name": "Taraftar Ürünleri",
+    "parentId": "spor",
+    "path": "/taraftar-urunleri-k-K10390"
+  },
+  {
+    "code": "10180",
+    "name": "Sporcu Besinleri",
+    "parentId": "spor",
+    "path": "/sporcu-besinleri-k-K10180"
+  },
+  {
+    "code": "10188",
+    "name": "Sporcu Suluğu, Matara, Shaker",
+    "parentId": "spor",
+    "path": "/sporcu-sulugu-matara-shaker-k-K10188"
+  },
+  {
+    "code": "10182",
+    "name": "Karbonhidrat, Gainer",
+    "parentId": "spor",
+    "path": "/karbonhidrat-gainer-k-K10182"
+  },
+  {
+    "code": "10181",
+    "name": "Protein Tozu",
+    "parentId": "spor",
+    "path": "/protein-tozu-k-K10181"
+  },
+  {
+    "code": "10183",
+    "name": "Amino Asit",
+    "parentId": "spor",
+    "path": "/amino-asit-k-K10183"
+  },
+  {
+    "code": "10185",
+    "name": "Kreatin",
+    "parentId": "spor",
+    "path": "/kreatin-k-K10185"
+  },
+  {
+    "code": "10184",
+    "name": "L-Karnitin, CLA, Termojel",
+    "parentId": "spor",
+    "path": "/l-karnitin-cla-termojel-k-K10184"
+  },
+  {
+    "code": "10187",
+    "name": "Sporcu Atıştırmalıkları",
+    "parentId": "spor",
+    "path": "/sporcu-atistirmaliklari-k-K10187"
+  },
+  {
+    "code": "10240",
+    "name": "Outdoor Aktivite",
+    "parentId": "spor",
+    "path": "/outdoor-k-K10240"
+  },
+  {
+    "code": "04141",
+    "name": "Aksiyon Kamera",
+    "parentId": "spor",
+    "path": "/aksiyon-kamera-k-K04141"
+  },
+  {
+    "code": "10395",
+    "name": "Tekne",
+    "parentId": "spor",
+    "path": "/tekne-k-K10395"
+  },
+  {
+    "code": "10396",
+    "name": "Tekne Malzemeleri",
+    "parentId": "spor",
+    "path": "/tekne-malzemeleri-k-K10396"
+  },
+  {
+    "code": "10572",
+    "name": "Avcılık",
+    "parentId": "spor",
+    "path": "/avcilik-k-K10572"
+  },
+  {
+    "code": "10321",
+    "name": "Outdoor Aksesuar, Ekipman",
+    "parentId": "spor",
+    "path": "/outdoor-aksesuar-ekipman-k-K10321"
+  },
+  {
+    "code": "10189",
+    "name": "Sporcu Elektroniği",
+    "parentId": "spor",
+    "path": "/sporcu-elektronigi-k-K10189"
+  },
+  {
+    "code": "10330",
+    "name": "Paraşüt, Paraşüt Ekipmanları",
+    "parentId": "spor",
+    "path": "/parasut-parasut-ekipmanlari-k-K10330"
+  },
+  {
+    "code": "10331",
+    "name": "Bisiklet ve Aksesuar",
+    "parentId": "spor",
+    "path": "/bisikletler-k-K10331"
+  },
+  {
+    "code": "10241",
+    "name": "Kamp Ekipmanları",
+    "parentId": "spor",
+    "path": "/kamp-ekipmanlari-k-K10241"
+  },
+  {
+    "code": "10279",
+    "name": "Tırmanış ve Dağcılık Ekipmanları",
+    "parentId": "spor",
+    "path": "/tirmanis-ve-dagcilik-ekipmanlari-k-K10279"
+  },
+  {
+    "code": "10289",
+    "name": "Balıkçılık",
+    "parentId": "spor",
+    "path": "/avcilik-balikcilik-k-K10289"
+  },
+  {
+    "code": "10002",
+    "name": "Spor Branşları",
+    "parentId": "spor",
+    "path": "/spor-branslari-k-K10002"
+  },
+  {
+    "code": "10003",
+    "name": "Futbol",
+    "parentId": "spor",
+    "path": "/futbol-k-K10003"
+  },
+  {
+    "code": "10013",
+    "name": "Basketbol",
+    "parentId": "spor",
+    "path": "/basketbol-k-K10013"
+  },
+  {
+    "code": "10019",
+    "name": "Voleybol",
+    "parentId": "spor",
+    "path": "/voleybol-k-K10019"
+  },
+  {
+    "code": "10024",
+    "name": "Hentbol",
+    "parentId": "spor",
+    "path": "/hentbol-k-K10024"
+  },
+  {
+    "code": "10117",
+    "name": "Su Sporları",
+    "parentId": "spor",
+    "path": "/su-sporlari-k-K10117"
+  },
+  {
+    "code": "10118",
+    "name": "Yüzme",
+    "parentId": "spor",
+    "path": "/yuzme-k-K10118"
+  },
+  {
+    "code": "10034",
+    "name": "Tenis",
+    "parentId": "spor",
+    "path": "/tenis-k-K10034"
+  },
+  {
+    "code": "10063",
+    "name": "Squash",
+    "parentId": "spor",
+    "path": "/squash-k-K10063"
+  },
+  {
+    "code": "10040",
+    "name": "Masa Tenisi",
+    "parentId": "spor",
+    "path": "/masa-tenisi-k-K10040"
+  },
+  {
+    "code": "10053",
+    "name": "Paintball,Airsoft",
+    "parentId": "spor",
+    "path": "/paintballairsoft-k-K10053"
+  },
+  {
+    "code": "10059",
+    "name": "Badminton",
+    "parentId": "spor",
+    "path": "/badminton-k-K10059"
+  },
+  {
+    "code": "10045",
+    "name": "Amerikan Futbolu",
+    "parentId": "spor",
+    "path": "/amerikan-futbolu-k-K10045"
+  },
+  {
+    "code": "10029",
+    "name": "Beyzbol",
+    "parentId": "spor",
+    "path": "/beyzbol-k-K10029"
+  },
+  {
+    "code": "10228",
+    "name": "Golf",
+    "parentId": "spor",
+    "path": "/golf-k-K10228"
+  },
+  {
+    "code": "10151",
+    "name": "Yürüyüş, Koşu Ayakkabısı",
+    "parentId": "spor",
+    "path": "/yuruyus-kosu-ayakkabisi-k-K10151"
+  },
+  {
+    "code": "10206",
+    "name": "Atletizm, Koşu Yürüyüş",
+    "parentId": "spor",
+    "path": "/atletizm-kosu-yuruyus-k-K10206"
+  },
+  {
+    "code": "10089",
+    "name": "Pilates, Yoga, Jimnastik",
+    "parentId": "spor",
+    "path": "/pilates-yoga-jimnastik-k-K10089"
+  },
+  {
+    "code": "10064",
+    "name": "Fitness, Ağırlık, Kardiyo",
+    "parentId": "spor",
+    "path": "/fitness-agirlik-kardiyo-k-K10064"
+  },
+  {
+    "code": "10236",
+    "name": "Dans, Bale",
+    "parentId": "spor",
+    "path": "/dans-bale-k-K10236"
+  },
+  {
+    "code": "10048",
+    "name": "Buz Hokeyi",
+    "parentId": "spor",
+    "path": "/buz-hokeyi-k-K10048"
+  },
+  {
+    "code": "10154",
+    "name": "Scooter, Kaykay, Paten",
+    "parentId": "spor",
+    "path": "/scooter-kaykay-paten-k-K10154"
+  },
+  {
+    "code": "10194",
+    "name": "Kayak, Snowboard",
+    "parentId": "spor",
+    "path": "/kayak-snowboard-k-K10194"
+  },
+  {
+    "code": "10100",
+    "name": "Boks ve Kick Boks",
+    "parentId": "spor",
+    "path": "/boks-k-K10100"
+  },
+  {
+    "code": "10109",
+    "name": "Uzakdoğu Dövüş Sporları",
+    "parentId": "spor",
+    "path": "/uzakdogu-dovus-sporlari-k-K10109"
+  },
+  {
+    "code": "10568",
+    "name": "Güreş",
+    "parentId": "spor",
+    "path": "/gures-k-K10568"
+  },
+  {
+    "code": "10239",
+    "name": "Eskrim",
+    "parentId": "spor",
+    "path": "/eskirim-ekipman-ve-aksesuarlari-k-K10239"
+  },
+  {
+    "code": "10214",
+    "name": "Dart, Bilardo",
+    "parentId": "spor",
+    "path": "/dart-bilardo-k-K10214"
+  },
+  {
+    "code": "10211",
+    "name": "Okçuluk",
+    "parentId": "spor",
+    "path": "/okculuk-urunleri-k-K10211"
+  },
+  {
+    "code": "10231",
+    "name": "Binicilik",
+    "parentId": "spor",
+    "path": "/binicilik-k-K10231"
+  },
+  {
+    "code": "10058",
+    "name": "Hakem,Antrenör Ekipmanları",
+    "parentId": "spor",
+    "path": "/hakemantrenor-ekipmanlari-k-K10058"
+  },
+  {
+    "code": "10260",
+    "name": "Outdoor Giyim",
+    "parentId": "spor",
+    "path": "/outdoor-giyim-k-K10260"
+  },
+  {
+    "code": "10268",
+    "name": "Outdoor Alt Giyim",
+    "parentId": "spor",
+    "path": "/outdoor-alt-giyim-k-K10268"
+  },
+  {
+    "code": "02117",
+    "name": "Bandana",
+    "parentId": "spor",
+    "path": "/bandana-k-K02117"
+  },
+  {
+    "code": "10261",
+    "name": "Outdoor Üst Giyim",
+    "parentId": "spor",
+    "path": "/outdoor-ust-giyim-k-K10261"
+  },
+  {
+    "code": "10264",
+    "name": "Outdoor Dış Giyim",
+    "parentId": "spor",
+    "path": "/outdoor-dis-giyim-k-K10264"
+  },
+  {
+    "code": "10271",
+    "name": "Outdoor Çorap,Tozluk",
+    "parentId": "spor",
+    "path": "/outdoor-coraptozluk-k-K10271"
+  },
+  {
+    "code": "10272",
+    "name": "Outdoor Termal İçlik,Polar",
+    "parentId": "spor",
+    "path": "/outdoor-termal-iclikpolar-k-K10272"
+  },
+  {
+    "code": "10569",
+    "name": "Outdoor Ayakkabı, Bot",
+    "parentId": "spor",
+    "path": "/outdoor-ayakkabi-bot-k-K10569"
+  },
+  {
+    "code": "10570",
+    "name": "Outdoor Bot",
+    "parentId": "spor",
+    "path": "/outdoor-bot-k-K10570"
+  },
+  {
+    "code": "10571",
+    "name": "Outdoor Sandalet",
+    "parentId": "spor",
+    "path": "/outdoor-sandalet-k-K10571"
+  },
+  {
+    "code": "10273",
+    "name": "Outdoor Ayakkabı",
+    "parentId": "spor",
+    "path": "/outdoor-ayakkabi-k-K10273"
+  },
+  {
+    "code": "11001",
+    "name": "Deterjan ve Temizlik Ürünleri",
+    "parentId": "supermarket",
+    "path": "/deterjan-ve-temizlik-urunleri-k-K11001"
+  },
+  {
+    "code": "11012",
+    "name": "Bulaşık Yıkama Ürünleri",
+    "parentId": "supermarket",
+    "path": "/bulasik-yikama-urunleri-k-K11012"
+  },
+  {
+    "code": "11031",
+    "name": "Temizlik Gereçleri, Ekipmanları",
+    "parentId": "supermarket",
+    "path": "/temizlik-gerecleri-ekipmanlari-k-K11031"
+  },
+  {
+    "code": "11019",
+    "name": "Çamaşır Yıkama Ürünleri",
+    "parentId": "supermarket",
+    "path": "/camasir-yikama-urunleri-k-K11019"
+  },
+  {
+    "code": "11042",
+    "name": "Kağıt Ürünleri",
+    "parentId": "supermarket",
+    "path": "/kagit-urunleri-k-K11042"
+  },
+  {
+    "code": "11169",
+    "name": "Organik Temizlik Ürünleri",
+    "parentId": "supermarket",
+    "path": "/organik-temizlik-urunleri-k-K11169"
+  },
+  {
+    "code": "11002",
+    "name": "Ev Temizlik",
+    "parentId": "supermarket",
+    "path": "/ev-temizlik-k-K11002"
+  },
+  {
+    "code": "11206",
+    "name": "Mutfak Sarf Malzemeleri",
+    "parentId": "supermarket",
+    "path": "/mutfak-sarf-malzemeleri-k-K11206"
+  },
+  {
+    "code": "11324",
+    "name": "Gıda Vakum Torbaları ve Ruloları",
+    "parentId": "supermarket",
+    "path": "/gida-vakum-torbalari-ve-rulolari-k-K11324"
+  },
+  {
+    "code": "11210",
+    "name": "Buzdolabı Poşeti",
+    "parentId": "supermarket",
+    "path": "/buzdolabi-poseti-k-K11210"
+  },
+  {
+    "code": "11209",
+    "name": "Pişirme Kağıdı, Torbası",
+    "parentId": "supermarket",
+    "path": "/pisirme-kagidi-torbasi-k-K11209"
+  },
+  {
+    "code": "11314",
+    "name": "Alışveriş Torbası",
+    "parentId": "supermarket",
+    "path": "/alisveris-torbasi-k-K11314"
+  },
+  {
+    "code": "11212",
+    "name": "Kullan At Ürünler",
+    "parentId": "supermarket",
+    "path": "/kullan-at-urunler-k-K11212"
+  },
+  {
+    "code": "11208",
+    "name": "Alüminyum Folyo",
+    "parentId": "supermarket",
+    "path": "/aluminyum-folyo-k-K11208"
+  },
+  {
+    "code": "11207",
+    "name": "Streç Film",
+    "parentId": "supermarket",
+    "path": "/strec-film-k-K11207"
+  },
+  {
+    "code": "11211",
+    "name": "Çöp Torbası",
+    "parentId": "supermarket",
+    "path": "/cop-torbasi-k-K11211"
+  },
+  {
+    "code": "11047",
+    "name": "Gıda",
+    "parentId": "supermarket",
+    "path": "/gida-k-K11047"
+  },
+  {
+    "code": "11096",
+    "name": "Hazır, Donmuş Gıda",
+    "parentId": "supermarket",
+    "path": "/hazir-donmus-gida-k-K11096"
+  },
+  {
+    "code": "11048",
+    "name": "Yağlar",
+    "parentId": "supermarket",
+    "path": "/yaglar-k-K11048"
+  },
+  {
+    "code": "11146",
+    "name": "Pasta Malzemeleri",
+    "parentId": "supermarket",
+    "path": "/pasta-malzemeleri-k-K11146"
+  },
+  {
+    "code": "11102",
+    "name": "Baharat",
+    "parentId": "supermarket",
+    "path": "/baharat-k-K11102"
+  },
+  {
+    "code": "11141",
+    "name": "Unlu Mamüller",
+    "parentId": "supermarket",
+    "path": "/unlu-mamuller-k-K11141"
+  },
+  {
+    "code": "11130",
+    "name": "Yemek Sosları",
+    "parentId": "supermarket",
+    "path": "/yemek-soslari-k-K11130"
+  },
+  {
+    "code": "11162",
+    "name": "Organik Ürünler",
+    "parentId": "supermarket",
+    "path": "/organik-urunler-k-K11162"
+  },
+  {
+    "code": "11145",
+    "name": "Baklavalar, Hazır Tatlılar",
+    "parentId": "supermarket",
+    "path": "/baklavalar-hazir-tatlilar-k-K11145"
+  },
+  {
+    "code": "11153",
+    "name": "Maya, Aroma, Konsantre Ürünler",
+    "parentId": "supermarket",
+    "path": "/maya-aroma-konsantre-urunler-k-K11153"
+  },
+  {
+    "code": "11173",
+    "name": "Glutensiz Ürünler",
+    "parentId": "supermarket",
+    "path": "/glutensiz-urunler-k-K11173"
+  },
+  {
+    "code": "11103",
+    "name": "Aktar Ürünleri",
+    "parentId": "supermarket",
+    "path": "/aktar-urunleri-k-K11103"
+  },
+  {
+    "code": "11174",
+    "name": "Sebze, Meyve",
+    "parentId": "supermarket",
+    "path": "/sebze-meyve-k-K11174"
+  },
+  {
+    "code": "11062",
+    "name": "Şarküteri Ürünleri",
+    "parentId": "supermarket",
+    "path": "/sarkuteri-urunleri-k-K11062"
+  },
+  {
+    "code": "11082",
+    "name": "Kuru Gıda",
+    "parentId": "supermarket",
+    "path": "/kuru-gida-k-K11082"
+  },
+  {
+    "code": "11101",
+    "name": "Balık ve Deniz Ürünleri",
+    "parentId": "supermarket",
+    "path": "/balik-ve-deniz-urunleri-k-K11101"
+  },
+  {
+    "code": "11072",
+    "name": "Kasap Et Ürünleri",
+    "parentId": "supermarket",
+    "path": "/kasap-et-urunleri-k-K11072"
+  },
+  {
+    "code": "11104",
+    "name": "Kuruyemiş",
+    "parentId": "supermarket",
+    "path": "/kuruyemis-k-K11104"
+  },
+  {
+    "code": "11172",
+    "name": "Diyabetik Ürünler",
+    "parentId": "supermarket",
+    "path": "/diyabetik-urunler-k-K11172"
+  },
+  {
+    "code": "11091",
+    "name": "Konserve",
+    "parentId": "supermarket",
+    "path": "/konserve-k-K11091"
+  },
+  {
+    "code": "11119",
+    "name": "Atıştırmalık",
+    "parentId": "supermarket",
+    "path": "/atistirmalik-k-K11119"
+  },
+  {
+    "code": "11054",
+    "name": "Kahvaltılıklar",
+    "parentId": "supermarket",
+    "path": "/kahvaltiliklar-k-K11054"
+  },
+  {
+    "code": "11333",
+    "name": "Kadın Girişimci El Emeği Ürünler",
+    "parentId": "supermarket",
+    "path": "/kadin-girisimci-el-emegi-urunler-k-K11333"
+  },
+  {
+    "code": "11334",
+    "name": "Çiftçi Kadın Ürünleri",
+    "parentId": "supermarket",
+    "path": "/ciftci-kadin-urunleri-k-K11334"
+  },
+  {
+    "code": "11177",
+    "name": "İçecek",
+    "parentId": "supermarket",
+    "path": "/icecek-k-K11177"
+  },
+  {
+    "code": "11203",
+    "name": "Su, Maden Suyu",
+    "parentId": "supermarket",
+    "path": "/su-maden-suyu-k-K11203"
+  },
+  {
+    "code": "11193",
+    "name": "Gazsız İçecekler",
+    "parentId": "supermarket",
+    "path": "/gazsiz-icecekler-k-K11193"
+  },
+  {
+    "code": "11179",
+    "name": "Kahve",
+    "parentId": "supermarket",
+    "path": "/kahve-k-K11179"
+  },
+  {
+    "code": "11188",
+    "name": "Gazlı İçecekler",
+    "parentId": "supermarket",
+    "path": "/gazli-icecekler-k-K11188"
+  },
+  {
+    "code": "11178",
+    "name": "Çay",
+    "parentId": "supermarket",
+    "path": "/cay-k-K11178"
+  },
+  {
+    "code": "11313",
+    "name": "Pil ve Batarya",
+    "parentId": "supermarket",
+    "path": "/pil-ve-batarya-k-K11313"
+  },
+  {
+    "code": "11325",
+    "name": "Pil ve Batarya Ekipmanları",
+    "parentId": "supermarket",
+    "path": "/pil-ve-batarya-ekipmanlari-k-K11325"
+  },
+  {
+    "code": "11312",
+    "name": "Piller",
+    "parentId": "supermarket",
+    "path": "/piller-k-K11312"
+  },
+  {
+    "code": "04136",
+    "name": "Sarjli Dikey Supurge",
+    "parentId": "elektronik",
+    "path": "/sarjli-dikey-supurge-k-K04136"
+  },
+  {
+    "code": "09018",
+    "name": "Playstation 5 Konsol",
+    "parentId": "oyun-konsol",
+    "path": "/playstation-5-konsol-k-K09018"
+  },
+  {
+    "code": "02084",
+    "name": "Kadin Omuz Cantasi",
+    "parentId": "ayakkabi",
+    "path": "/kadin-omuz-cantasi-k-K02084"
+  },
+  {
+    "code": "04134",
+    "name": "Supurge",
+    "parentId": "elektronik",
+    "path": "/supurge-k-K04134"
+  },
+  {
+    "code": "02126",
+    "name": "Bilezik",
+    "parentId": "ayakkabi",
+    "path": "/bilezik-k-K02126"
+  },
+  {
+    "code": "04108",
+    "name": "Cay Makineleri",
+    "parentId": "elektronik",
+    "path": "/cay-makineleri-k-K04108"
+  },
+  {
+    "code": "04255",
+    "name": "Hali Yikama Makineleri",
+    "parentId": "elektronik",
+    "path": "/hali-yikama-makineleri-k-K04255"
+  }
+]

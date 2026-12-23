@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -7,17 +7,18 @@ mkdirSync(root, { recursive: true })
 
 const categories = [
   { id: 'elektronik', slug: 'elektronik', name: 'Elektronik', parentId: null },
+  { id: 'ev-yasam', slug: 'ev-yasam', name: 'Ev, Yaşam, Yapı Market', parentId: null },
+  { id: 'anne-bebek', slug: 'anne-bebek', name: 'Anne Bebek', parentId: null },
+  { id: 'cep-telefonu', slug: 'cep-telefonu', name: 'Cep Telefonu ve Aksesuar', parentId: null },
+  { id: 'ayakkabi', slug: 'ayakkabi', name: 'Ayakkabı, Çanta', parentId: null },
+  { id: 'kitap', slug: 'kitap', name: 'Kitap, Kırtasiye, Hobi, Oyuncak', parentId: null },
+  { id: 'kozmetik', slug: 'kozmetik', name: 'Kişisel Bakım ve Kozmetik', parentId: null },
   { id: 'moda', slug: 'moda', name: 'Moda', parentId: null },
-  { id: 'ev-yasam', slug: 'ev-yasam', name: 'Ev ve Yaşam', parentId: null },
+  { id: 'otomotiv', slug: 'otomotiv', name: 'Otomobil, Motosiklet', parentId: null },
+  { id: 'oyun-konsol', slug: 'oyun-konsol', name: 'Oyun, Konsol ve Dijital Servisler', parentId: null },
+  { id: 'spor', slug: 'spor', name: 'Spor ve Outdoor', parentId: null },
   { id: 'supermarket', slug: 'supermarket', name: 'Süpermarket', parentId: null },
-  { id: 'kozmetik', slug: 'kozmetik', name: 'Kozmetik', parentId: null },
-  { id: 'spor', slug: 'spor', name: 'Spor', parentId: null },
-  { id: 'anne-bebek', slug: 'anne-bebek', name: 'Anne ve Bebek', parentId: null },
-  { id: 'kitap', slug: 'kitap', name: 'Kitap ve Kırtasiye', parentId: null },
-  { id: 'ayakkabi', slug: 'ayakkabi', name: 'Ayakkabı ve Çanta', parentId: null },
   { id: 'petshop', slug: 'petshop', name: 'Pet Shop', parentId: null },
-  { id: 'otomotiv', slug: 'otomotiv', name: 'Otomotiv', parentId: null },
-  { id: 'oyuncak', slug: 'oyuncak', name: 'Oyuncak', parentId: null },
 ]
 
 const brands = [
@@ -44,32 +45,34 @@ const sellers = [
 
 const catalogSeed = {
   elektronik: ['Kablosuz Kulaklık', 'Akıllı Saat', 'Bluetooth Hoparlör', 'Tablet 10 inç', 'Şarj Adaptörü', 'Powerbank 20.000 mAh', 'Mekanik Klavye', 'Oyuncu Mouse', 'Webcam Full HD', 'USB-C Hub'],
-  moda: ['Basic Tişört', 'Oversize Sweatshirt', 'Slim Jean', 'Keten Gömlek', 'Trençkot', 'Eşofman Takımı', 'Triko Kazak', 'Kargo Pantolon', 'Polo Yaka Tişört', 'Şişme Yelek'],
   'ev-yasam': ['Nevresim Takımı', 'Tava 28 cm', 'Saklama Kabı Seti', 'Masa Lambası', 'Havlu Seti', 'Elektrikli Süpürge', 'Ütü', 'Kahve Makinesi', 'Çaydanlık', 'Yastık'],
-  supermarket: ['Filtre Kahve 1 kg', 'Zeytinyağı 1 L', 'Makarna 500 g', 'Süt 1 L', 'Yulaf Ezmesi', 'Bulaşık Deterjanı', 'Kağıt Havlu', 'Siyah Çay 1 kg', 'Bal 850 g', 'Pirinç 2 kg'],
-  kozmetik: ['Nemlendirici Krem', 'Güneş Kremi SPF50', 'Şampuan 400 ml', 'Dudak Balmı', 'Yüz Temizleme Jeli', 'El Kremi', 'Deodorant', 'Saç Kremi', 'Parfüm 50 ml', 'Maskara'],
-  spor: ['Koşu Ayakkabısı', 'Yoga Matı', 'Dambıl Seti', 'Spor Çantası', 'Atlama İpi', 'Fitness Eldiveni', 'Termos 750 ml', 'Antrenman Tişörtü', 'Direnç Bandı', 'Bisiklet Kaskı'],
   'anne-bebek': ['Bebek Body', 'Islak Mendil', 'Biberon Seti', 'Bebek Bezi', 'Mama Önlüğü', 'Uyku Tulumu', 'Emzik Seti', 'Bebek Şampuanı', 'Puset Örtüsü', 'Diş Kaşıyıcı'],
-  kitap: ['Çizgili Defter', 'Roman Seti', 'Boya Kalemi 24’lü', 'Ajanda 2026', 'Sırt Çantası', 'Dolma Kalem', 'Çocuk Masalı', 'Sözlük', 'Yapışkan Not', 'Cetvel Seti'],
+  'cep-telefonu': ['Şarj Adaptörü', 'Powerbank 20.000 mAh', 'USB-C Hub', 'Telefon Kılıfı', 'Ekran Koruyucu', 'Kablosuz Şarj', 'Kulaklık Dönüştürücü', 'Araç Tutucu', 'Selfie Çubuğu', 'Sim İğnesi'],
   ayakkabi: ['Günlük Sneaker', 'Klasik Loafer', 'Bot', 'Sandalet', 'Omuz Çantası', 'Sırt Çantası Deri', 'Cüzdan', 'Kemer', 'Topuklu Ayakkabı', 'Ev Terliği'],
-  petshop: ['Kedi Maması 2 kg', 'Köpek Maması 3 kg', 'Kedi Kumu', 'Tasma', 'Oyuncak Top', 'Mama Kabı', 'Tırmalama Tahtası', 'Şampuan Pet', 'Ödül Maması', 'Taşıma Çantası'],
+  kitap: ['Çizgili Defter', 'Roman Seti', 'Boya Kalemi 24’lü', 'Ajanda 2026', 'Sırt Çantası', 'Yapı Blokları', 'Puzzle 500 Parça', 'Peluş Ayı', 'Masa Oyunu', 'Boyama Seti'],
+  kozmetik: ['Nemlendirici Krem', 'Güneş Kremi SPF50', 'Şampuan 400 ml', 'Dudak Balmı', 'Yüz Temizleme Jeli', 'El Kremi', 'Deodorant', 'Saç Kremi', 'Parfüm 50 ml', 'Maskara'],
+  moda: ['Basic Tişört', 'Oversize Sweatshirt', 'Slim Jean', 'Keten Gömlek', 'Trençkot', 'Eşofman Takımı', 'Triko Kazak', 'Kargo Pantolon', 'Polo Yaka Tişört', 'Şişme Yelek'],
   otomotiv: ['Telefon Tutucu', 'Araç Şarjı', 'Cam Suyu', 'Oto Kokusu', 'Bagaj Organizer', 'Güneşlik', 'Lastik Parlatıcı', 'Acil Set', 'Koltuk Kılıfı', 'Paspas Takımı'],
-  oyuncak: ['Yapı Blokları', 'Puzzle 500 Parça', 'Uzaktan Kumandalı Araba', 'Peluş Ayı', 'Masa Oyunu', 'Su Tabancası', 'Mutfak Seti', 'Robot Figür', 'Boyama Seti', 'Scooter'],
+  'oyun-konsol': ['Mekanik Klavye', 'Oyuncu Mouse', 'Webcam Full HD', 'Oyun Kolu', 'Kulaklık Standı', 'Konsol Çantası', 'HDMI Kablo', 'Oyun Kumandası', 'Şarj İstasyonu', 'Mouse Pad'],
+  spor: ['Koşu Ayakkabısı', 'Yoga Matı', 'Dambıl Seti', 'Spor Çantası', 'Atlama İpi', 'Fitness Eldiveni', 'Termos 750 ml', 'Antrenman Tişörtü', 'Direnç Bandı', 'Bisiklet Kaskı'],
+  supermarket: ['Filtre Kahve 1 kg', 'Zeytinyağı 1 L', 'Makarna 500 g', 'Süt 1 L', 'Yulaf Ezmesi', 'Bulaşık Deterjanı', 'Kağıt Havlu', 'Siyah Çay 1 kg', 'Bal 850 g', 'Pirinç 2 kg'],
+  petshop: ['Kedi Maması 2 kg', 'Köpek Maması 3 kg', 'Kedi Kumu', 'Tasma', 'Oyuncak Top', 'Mama Kabı', 'Tırmalama Tahtası', 'Şampuan Pet', 'Ödül Maması', 'Taşıma Çantası'],
 }
 
 const brandByCategory = {
   elektronik: 'nova',
-  moda: 'lina',
   'ev-yasam': 'evora',
-  supermarket: 'marketia',
-  kozmetik: 'purelia',
-  spor: 'aktive',
   'anne-bebek': 'minisoft',
-  kitap: 'folio',
+  'cep-telefonu': 'nova',
   ayakkabi: 'adim',
-  petshop: 'pati',
+  kitap: 'folio',
+  kozmetik: 'purelia',
+  moda: 'lina',
   otomotiv: 'rota',
-  oyuncak: 'oyunla',
+  'oyun-konsol': 'oyunla',
+  spor: 'aktive',
+  supermarket: 'marketia',
+  petshop: 'pati',
 }
 
 const colors = ['Siyah', 'Beyaz', 'Mavi', 'Gri']
@@ -146,10 +149,47 @@ const campaigns = [
   { id: 'c3', slug: 'ev-yenileme', title: 'Ev Yenileme', description: 'Ev ve yaşam kategorisinden seçkiler.', productIds: products.filter((p) => p.categoryId === 'ev-yasam').map((p) => p.id) },
 ]
 
+const bannersPath = join(root, 'banners.json')
+const existingBanners = existsSync(bannersPath) ? JSON.parse(readFileSync(bannersPath, 'utf8')) : []
+const existingHeroes = existingBanners.filter((item) => item.placement === 'hero')
+const existingSide = existingBanners.filter((item) => item.placement === 'side' || item.placement === 'side-promo')
+const existingPopularStores = existingBanners.filter((item) => item.placement === 'popular-store')
+const sellersPath = join(root, 'sellers.json')
+const existingSellers = existsSync(sellersPath) ? JSON.parse(readFileSync(sellersPath, 'utf8')) : []
+const extraSellers = existingSellers.filter((item) => !sellers.some((seller) => seller.id === item.id))
+const brandsPath = join(root, 'brands.json')
+const existingBrands = existsSync(brandsPath) ? JSON.parse(readFileSync(brandsPath, 'utf8')) : []
+const extraBrands = existingBrands.filter((item) => !brands.some((brand) => brand.id === item.id))
+const productsPath = join(root, 'products.json')
+const existingProducts = existsSync(productsPath) ? JSON.parse(readFileSync(productsPath, 'utf8')) : []
+const extraProducts = existingProducts.filter((item) => !/^p\d{3}$/.test(item.id))
+const existingSponsored = existingBanners.filter((item) => item.placement === 'sponsored' || item.placement === 'sponsored-brand')
+const campaignsPath = join(root, 'campaigns.json')
+const existingCampaigns = existsSync(campaignsPath) ? JSON.parse(readFileSync(campaignsPath, 'utf8')) : []
+const extraCampaigns = existingCampaigns.filter((item) => !campaigns.some((campaign) => campaign.id === item.id || campaign.slug === item.slug))
 const banners = [
-  { id: 'b1', title: 'Elektronikte örnek fırsat', subtitle: 'Kulaklık ve saatlerde vitrin', href: '/kategori/elektronik', imageUrl: '/images/banners/hero-1.svg' },
-  { id: 'b2', title: 'Moda seçkisi', subtitle: 'Yeni sezon örnek parçalar', href: '/kategori/moda', imageUrl: '/images/banners/hero-2.svg' },
-  { id: 'b3', title: 'Ev yenileme', subtitle: 'Mutfak ve yaşam ürünleri', href: '/kampanya/ev-yenileme', imageUrl: '/images/banners/hero-3.svg' },
+  ...(existingHeroes.length
+    ? existingHeroes
+    : [
+        { id: 'b1', title: 'Elektronikte örnek fırsat', subtitle: 'Kulaklık ve saatlerde vitrin', href: '/kategori/elektronik', imageUrl: '/images/banners/hero-1.svg', placement: 'hero' },
+        { id: 'b2', title: 'Moda seçkisi', subtitle: 'Yeni sezon örnek parçalar', href: '/kategori/moda', imageUrl: '/images/banners/hero-2.svg', placement: 'hero' },
+        { id: 'b3', title: 'Ev yenileme', subtitle: 'Mutfak ve yaşam ürünleri', href: '/kampanya/ev-yenileme', imageUrl: '/images/banners/hero-3.svg', placement: 'hero' },
+      ]),
+  ...existingSide,
+  ...existingPopularStores,
+  ...existingSponsored,
+  { id: 's1', title: 'Alışveriş Özetin', subtitle: '', href: '/kampanyalar', imageUrl: '/images/shortcuts/alisveris-ozeti.png', placement: 'shortcut' },
+  { id: 's2', title: 'Baby Turco', subtitle: '', href: '/magaza/clone-market', imageUrl: '/images/shortcuts/baby-turco.jpg', placement: 'shortcut' },
+  { id: 's3', title: 'Paşabahçe', subtitle: '', href: '/kategori/ev-yasam', imageUrl: '/images/shortcuts/pasabahce.jpg', placement: 'shortcut' },
+  { id: 's4', title: 'Bugünün Fırsatları', subtitle: '', href: '/kampanya/hafta-sonu', imageUrl: '/images/shortcuts/bugunun-firsatlari.jpg', placement: 'shortcut' },
+  { id: 's5', title: 'Süper Fırsatlar', subtitle: '', href: '/kampanyalar', imageUrl: '/images/shortcuts/super-firsatlar.jpg', placement: 'shortcut' },
+  { id: 's6', title: 'Plus Fırsatları', subtitle: '', href: '/kampanyalar', imageUrl: '/images/shortcuts/plus-firsatlari.jpg', placement: 'shortcut' },
+  { id: 's7', title: 'Pazarama Sigorta', subtitle: '', href: '/kampanyalar', imageUrl: '/images/shortcuts/sigorta.jpg', placement: 'shortcut' },
+  { id: 's8', title: 'Vodafone', subtitle: '', href: '/kampanyalar', imageUrl: '/images/shortcuts/vodafone.jpg', placement: 'shortcut' },
+  { id: 's9', title: 'Shop and Miles', subtitle: '', href: '/hesabim/puanlarim', imageUrl: '/images/shortcuts/shop-and-miles.jpg', placement: 'shortcut' },
+  { id: 's10', title: 'Pazarama Tatil', subtitle: '', href: '/kampanyalar', imageUrl: '/images/shortcuts/pazarama-tatil.jpg', placement: 'shortcut' },
+  { id: 's11', title: 'Pazarama Pet', subtitle: '', href: '/kategori/petshop', imageUrl: '/images/shortcuts/pazarama-pet.jpg', placement: 'shortcut' },
+  { id: 's12', title: 'Pazarama Market', subtitle: '', href: '/kategori/supermarket', imageUrl: '/images/shortcuts/hali-market.jpg', placement: 'shortcut' },
 ]
 
 const suggestions = ['kulaklık', 'tişört', 'kahve', 'mama', 'sneaker', 'defter', 'krem', 'süpürge']
@@ -164,10 +204,10 @@ const cms = {
 }
 
 writeFileSync(join(root, 'categories.json'), JSON.stringify(categories, null, 2))
-writeFileSync(join(root, 'brands.json'), JSON.stringify(brands, null, 2))
-writeFileSync(join(root, 'sellers.json'), JSON.stringify(sellers, null, 2))
-writeFileSync(join(root, 'products.json'), JSON.stringify(products, null, 2))
-writeFileSync(join(root, 'campaigns.json'), JSON.stringify(campaigns, null, 2))
+writeFileSync(join(root, 'brands.json'), JSON.stringify([...brands, ...extraBrands], null, 2))
+writeFileSync(join(root, 'sellers.json'), JSON.stringify([...sellers, ...extraSellers], null, 2))
+writeFileSync(join(root, 'products.json'), JSON.stringify([...products, ...extraProducts], null, 2))
+writeFileSync(join(root, 'campaigns.json'), JSON.stringify([...campaigns, ...extraCampaigns], null, 2))
 writeFileSync(join(root, 'banners.json'), JSON.stringify(banners, null, 2))
 writeFileSync(join(root, 'suggestions.json'), JSON.stringify(suggestions, null, 2))
 writeFileSync(join(root, 'cms.json'), JSON.stringify(cms, null, 2))

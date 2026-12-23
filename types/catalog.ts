@@ -32,6 +32,7 @@ export interface Product {
   description: string
   brandId: string
   categoryId: string
+  subcategoryCodes?: string[]
   sellerId: string
   priceKurus: number
   compareAtKurus: number | null
@@ -56,12 +57,16 @@ export interface Campaign {
   items?: Product[]
 }
 
+export type BannerGroup = 'avantajli' | 'ev-yasam' | 'anne-bebek' | 'elektronik' | 'moda' | 'banka'
+
 export interface Banner {
   id: string
   title: string
   subtitle: string
   href: string
   imageUrl: string
+  placement?: 'hero' | 'shortcut' | 'side' | 'side-promo' | 'popular-store' | 'sponsored' | 'sponsored-brand'
+  group?: BannerGroup | string
 }
 
 export interface FacetOption {

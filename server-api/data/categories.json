@@ -6,15 +6,63 @@
     "parentId": null
   },
   {
+    "id": "ev-yasam",
+    "slug": "ev-yasam",
+    "name": "Ev, Yaşam, Yapı Market",
+    "parentId": null
+  },
+  {
+    "id": "anne-bebek",
+    "slug": "anne-bebek",
+    "name": "Anne Bebek",
+    "parentId": null
+  },
+  {
+    "id": "cep-telefonu",
+    "slug": "cep-telefonu",
+    "name": "Cep Telefonu ve Aksesuar",
+    "parentId": null
+  },
+  {
+    "id": "ayakkabi",
+    "slug": "ayakkabi",
+    "name": "Ayakkabı, Çanta",
+    "parentId": null
+  },
+  {
+    "id": "kitap",
+    "slug": "kitap",
+    "name": "Kitap, Kırtasiye, Hobi, Oyuncak",
+    "parentId": null
+  },
+  {
+    "id": "kozmetik",
+    "slug": "kozmetik",
+    "name": "Kişisel Bakım ve Kozmetik",
+    "parentId": null
+  },
+  {
     "id": "moda",
     "slug": "moda",
     "name": "Moda",
     "parentId": null
   },
   {
-    "id": "ev-yasam",
-    "slug": "ev-yasam",
-    "name": "Ev ve Yaşam",
+    "id": "otomotiv",
+    "slug": "otomotiv",
+    "name": "Otomobil, Motosiklet",
+    "parentId": null
+  },
+  {
+    "id": "oyun-konsol",
+    "slug": "oyun-konsol",
+    "name": "Oyun, Konsol ve Dijital Servisler",
+    "parentId": null
+  },
+  {
+    "id": "spor",
+    "slug": "spor",
+    "name": "Spor ve Outdoor",
     "parentId": null
   },
   {
@@ -24,51 +72,9 @@
     "parentId": null
   },
   {
-    "id": "kozmetik",
-    "slug": "kozmetik",
-    "name": "Kozmetik",
-    "parentId": null
-  },
-  {
-    "id": "spor",
-    "slug": "spor",
-    "name": "Spor",
-    "parentId": null
-  },
-  {
-    "id": "anne-bebek",
-    "slug": "anne-bebek",
-    "name": "Anne ve Bebek",
-    "parentId": null
-  },
-  {
-    "id": "kitap",
-    "slug": "kitap",
-    "name": "Kitap ve Kırtasiye",
-    "parentId": null
-  },
-  {
-    "id": "ayakkabi",
-    "slug": "ayakkabi",
-    "name": "Ayakkabı ve Çanta",
-    "parentId": null
-  },
-  {
     "id": "petshop",
     "slug": "petshop",
     "name": "Pet Shop",
-    "parentId": null
-  },
-  {
-    "id": "otomotiv",
-    "slug": "otomotiv",
-    "name": "Otomotiv",
-    "parentId": null
-  },
-  {
-    "id": "oyuncak",
-    "slug": "oyuncak",
-    "name": "Oyuncak",
     "parentId": null
   }
 ]

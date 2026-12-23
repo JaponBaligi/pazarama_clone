@@ -50,15 +50,48 @@ function paginate(list, query) {
   }
 }
 
+function foldText(value) {
+  return String(value || '')
+    .toLocaleLowerCase('tr-TR')
+    .replaceAll('ı', 'i')
+    .replaceAll('ş', 's')
+    .replaceAll('ğ', 'g')
+    .replaceAll('ü', 'u')
+    .replaceAll('ö', 'o')
+    .replaceAll('ç', 'c')
+}
+
+function productHaystack(item) {
+  return foldText(`${item.name} ${item.description} ${brandMap[item.brandId]?.name || ''} ${sellerMap[item.sellerId]?.name || ''}`)
+}
+
+function tokenHits(hay, token) {
+  if (hay.includes(token)) return true
+  const plural = token.replace(/(ler|lar)$/i, '')
+  return plural !== token && plural.length >= 4 && hay.includes(plural)
+}
+
+function matchesQuery(item, raw) {
+  const q = foldText(raw).trim()
+  if (!q) return true
+  const hay = productHaystack(item)
+  if (hay.includes(q)) return true
+  const stop = new Set(['ve', 'veya', 'ile', 'icin', 'urunleri', 'urunler', 'aksesuarlari', 'aksesuar', 'fiyat', 'fiyatlari'])
+  const tokens = q.split(/\s+/).filter((token) => token && !stop.has(token))
+  if (!tokens.length) return false
+  if (tokens.length <= 2) return tokens.every((token) => tokenHits(hay, token))
+  return tokens.some((token) => token.length >= 4 && tokenHits(hay, token))
+}
+
 function filterProducts(query) {
   let list = [...products]
-  const q = String(query.q || '').trim().toLocaleLowerCase('tr-TR')
-  if (q) {
-    list = list.filter((item) =>
-      `${item.name} ${item.description} ${brandMap[item.brandId]?.name || ''}`.toLocaleLowerCase('tr-TR').includes(q)
-    )
-  }
+  const q = String(query.q || '').trim()
+  if (q) list = list.filter((item) => matchesQuery(item, q))
   if (query.category) list = list.filter((item) => item.categoryId === query.category || categoryMap[item.categoryId]?.slug === query.category)
+  if (query.subcategory) {
+    const wanted = String(query.subcategory)
+    list = list.filter((item) => (item.subcategoryCodes || []).includes(wanted))
+  }
   if (query.brand) {
     const wanted = String(query.brand).split(',').filter(Boolean)
     list = list.filter((item) => wanted.includes(item.brandId) || wanted.includes(brandMap[item.brandId]?.slug))
@@ -102,15 +135,21 @@ app.get('/api/products', (req, res) => {
 })
 
 app.get('/api/products/:id', (req, res) => {
-  const product = products.find((item) => item.id === req.params.id || item.slug === req.params.id)
+  const product = products.find((item) => item.id === req.params.id || item.slug === req.params.id || item.sku === req.params.id)
   if (!product) return fail(res, 404, 'Ürün bulunamadı.', 'PRODUCT_NOT_FOUND')
   res.json(decorate(product))
 })
 
 app.get('/api/products/:id/related', (req, res) => {
-  const product = products.find((item) => item.id === req.params.id || item.slug === req.params.id)
+  const product = products.find((item) => item.id === req.params.id || item.slug === req.params.id || item.sku === req.params.id)
   if (!product) return fail(res, 404, 'Ürün bulunamadı.', 'PRODUCT_NOT_FOUND')
-  const related = products.filter((item) => item.categoryId === product.categoryId && item.id !== product.id).slice(0, 8)
+  const related = products
+    .filter((item) => item.id !== product.id && (item.sellerId === product.sellerId || item.brandId === product.brandId || item.categoryId === product.categoryId))
+    .sort((a, b) => {
+      const score = (item) => (item.sellerId === product.sellerId ? 4 : 0) + (item.brandId === product.brandId ? 2 : 0) + (item.categoryId === product.categoryId ? 1 : 0)
+      return score(b) - score(a)
+    })
+    .slice(0, 8)
   res.json({ items: related.map(decorate) })
 })
 
@@ -204,6 +243,7 @@ app.get('/api/cms/:slug', (req, res) => {
 app.use((_req, res) => fail(res, 404, 'Uç bulunamadı.', 'NOT_FOUND'))
 
 const port = Number(process.env.API_PORT || process.env.PORT || 3001)
+
 app.listen(port, () => {
   console.log(`Catalog API http://localhost:${port}`)
 })
