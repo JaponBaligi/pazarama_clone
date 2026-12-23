@@ -27,7 +27,7 @@ async function save() {
     error.value = err instanceof Error ? err.message : 'Profil kaydedilemedi.'
   }
 }
-usePageSeo('Profilim | Pazar Clone', 'Hesap bilgileri')
+usePageSeo('Profilim | Pazarama', 'Hesap bilgileri')
 </script>
 
 <template>

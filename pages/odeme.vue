@@ -28,7 +28,8 @@ watch(step, (value) => {
   ui.checkoutStep = value
 }, { immediate: true })
 
-onMounted(() => {
+onMounted(async () => {
+  await cart.hydrate()
   if (auth.profile) {
     form.fullName = `${auth.profile.firstName} ${auth.profile.lastName}`.trim()
     form.phone = auth.profile.phone
@@ -105,51 +106,63 @@ async function submit() {
   router.push(`/siparis/${orderNumber}`)
 }
 
-usePageSeo('Ödeme | Pazar Clone', 'Adres, kargo ve ödeme adımları.')
+usePageSeo('Ödeme | Pazarama', 'Adres, kargo ve ödeme adımları.')
 </script>
 
 <template>
   <div class="checkout">
-    <section v-if="step === 1" class="card block">
-      <h1>Teslimat adresi</h1>
-      <FormField label="Ad soyad" :error="errors.fullName"><BaseInput v-model="form.fullName" /></FormField>
-      <FormField label="Telefon" :error="errors.phone"><BaseInput v-model="form.phone" /></FormField>
-      <FormField label="İl" :error="errors.city"><BaseInput v-model="form.city" /></FormField>
-      <FormField label="İlçe" :error="errors.district"><BaseInput v-model="form.district" /></FormField>
-      <FormField label="Adres" :error="errors.line1"><BaseTextarea v-model="form.line1" /></FormField>
-      <BaseButton @click="next">Kargoya geç</BaseButton>
-    </section>
-    <section v-else-if="step === 2" class="card block">
-      <h1>Kargo</h1>
-      <BaseSelect v-model="form.deliveryType" :options="[{ value: 'home', label: 'Adrese teslim' }, { value: 'store', label: 'Mağazadan al' }]" />
-      <p v-if="error" class="err">{{ error }}</p>
-      <div class="actions">
-        <BaseButton variant="ghost" @click="step -= 1">Geri</BaseButton>
-        <BaseButton @click="next">Ödemeye geç</BaseButton>
-      </div>
-    </section>
-    <section v-else class="card block">
-      <h1>Ödeme</h1>
-      <BaseSelect v-model="form.paymentMethod" :options="[{ value: 'card', label: 'Kart (simüle)' }, { value: 'cod', label: 'Kapıda ödeme (simüle)' }]" />
-      <template v-if="form.paymentMethod === 'card'">
-        <FormField label="Kart üzerindeki isim" :error="errors.cardName"><BaseInput v-model="form.cardName" /></FormField>
-        <FormField label="Kart numarası" :error="errors.cardNumber"><BaseInput v-model="form.cardNumber" /></FormField>
-        <FormField label="Son kullanma" :error="errors.expiry"><BaseInput v-model="form.expiry" placeholder="AA/YY" /></FormField>
-        <FormField label="CVV" :error="errors.cvv"><BaseInput v-model="form.cvv" /></FormField>
-      </template>
-      <p v-if="error" class="err">{{ error }}</p>
-      <div class="actions">
-        <BaseButton variant="ghost" @click="step -= 1">Geri</BaseButton>
-        <BaseButton @click="submit">Siparişi onayla</BaseButton>
-      </div>
-    </section>
-    <CheckoutSummary />
+    <BaseSpinner v-if="!cart.loaded" />
+    <EmptyState v-else-if="cart.loadError" title="Sepet yüklenemedi" :text="cart.loadError" />
+    <template v-else>
+      <section v-if="step === 1" class="card block">
+        <h1>Teslimat adresi</h1>
+        <FormField label="Ad soyad" :error="errors.fullName"><BaseInput v-model="form.fullName" /></FormField>
+        <FormField label="Telefon" :error="errors.phone"><BaseInput v-model="form.phone" /></FormField>
+        <FormField label="İl" :error="errors.city"><BaseInput v-model="form.city" /></FormField>
+        <FormField label="İlçe" :error="errors.district"><BaseInput v-model="form.district" /></FormField>
+        <FormField label="Adres" :error="errors.line1"><BaseTextarea v-model="form.line1" /></FormField>
+        <BaseButton @click="next">Kargoya geç</BaseButton>
+      </section>
+      <section v-else-if="step === 2" class="card block">
+        <h1>Kargo</h1>
+        <BaseSelect v-model="form.deliveryType" :options="[{ value: 'home', label: 'Adrese teslim' }, { value: 'store', label: 'Mağazadan al' }]" />
+        <p v-if="error" class="err">{{ error }}</p>
+        <div class="actions">
+          <BaseButton variant="ghost" @click="step -= 1">Geri</BaseButton>
+          <BaseButton @click="next">Ödemeye geç</BaseButton>
+        </div>
+      </section>
+      <section v-else class="card block">
+        <h1>Ödeme</h1>
+        <BaseSelect v-model="form.paymentMethod" :options="[{ value: 'card', label: 'Kart (simüle)' }, { value: 'cod', label: 'Kapıda ödeme (simüle)' }]" />
+        <template v-if="form.paymentMethod === 'card'">
+          <FormField label="Kart üzerindeki isim" :error="errors.cardName"><BaseInput v-model="form.cardName" /></FormField>
+          <FormField label="Kart numarası" :error="errors.cardNumber"><BaseInput v-model="form.cardNumber" /></FormField>
+          <FormField label="Son kullanma" :error="errors.expiry"><BaseInput v-model="form.expiry" placeholder="AA/YY" /></FormField>
+          <FormField label="CVV" :error="errors.cvv"><BaseInput v-model="form.cvv" /></FormField>
+        </template>
+        <p v-if="error" class="err">{{ error }}</p>
+        <div class="actions">
+          <BaseButton variant="ghost" @click="step -= 1">Geri</BaseButton>
+          <BaseButton @click="submit">Siparişi onayla</BaseButton>
+        </div>
+      </section>
+      <CheckoutSummary />
+    </template>
   </div>
 </template>
 
 <style scoped>
-.checkout { display: grid; gap: 16px; }
-.block { padding: 16px; display: grid; gap: 10px; }
+.checkout { display: grid; gap: 16px; padding-bottom: 32px; }
+.block {
+  padding: 20px;
+  display: grid;
+  gap: 10px;
+  background: #fff;
+  border: 1px solid var(--pz-border);
+  border-radius: 8px;
+}
+.block h1 { margin: 0 0 8px; font-size: 20px; color: #1d1e32; }
 .actions { display: flex; gap: 8px; }
 .err { color: var(--pz-danger); }
 @media (min-width: 900px) {

@@ -19,7 +19,7 @@ onMounted(async () => {
   }
 })
 
-usePageSeo('Sipariş onayı | Pazar Clone', 'Sipariş özeti')
+usePageSeo('Sipariş onayı | Pazarama', 'Sipariş özeti')
 </script>
 
 <template>

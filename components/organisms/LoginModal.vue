@@ -37,7 +37,7 @@ async function submit() {
 </template>
 
 <style scoped>
-.overlay { position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 50; display: grid; place-items: center; }
+.overlay { position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 70; display: grid; place-items: center; }
 .modal { width: min(100% - 24px, 400px); padding: 20px; display: grid; gap: 12px; }
 .err { color: var(--pz-danger); }
 </style>

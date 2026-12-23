@@ -21,7 +21,7 @@ async function submit() {
     error.value = err instanceof Error ? err.message : 'Giriş başarısız'
   }
 }
-usePageSeo('Giriş | Pazar Clone', 'Hesaba giriş')
+usePageSeo('Giriş | Pazarama', 'Hesaba giriş')
 </script>
 
 <template>

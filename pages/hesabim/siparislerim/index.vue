@@ -17,7 +17,7 @@ onMounted(async () => {
     loading.value = false
   }
 })
-usePageSeo('Siparişlerim | Pazar Clone', 'Hesap sipariş listesi')
+usePageSeo('Siparişlerim | Pazarama', 'Hesap sipariş listesi')
 </script>
 
 <template>

@@ -44,14 +44,14 @@ async function submit() {
 }
 
 onMounted(load)
-usePageSeo('Yorumlarım | Pazar Clone', 'Ürün değerlendirmeleri')
+usePageSeo('Yorumlarım | Pazarama', 'Ürün değerlendirmeleri')
 </script>
 
 <template>
   <div>
     <h1 class="page-title">Yorumlarım</h1>
     <form class="card box" @submit.prevent="submit">
-      <FormField label="Ürün kodu" :error="errors.productId"><BaseInput v-model="productId" placeholder="p001" /></FormField>
+      <FormField label="Ürün kodu" :error="errors.productId"><BaseInput v-model="productId" placeholder="SKU" /></FormField>
       <FormField label="Puan">
         <BaseSelect v-model="rating" :options="['1','2','3','4','5'].map((item) => ({ value: item, label: item }))" />
       </FormField>

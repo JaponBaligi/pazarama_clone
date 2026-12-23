@@ -29,7 +29,8 @@ const cart = useCartStore()
 </template>
 
 <style scoped>
-.overlay { position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 40; }
-.drawer { position: absolute; right: 0; top: 0; height: 100%; width: min(100%, 380px); background: #fff; padding: 16px; overflow: auto; }
+.overlay { position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 60; }
+.drawer { position: absolute; right: 0; top: 0; height: 100%; width: min(100%, 380px); background: #fff; padding: 16px; overflow: auto; display: grid; align-content: start; gap: 12px; }
 header, footer { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+footer a { color: #0137f3; font-weight: 700; }
 </style>

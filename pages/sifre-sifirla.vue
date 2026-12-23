@@ -19,7 +19,7 @@ async function submit() {
     error.value = err instanceof Error ? err.message : 'İşlem başarısız'
   }
 }
-usePageSeo('Şifre sıfırla | Pazar Clone', 'Şifre sıfırlama')
+usePageSeo('Şifre sıfırla | Pazarama', 'Şifre sıfırlama')
 </script>
 
 <template>

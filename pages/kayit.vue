@@ -22,7 +22,7 @@ async function submit() {
     error.value = err instanceof Error ? err.message : 'Kayıt başarısız'
   }
 }
-usePageSeo('Kayıt | Pazar Clone', 'Yeni hesap oluştur')
+usePageSeo('Kayıt | Pazarama', 'Yeni hesap oluştur')
 </script>
 
 <template>

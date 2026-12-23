@@ -18,7 +18,7 @@ onMounted(async () => {
     loading.value = false
   }
 })
-usePageSeo('Sipariş detayı | Pazar Clone', 'Sipariş kalemleri ve tutar')
+usePageSeo('Sipariş detayı | Pazarama', 'Sipariş kalemleri ve tutar')
 </script>
 
 <template>

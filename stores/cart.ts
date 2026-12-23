@@ -8,6 +8,7 @@ const GUEST_KEY = 'pz_guest_cart'
 export const useCartStore = defineStore('cart', () => {
   const items = ref<CartItem[]>([])
   const loaded = ref(false)
+  const loadError = ref('')
   const itemCount = computed(() => items.value.reduce((sum, item) => sum + item.quantity, 0))
   const subtotalKurus = computed(() => items.value.reduce((sum, item) => sum + item.priceKurus * item.quantity, 0))
 
@@ -29,39 +30,51 @@ export const useCartStore = defineStore('cart', () => {
   }
 
   async function hydrate() {
-    const auth = useAuthStore()
-    if (auth.profile) {
-      const saved = await useUserData().loadCart(auth.profile.uid)
-      const guest = readGuest()
-      if (guest.length) {
-        const merged = [...saved]
-        for (const item of guest) {
-          const existing = merged.find((entry) => entry.variantId === item.variantId)
-          if (existing) existing.quantity += item.quantity
-          else merged.push(item)
+    loadError.value = ''
+    try {
+      const auth = useAuthStore()
+      if (auth.profile) {
+        const saved = await useUserData().loadCart(auth.profile.uid)
+        const guest = readGuest()
+        if (guest.length) {
+          const merged = [...saved]
+          for (const item of guest) {
+            const existing = merged.find((entry) => entry.variantId === item.variantId)
+            if (existing) existing.quantity += item.quantity
+            else merged.push(item)
+          }
+          items.value = merged.map((item) => ({ ...item, imageUrl: catalogPhoto(item.imageUrl, item.productId) }))
+          writeJson(GUEST_KEY, [])
+          await persist()
+        } else {
+          items.value = saved.map((item) => ({ ...item, imageUrl: catalogPhoto(item.imageUrl, item.productId) }))
+          if (saved.some((item, index) => item.imageUrl !== items.value[index]?.imageUrl)) await persist()
         }
-        items.value = merged
-        writeJson(GUEST_KEY, [])
-        await persist()
       } else {
-        items.value = saved
+        const guest = readGuest()
+        items.value = guest.map((item) => ({ ...item, imageUrl: catalogPhoto(item.imageUrl, item.productId) }))
+        if (guest.some((item, index) => item.imageUrl !== items.value[index]?.imageUrl)) writeGuest()
       }
-    } else {
-      items.value = readGuest()
+    } catch (err) {
+      loadError.value = err instanceof Error ? err.message : 'Sepet yüklenemedi.'
+    } finally {
+      loaded.value = true
     }
-    loaded.value = true
   }
 
   async function add(product: Product, variant: ProductVariant, quantity = 1) {
     const existing = items.value.find((item) => item.variantId === variant.id)
-    if (existing) existing.quantity += quantity
+    if (existing) {
+      existing.quantity += quantity
+      existing.imageUrl = catalogPhoto(product.imageUrl, product.id)
+    }
     else {
       items.value.push({
         id: variant.id,
         productId: product.id,
         variantId: variant.id,
         name: product.name,
-        imageUrl: product.imageUrl,
+        imageUrl: catalogPhoto(product.imageUrl, product.id),
         color: variant.color,
         size: variant.size,
         quantity,
@@ -89,5 +102,5 @@ export const useCartStore = defineStore('cart', () => {
     await persist()
   }
 
-  return { items, loaded, itemCount, subtotalKurus, hydrate, add, updateQty, remove, clear, persist }
+  return { items, loaded, loadError, itemCount, subtotalKurus, hydrate, add, updateQty, remove, clear, persist }
 })

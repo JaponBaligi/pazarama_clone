@@ -43,7 +43,7 @@ watch(() => ui.addressModalOpen, (open, wasOpen) => {
 })
 
 onMounted(load)
-usePageSeo('Adreslerim | Pazar Clone', 'Kayıtlı teslimat adresleri')
+usePageSeo('Adreslerim | Pazarama', 'Kayıtlı teslimat adresleri')
 </script>
 
 <template>
