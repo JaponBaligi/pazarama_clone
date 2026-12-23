@@ -54,3 +54,28 @@
 - Araç: Cursor / Composer
 - İstem: PDF gereksinimlerini karşılamaya devam et.
 - Değerlendirme: Typecheck hataları, eksik Open Graph etiketleri, kullanılmayan arama önerisi, ödeme formu kart doğrulaması, adres düzenleme ve yükleme/hata durumları kapatıldı. Firebase anahtarı olmadığı için kullanıcı verisi yerel demo depoya da yazılabiliyor; bu yol README'de Firebase şartının yerine geçmediği belirtilerek ayrıldı. Bilinmeyen rota 404 sayfası Pinia payload hatası yüzünden 500 dönüyordu; null prototype sorgu nesnesi sunucu eklentisinde düzeltildi.
+
+## 12. Canlı vitrin ve PDF kapanışı
+- Araç: Cursor / Composer
+- İstem: Tüm PDF maddelerini karşıla; öğretim üyesi canlı siteden görsel alınmasına izin verdi.
+- Değerlendirme: Ana sayfa kromu, hızlı bakış, sponsor rafları ve başlık sayfaları canlı siteye yaklaştırıldı. Popüler mağazaların kopya katalogları canlı ürün adı, fiyat ve fotoğrafla değiştirildi. Alt bilgideki Pazarama bilgilendirme bağlantıları için iç sayfalar eklendi. Canlı kategori adresleri klon rotalarına yönlendirildi. README ve RAPOR, görsellerin öğretim üyesi izniyle kullanıldığını yazacak şekilde güncellendi. Demo videosu ve yeni commit'ler bu kayıtta üretilmedi.
+
+## 13. Canlı adres, ince mağaza ve teslim kontrolü
+- Araç: Cursor / Composer
+- İstem: PDF maddelerini kapat; öğretim üyesinin son beyanı geçerli, canlı görseller kullanılabilir.
+- Değerlendirme: Catch-all rota canlı kategori, mağaza ve ürün adreslerini çözdü. İnce kalan mağaza katalogları ve alt bilgi ürünleri canlı vitrinden dolduruldu. `/sutas` yönlendirmesindeki Türkçe karakter 500 hatası yüzde kodlamasıyla giderildi. Çerez bildirimi, üyelik sözleşmesi bölümü ve alt bilgi sosyal bağlantıları eklendi. `nuxt typecheck` hatasız bitti. Demo videosu ve commit teslimi öğrenciye bırakıldı.
+
+## 14. Tohum katalog, alt kategori ve vitrin boşlukları
+- Araç: Cursor / Composer
+- İstem: Öğrenci teslimi gerektirmeyen kalan klon işlerini kapat.
+- Değerlendirme: `p001`–`p120` tohum ürünleri, sahte markalar ve `Clone Market` mağazaları katalogdan çıkarıldı. Süper Saatler canlı mağaza ürünlerini gösteriyor. Mega menü canlı alt kategori bağlantılarını kullanıyor. `/tabletler-k-K04096` gibi adresler üst kategori içinde alt kategori adına göre listeleniyor. Alt bilgide canlı popüler mağaza, arama ve ürün bağlantıları eklendi. `nuxt typecheck` hatasız bitti. Demo videosu ve commit teslimi öğrenciye bırakıldı.
+
+## 15. Alt kategori kataloğu
+- Araç: Cursor / Composer
+- İstem: Alt kategori sayfalarının üst kategori ürünlerine düşmesini gider.
+- Değerlendirme: Canlı alt kategori vitrinlerinden ürün alındı, `subcategoryCodes` ile etiketlendi ve `/api/products` bu koda göre filtrelendi. `/kombi-k-K04158` 8 kombi, `/tabletler-k-K04096` 12 tablet, `/apple/tabletler-k-K04096` 6 iPad gösterdi. `/pet-shop-k-K11228` `/kategori/petshop` sayfasına yönlendi; Pet Shop listesi 126 üründü. Üst kategori yedeği kaldırıldı. `nuxt typecheck` hatasız bitti. Katalog hâlâ canlı siteden alınmış bir alt kümedir.
+
+## 16. Commit bölme
+- Araç: Cursor / Composer
+- İstem: Değişiklikleri PDF kurallarına göre commit et.
+- Değerlendirme: Görsel, krom, ana sayfa, listeleme, hesap, bilgi sayfaları, canlı rota ve katalog işleri ayrı commit’lere bölündü. `.env` ve deneme fotoğraf klasörleri dışarıda bırakıldı. `nuxt typecheck` commit öncesi hatasız bitti. Demo videosu öğrenciye bırakıldı.

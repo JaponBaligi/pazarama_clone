@@ -16,7 +16,6 @@ Nuxt 3, Vue 3, TypeScript strict, Pinia, Express JSON API, Firebase Auth/Firesto
 - Katalog verisi Express JSON API'den gelir.
 - Kullanıcıya özel veri Firebase'dedir. Pinia bu verinin istemci kopyasıdır.
 - Firebase anahtarları boşsa yerel demo depo kullanılır; bu yol teslimdeki Firebase şartının yerine geçmez.
-- Hedef sitenin logosu, ürün fotoğrafı ve metinleri kopyalanmaz.
 - Gizli anahtarlar `.env` içindedir; repoya ve ajan bağlamına konmaz.
 
 ## Yapılmaması gerekenler
