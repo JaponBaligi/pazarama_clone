@@ -6,7 +6,7 @@ if (sellerError.value || !seller.value) {
   throw createError({ statusCode: 404, statusMessage: 'Mağaza bulunamadı', fatal: true })
 }
 const listing = await useListing({ seller: slug.value })
-usePageSeo(() => `${seller.value?.name || 'Mağaza'} | Pazar Clone`, 'Mağazaya ait ürün listesi.')
+usePageSeo(() => `${seller.value?.name || 'Mağaza'} | Pazarama`, 'Mağazaya ait ürün listesi.')
 </script>
 
 <template>
@@ -18,6 +18,7 @@ usePageSeo(() => `${seller.value?.name || 'Mağaza'} | Pazar Clone`, 'Mağazaya 
     :facets="listing.data.value?.facets || { brands: [], colors: [], sizes: [] }"
     :page="listing.page.value"
     :total-pages="listing.data.value?.list.totalPages || 1"
+    :total="listing.data.value?.list.total || 0"
     :brand="listing.brand.value"
     :color="listing.color.value"
     :size="listing.size.value"

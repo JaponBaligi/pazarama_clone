@@ -6,7 +6,7 @@ if (brandError.value || !brand.value) {
   throw createError({ statusCode: 404, statusMessage: 'Marka bulunamadı', fatal: true })
 }
 const listing = await useListing({ brand: slug.value })
-usePageSeo(() => `${brand.value?.name || 'Marka'} | Pazar Clone`, 'Markaya ait ürün listesi.')
+usePageSeo(() => `${brand.value?.name || 'Marka'} | Pazarama`, 'Markaya ait ürün listesi.')
 </script>
 
 <template>
@@ -18,6 +18,7 @@ usePageSeo(() => `${brand.value?.name || 'Marka'} | Pazar Clone`, 'Markaya ait �
     :facets="listing.data.value?.facets || { brands: [], colors: [], sizes: [] }"
     :page="listing.page.value"
     :total-pages="listing.data.value?.list.totalPages || 1"
+    :total="listing.data.value?.list.total || 0"
     :brand="listing.brand.value"
     :color="listing.color.value"
     :size="listing.size.value"

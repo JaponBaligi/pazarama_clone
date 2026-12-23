@@ -1,7 +1,7 @@
 <script setup lang="ts">
 const route = useRoute()
 const listing = await useListing({})
-usePageSeo('Arama | Pazar Clone', 'Katalog arama sonuçları, filtre ve sıralama.')
+usePageSeo('Arama | Pazarama', 'Katalog arama sonuçları, filtre ve sıralama.')
 </script>
 
 <template>
@@ -13,6 +13,7 @@ usePageSeo('Arama | Pazar Clone', 'Katalog arama sonuçları, filtre ve sıralam
     :facets="listing.data.value?.facets || { brands: [], colors: [], sizes: [] }"
     :page="listing.page.value"
     :total-pages="listing.data.value?.list.totalPages || 1"
+    :total="listing.data.value?.list.total || 0"
     :brand="listing.brand.value"
     :color="listing.color.value"
     :size="listing.size.value"

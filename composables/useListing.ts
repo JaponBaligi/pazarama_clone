@@ -7,7 +7,7 @@ export async function useListing(baseQuery: Record<string, string>) {
   const api = useApi()
   const page = computed(() => Number(route.query.page || 1))
   const sort = computed(() => String(route.query.sort || 'popular'))
-  const brand = computed(() => String(route.query.brand || ''))
+  const brand = computed(() => String(route.query.brand || baseQuery.brand || ''))
   const color = computed(() => String(route.query.color || ''))
   const size = computed(() => String(route.query.size || ''))
   const minPrice = computed(() => String(route.query.minPrice || ''))
@@ -16,7 +16,7 @@ export async function useListing(baseQuery: Record<string, string>) {
   const query = computed(() => ({
     ...baseQuery,
     page: String(page.value),
-    pageSize: '12',
+    pageSize: '20',
     sort: sort.value === 'popular' ? '' : sort.value,
     brand: brand.value,
     color: color.value,
@@ -24,6 +24,7 @@ export async function useListing(baseQuery: Record<string, string>) {
     minPrice: minPrice.value ? String(Number(minPrice.value) * 100) : '',
     maxPrice: maxPrice.value ? String(Number(maxPrice.value) * 100) : '',
     q: String(route.query.q || baseQuery.q || ''),
+    deal: String(route.query.deal || baseQuery.deal || ''),
   }))
 
   const { data, pending, error, refresh } = await useAsyncData(

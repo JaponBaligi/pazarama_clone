@@ -22,7 +22,7 @@ watch(() => [props.minPrice, props.maxPrice], ([min, max]) => {
 </template>
 
 <style scoped>
-.price { display: grid; gap: 8px; margin-bottom: 16px; }
-.price h3 { margin: 0; font-size: 0.95rem; }
+.price { display: grid; gap: 8px; margin-bottom: 8px; }
+.price h3 { margin: 0; font-size: 14px; font-weight: 700; color: #1d1e32; }
 .price__row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 </style>

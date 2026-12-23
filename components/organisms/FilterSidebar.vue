@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import type { Facets } from '~/types/catalog'
 defineProps<{
+  title?: string
+  total?: number
   facets: Facets
   brand: string
   color: string
@@ -19,19 +21,11 @@ defineEmits<{
 </script>
 
 <template>
-  <aside class="filters card">
-    <FilterGroup
-      title="Sıralama"
-      :model-value="sort"
-      :options="[
-        { value: 'popular', label: 'Popüler' },
-        { value: 'price_asc', label: 'Fiyat artan' },
-        { value: 'price_desc', label: 'Fiyat azalan' },
-        { value: 'rating', label: 'Puan' },
-      ]"
-      @update:model-value="$emit('update:sort', $event)"
-    />
-    <PriceFilter :min-price="minPrice" :max-price="maxPrice" @apply="$emit('price', $event)" />
+  <aside class="filters">
+    <div class="filters__head">
+      <strong>{{ title || 'Filtreler' }}</strong>
+      <span v-if="total != null">{{ total.toLocaleString('tr-TR') }} ürün</span>
+    </div>
     <FilterGroup
       title="Marka"
       :model-value="brand"
@@ -50,9 +44,24 @@ defineEmits<{
       :options="[{ value: '', label: 'Tümü' }, ...facets.sizes.map((item) => ({ value: item.name, label: `${item.name} (${item.count})` }))]"
       @update:model-value="$emit('update:size', $event)"
     />
+    <PriceFilter :min-price="minPrice" :max-price="maxPrice" @apply="$emit('price', $event)" />
   </aside>
 </template>
 
 <style scoped>
-.filters { padding: 12px; }
+.filters {
+  padding: 12px 14px 16px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 6px;
+}
+.filters__head {
+  display: grid;
+  gap: 2px;
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #eee;
+}
+.filters__head strong { font-size: 16px; color: #1d1e32; }
+.filters__head span { font-size: 12px; color: #8e8f99; }
 </style>

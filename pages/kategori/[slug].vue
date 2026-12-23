@@ -6,18 +6,23 @@ if (categoryError.value || !category.value) {
   throw createError({ statusCode: 404, statusMessage: 'Kategori bulunamadı', fatal: true })
 }
 const listing = await useListing({ category: slug.value })
-usePageSeo(() => `${category.value?.name || 'Kategori'} | Pazar Clone`, 'Kategori ürün listesi, filtre ve sıralama.')
+const heading = computed(() => {
+  const q = String(route.query.q || '').trim()
+  return q ? `${category.value?.name || 'Kategori'} · ${q}` : (category.value?.name || 'Kategori')
+})
+usePageSeo(() => `${heading.value} Ürün Çeşitleri | Pazarama`, 'Kategori ürün listesi, filtre ve sıralama.')
 </script>
 
 <template>
   <ListingPanel
-    :title="category?.name || 'Kategori'"
+    :title="heading"
     :pending="listing.pending.value"
     :error="listing.error.value"
     :products="listing.data.value?.list.items || []"
     :facets="listing.data.value?.facets || { brands: [], colors: [], sizes: [] }"
     :page="listing.page.value"
     :total-pages="listing.data.value?.list.totalPages || 1"
+    :total="listing.data.value?.list.total || 0"
     :brand="listing.brand.value"
     :color="listing.color.value"
     :size="listing.size.value"
