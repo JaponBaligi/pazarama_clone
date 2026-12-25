@@ -54,7 +54,6 @@ async function add() {
   if (!product.value || !variant.value) return
   await cart.add(product.value, variant.value, qty.value)
   ui.toast('Ürün sepete eklendi.', 'success')
-  ui.miniCartOpen = true
 }
 
 usePageSeo(() => `${product.value?.name || 'Ürün'} Fiyatları - Pazarama`, () => product.value?.description || 'Ürün detayı')

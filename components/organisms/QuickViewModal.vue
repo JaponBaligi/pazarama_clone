@@ -26,7 +26,6 @@ async function add() {
   await cart.add(product.value, product.value.variants[0], 1)
   ui.toast('Ürün sepete eklendi.', 'success')
   ui.quickViewProductId = null
-  ui.miniCartOpen = true
 }
 </script>
 

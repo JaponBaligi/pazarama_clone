@@ -16,6 +16,26 @@ interface MegaGroup {
 
 const megaTree = megaMenuLive.tree as Record<string, MegaGroup[][]>
 
+const megaIconBySlug: Record<string, string> = {
+  elektronik: '/images/mega-icons/elektronik.png',
+  'ev-yasam': '/images/mega-icons/ev-yasam.png',
+  'anne-bebek': '/images/mega-icons/anne-bebek.png',
+  'cep-telefonu': '/images/mega-icons/cep-telefonu.png',
+  ayakkabi: '/images/mega-icons/ayakkabi.png',
+  kitap: '/images/mega-icons/kitap.png',
+  kozmetik: '/images/mega-icons/kozmetik.png',
+  moda: '/images/mega-icons/moda.png',
+  otomotiv: '/images/mega-icons/otomotiv.png',
+  spor: '/images/mega-icons/spor.png',
+  supermarket: '/images/mega-icons/supermarket.png',
+}
+
+const megaBrands = [
+  { name: 'Gürgençler Apple', to: '/magaza/gurgencler-apple', img: '/images/mega-brands/gurgencler-apple.png' },
+  { name: 'Karaca', to: '/magaza/karaca', img: '/images/mega-brands/karaca.png' },
+  { name: 'Faber Castell', to: '/arama?q=Faber%20Castell', img: '/images/mega-brands/faber-castell.png' },
+]
+
 const catalog = useCatalogStore()
 const cart = useCartStore()
 const auth = useAuthStore()
@@ -31,9 +51,11 @@ const isFixed = ref(false)
 const chromeHeight = ref(136)
 const adEl = ref<HTMLElement | null>(null)
 const chromeEl = ref<HTMLElement | null>(null)
+let miniCartTimer: ReturnType<typeof setTimeout> | null = null
 
 const megaCategory = computed(() => catalog.categories.find((item) => item.slug === megaSlug.value) || catalog.categories[0] || null)
 const megaColumns = computed(() => megaTree[liveMegaKeyByCategory[megaSlug.value] || megaSlug.value] || [])
+const isCartPage = computed(() => route.path === '/sepet')
 
 watch(() => route.fullPath, () => {
   suggestions.value = []
@@ -97,6 +119,22 @@ function closeMega() {
   catsOpen.value = false
 }
 
+function openMiniCart() {
+  if (miniCartTimer) {
+    clearTimeout(miniCartTimer)
+    miniCartTimer = null
+  }
+  ui.miniCartOpen = true
+}
+
+function scheduleCloseMiniCart() {
+  if (miniCartTimer) clearTimeout(miniCartTimer)
+  miniCartTimer = setTimeout(() => {
+    ui.miniCartOpen = false
+    miniCartTimer = null
+  }, 120)
+}
+
 function measureChrome() {
   if (chromeEl.value && !isFixed.value) {
     chromeHeight.value = Math.round(chromeEl.value.getBoundingClientRect().height) || 136
@@ -105,7 +143,7 @@ function measureChrome() {
 
 function onScroll() {
   const y = window.scrollY || document.documentElement.scrollTop || 0
-  const adH = adEl.value?.offsetHeight || 72
+  const adH = adEl.value?.offsetHeight || 0
   if (!isFixed.value && y > adH) {
     measureChrome()
     isFixed.value = true
@@ -131,12 +169,13 @@ onUnmounted(() => {
   window.removeEventListener('scroll', onScroll)
   window.removeEventListener('resize', measureChrome)
   window.removeEventListener('keydown', onKey)
+  if (miniCartTimer) clearTimeout(miniCartTimer)
 })
 </script>
 
 <template>
-  <header class="header">
-    <div ref="adEl" class="header__ad-wrap">
+  <header class="header" :class="{ 'header--cart': isCartPage }">
+    <div v-if="!isCartPage" ref="adEl" class="header__ad-wrap">
       <NuxtLink class="header__ad" to="/kampanyalar" aria-label="İlk alışverişe özel kupon">
         <img src="/images/top-banner.png" alt="Pazarama Ads" width="1000" height="72">
       </NuxtLink>
@@ -234,19 +273,17 @@ onUnmounted(() => {
                 </span>
               </span>
             </button>
-            <NuxtLink v-if="auth.isLoggedIn" class="header__action header__action--login" to="/hesabim">
-              <BaseIcon name="user" />
-              Hesabım
-            </NuxtLink>
-            <button v-else class="header__action header__action--login" type="button" @click="ui.loginModalOpen = true">
-              <BaseIcon name="user" />
-              Giriş Yap / Üye Ol
-            </button>
-            <button class="header__action header__action--cart" type="button" @click="ui.miniCartOpen = true">
-              <BaseIcon name="cart" />
-              Sepetim
-              <span v-if="cart.itemCount" class="header__cart-count">{{ cart.itemCount }}</span>
-            </button>
+            <AccountMenu />
+            <div v-if="!isCartPage" class="header__cart" @mouseenter="openMiniCart" @mouseleave="scheduleCloseMiniCart">
+              <NuxtLink class="header__action header__action--cart" to="/sepet">
+                <span class="header__cart-icon">
+                  <BaseIcon name="cart" />
+                  <span v-if="cart.itemCount" class="header__cart-count">{{ cart.itemCount }}</span>
+                </span>
+                Sepetim
+              </NuxtLink>
+              <MiniCartDrawer />
+            </div>
           </nav>
         </div>
       </div>
@@ -256,7 +293,7 @@ onUnmounted(() => {
 
     <div v-if="catsOpen" class="header__mega-backdrop" aria-hidden="true" @mouseenter="closeMega" @click="closeMega" />
 
-    <div class="header__cats" :class="{ 'header__cats--open': catsOpen }" @mouseleave="closeMega">
+    <div v-if="!isCartPage" class="header__cats" :class="{ 'header__cats--open': catsOpen }" @mouseleave="closeMega">
       <div class="container header__cats-anchor">
         <div class="header__cats-inner">
           <button
@@ -290,14 +327,27 @@ onUnmounted(() => {
               <li
                 v-for="category in catalog.categories"
                 :key="category.id"
+                class="header__mega-left-item"
                 :class="{ 'header__mega-left-item--on': megaSlug === category.slug }"
                 @mouseenter="openMega(category.slug)"
               >
-                <NuxtLink :to="`/kategori/${category.slug}`" @click="closeMega">{{ category.name }}</NuxtLink>
+                <img
+                  v-if="megaIconBySlug[category.slug]"
+                  class="header__mega-left-icon"
+                  :src="megaIconBySlug[category.slug]"
+                  :alt="category.name"
+                  width="20"
+                  height="20"
+                >
+                <NuxtLink class="header__mega-left-link" :to="`/kategori/${category.slug}`" @click="closeMega">
+                  <span>{{ category.name }}</span>
+                  <svg class="header__mega-chevron" viewBox="0 0 6 10" width="6" height="12" aria-hidden="true">
+                    <path d="M1 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </NuxtLink>
               </li>
             </ul>
             <div class="header__mega-right">
-              <h2>{{ megaCategory.name }}</h2>
               <div v-if="megaColumns.length" class="header__mega-cols">
                 <div v-for="(column, columnIndex) in megaColumns" :key="`${megaSlug}-${columnIndex}`" class="header__mega-col">
                   <div v-for="group in column" :key="group.to + group.title" class="header__mega-group">
@@ -306,7 +356,7 @@ onUnmounted(() => {
                     </h3>
                     <ul class="header__mega-group-list">
                       <li v-for="link in group.links" :key="link.to">
-                        <NuxtLink :to="link.to" @click="closeMega">{{ link.name }}</NuxtLink>
+                        <NuxtLink class="header__mega-link" :to="link.to" @click="closeMega">{{ link.name }}</NuxtLink>
                       </li>
                     </ul>
                   </div>
@@ -316,6 +366,20 @@ onUnmounted(() => {
                 <NuxtLink :to="`/kategori/${megaCategory.slug}`" @click="closeMega">Tüm {{ megaCategory.name }} ürünleri</NuxtLink>
               </div>
             </div>
+            <aside class="header__mega-rail" aria-label="Popüler Mağazalar">
+              <div class="header__mega-brands">
+                <NuxtLink
+                  v-for="brand in megaBrands"
+                  :key="brand.to"
+                  class="header__mega-brand"
+                  :to="brand.to"
+                  :title="brand.name"
+                  @click="closeMega"
+                >
+                  <img :src="brand.img" :alt="brand.name" width="87" height="52">
+                </NuxtLink>
+              </div>
+            </aside>
           </div>
         </div>
       </div>
@@ -324,7 +388,7 @@ onUnmounted(() => {
 </template>
 
 <style scoped>
-.header { position: relative; background: #fff; }
+.header { position: relative; z-index: 50; background: #fff; }
 .header__ad-wrap {
   background: transparent;
   border-bottom: 4px solid #0137f3;
@@ -347,7 +411,7 @@ onUnmounted(() => {
   object-position: center;
 }
 .header__ad strong { color: #fff; }
-.header__chrome { background: #fff; }
+.header__chrome { position: relative; z-index: 50; background: #fff; }
 .header__chrome--fixed {
   position: fixed;
   top: 0;
@@ -479,6 +543,12 @@ onUnmounted(() => {
   gap: 12px;
   padding-bottom: 16px;
 }
+.header--cart .header__main-inner {
+  gap: 16px;
+  padding-bottom: 24px;
+}
+.header--cart .header__points { margin-left: 0; }
+.header--cart :deep(.search) { max-width: none; }
 .header__actions {
   display: flex;
   align-items: center;
@@ -608,17 +678,37 @@ onUnmounted(() => {
   background: #f2f4f6;
   color: #555665;
 }
-.header__action--cart { position: relative; }
+.header__cart {
+  position: relative;
+  margin-left: 12px;
+}
+.header__action--cart {
+  margin-left: 0;
+  padding-right: 16px;
+}
+.header__cart:has(.header__cart-count) .header__action--cart {
+  gap: 20px;
+  background: transparent;
+  color: #ff008b;
+  border: 1px solid #e4e4e8;
+}
+.header__cart-icon {
+  position: relative;
+  display: inline-flex;
+}
 .header__cart-count {
   position: absolute;
-  top: 2px;
-  right: 2px;
-  background: var(--pz-magenta);
+  top: 0;
+  right: -18px;
+  background: #ff008b;
   color: #fff;
-  border-radius: 999px;
+  border-radius: 9999px;
   font-size: 10px;
+  font-weight: 600;
+  line-height: 10px;
   min-width: 16px;
   height: 16px;
+  padding: 2px 4px;
   display: grid;
   place-items: center;
 }
@@ -628,6 +718,7 @@ onUnmounted(() => {
   position: relative;
   z-index: 45;
 }
+.header__cats-anchor { position: relative; }
 .header__cats-inner {
   display: flex;
   align-items: center;
@@ -694,48 +785,138 @@ onUnmounted(() => {
   position: absolute;
   left: 0;
   right: 0;
-  top: 100%;
+  top: calc(100% + 1px);
   background: #fff;
-  border-top: 1px solid #e4e4e8;
-  box-shadow: 0 12px 24px rgba(29, 30, 50, 0.08);
   z-index: 46;
 }
 .header__mega-panel {
-  display: grid;
-  grid-template-columns: 240px 1fr;
-  min-height: 280px;
-  max-height: 520px;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  min-height: 624px;
+  background: #fff;
 }
 .header__mega-left {
   list-style: none;
   margin: 0;
-  padding: 8px 0;
-  border-right: 1px solid #ececf1;
-  max-height: 360px;
-  overflow: auto;
+  padding: 0;
+  width: 256px;
+  flex: 0 0 256px;
+  background: #f2f4f6;
 }
-.header__mega-left a {
-  display: block;
-  padding: 8px 14px;
-  font-size: 13px;
+.header__mega-left-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 12px 20px 12px 10px;
+  color: #1d1e32;
+}
+.header__mega-left-item--on {
+  background: #fff;
+  color: #002ad0;
+}
+.header__mega-left-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  flex: 0 0 auto;
+}
+.header__mega-left-link {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  color: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 24px;
+}
+.header__mega-left-link span {
+  flex: 1;
+  min-width: 0;
+}
+.header__mega-chevron {
+  flex: 0 0 auto;
+  margin-left: auto;
+  color: inherit;
+}
+.header__mega-right {
+  flex: 1;
+  min-width: 0;
+}
+.header__mega-cols {
+  display: flex;
+  align-items: flex-start;
+  padding-left: 4px;
+}
+.header__mega-col {
+  flex: 1;
+  min-width: 0;
+}
+.header__mega-group-title {
+  margin: 0;
+  padding: 12px 10px 4px 8px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 20px;
+}
+.header__mega-group-title a {
+  color: #0137f3;
+  font-size: 12px;
   font-weight: 600;
 }
-.header__mega-left-item--on { background: #f6f7fb; color: #0137f3; }
-.header__mega-right { padding: 18px 20px; overflow: auto; }
-.header__mega-right h2 { margin: 0 0 12px; font-size: 16px; }
-.header__mega-cols {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px 16px;
+.header__mega-group-title a:hover { text-decoration: underline; }
+.header__mega-group-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 10px 14px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
 }
-.header__mega-cols a { font-size: 13px; color: #555665; }
-.header__mega-group-title { margin: 0 0 6px; font-size: 13px; font-weight: 700; }
-.header__mega-group-list { list-style: none; margin: 0 0 14px; padding: 0; }
-.header__mega-group-list a { display: block; padding: 2px 0; }
+.header__mega-link {
+  display: block;
+  padding-left: 4px;
+  color: #000;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 18px;
+}
+.header__mega-link:hover {
+  color: #002ad0;
+  text-decoration: underline;
+}
+.header__mega-rail {
+  width: 320px;
+  flex: 0 0 320px;
+  padding: 10px 16px 16px;
+}
+.header__mega-brands {
+  display: flex;
+  gap: 14px;
+}
+.header__mega-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 87px;
+  height: 56px;
+  border: 2px solid #e3e3e5;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+}
+.header__mega-brand img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
 .header__mega-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(29, 30, 50, 0.28);
+  background: rgba(29, 30, 50, 0.75);
   z-index: 40;
 }
 .header__menu { display: none; border: 0; background: transparent; cursor: pointer; }
@@ -747,7 +928,6 @@ onUnmounted(() => {
   .header__menu { display: inline-flex; }
   .header__main-inner { flex-wrap: wrap; }
   .header__actions { width: 100%; justify-content: flex-end; }
-  .header__action--login span,
   .header__deal { display: none; }
   .header__brand { width: auto; margin-top: 0; }
   .header__top-inner { height: auto; min-height: 52px; }
@@ -755,6 +935,6 @@ onUnmounted(() => {
 @media (max-width: 767px) {
   .header__ad { padding-inline: 16px; font-size: 12px; }
   .logo img { width: auto; height: 26px; }
-  .header__action--login { display: none; }
+  .header__account { display: none; }
 }
 </style>

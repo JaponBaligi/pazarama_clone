@@ -14,7 +14,6 @@ async function add(product: Product) {
   if (!variant) return
   await cart.add(product, variant, 1)
   ui.toast('Ürün sepete eklendi.', 'success')
-  ui.miniCartOpen = true
 }
 
 function preview(product: Product) {

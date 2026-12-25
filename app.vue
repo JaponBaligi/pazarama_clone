@@ -16,7 +16,6 @@ const auth = useAuthStore()
     </NuxtLayout>
     <ClientOnly>
       <MobileMenu />
-      <MiniCartDrawer />
       <LoginModal />
       <GuestPointsModal />
       <GuestCouponModal />
